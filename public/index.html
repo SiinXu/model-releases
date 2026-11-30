@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Model Release Calendar</title>
+<script>
+(function(){
+  var langs=["zh-Hans","zh-Hant","en","ja","ko","es","fr","de","pt","ru"];
+  var map=[["zh-hant","zh-Hant"],["zh-tw","zh-Hant"],["zh-hk","zh-Hant"],["zh-mo","zh-Hant"],["zh","zh-Hans"],["ja","ja"],["ko","ko"],["es","es"],["fr","fr"],["de","de"],["pt","pt"],["ru","ru"],["en","en"]];
+  try{var s=localStorage.getItem("mr_lang"); if(s&&langs.indexOf(s)>=0){location.replace("./"+s+"/");return;}}catch(e){}
+  var al=(navigator.language||"en").toLowerCase();
+  var pick="en";
+  for(var i=0;i<map.length;i++){if(al.indexOf(map[i][0])===0){pick=map[i][1];break;}}
+  location.replace("./"+pick+"/");
+})();
+</script>
+<link rel="canonical" href="./en/">
+<meta http-equiv="refresh" content="0; url=./en/">
+</head><body>
+<p><a href="./en/">Model Release Calendar</a> · <a href="./zh-Hans/">简体中文</a> · <a href="./zh-Hant/">繁體中文</a></p>
+</body></html>

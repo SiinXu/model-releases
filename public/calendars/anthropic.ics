@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — anthropic
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:claude-fable-5-2@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Claude Fable 5.2 (anthropic)
+DESCRIPTION:A further Fable upgrade. Anthropic reports gains in coding\, 
+ reasoning\, and vision\, faster output\, and an optional fast mode\, for
+  the most open-ended technical work.\nSource: https://www.anthropic.com/
+ claude-fable-and-mythos-5-2
+URL:https://www.anthropic.com/claude-fable-and-mythos-5-2
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-mythos-5-2@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Claude Mythos 5.2 (anthropic)
+DESCRIPTION:The same underlying model as Fable 5.2\, with fewer cybersecu
+ rity and biology safeguards\, limited to organizations in Anthropic’s li
+ fe-science and cyber verification programs.\nSource: https://www.anthrop
+ ic.com/claude-fable-and-mythos-5-2
+URL:https://www.anthropic.com/claude-fable-and-mythos-5-2
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-haiku-5-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Claude Haiku 5.5 (anthropic)
+DESCRIPTION:Anthropic’s fastest\, lowest-cost small model to date\, built
+  for high-volume\, low-latency work such as summaries\, subagents\, and 
+ browser use.\nSource: https://www.anthropic.com/claude-haiku-5-5
+URL:https://www.anthropic.com/claude-haiku-5-5
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-sonnet-5-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Claude Sonnet 5.5 (anthropic)
+DESCRIPTION:The mid-tier Claude 5.5 model for well-scoped everyday tasks\
+ , bug fixes\, and polished documents. Anthropic says it is faster and ch
+ eaper per task than Sonnet 5.\nSource: https://www.anthropic.com/claude-
+ sonnet-5-5
+URL:https://www.anthropic.com/claude-sonnet-5-5
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-opus-5-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Claude Opus 5.5 (anthropic)
+DESCRIPTION:The first model in the Claude 5.5 family. Anthropic positions
+  it as the strongest daily driver\, saying it performs near Fable 5.1 on
+  most work at a lower cost.\nSource: https://www.anthropic.com/claude-op
+ us-5-5
+URL:https://www.anthropic.com/claude-opus-5-5
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-fable-5-1@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Claude Fable 5.1 (anthropic)
+DESCRIPTION:Anthropic upgraded the Fable line for the most demanding tech
+ nical work and made it broadly available. The same post introduced Mytho
+ s 5.1\, with fewer safeguards.\nSource: https://www.anthropic.com/claude
+ -fable-and-mythos-5-1
+URL:https://www.anthropic.com/claude-fable-and-mythos-5-1
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-mythos-5-1@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Claude Mythos 5.1 (anthropic)
+DESCRIPTION:The same underlying model as Fable 5.1\, with reduced cyberse
+ curity and biology safeguards\, available only to vetted organizations.\
+ nSource: https://www.anthropic.com/claude-fable-and-mythos-5-1
+URL:https://www.anthropic.com/claude-fable-and-mythos-5-1
+END:VEVENT
+END:VCALENDAR

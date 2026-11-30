@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — ces
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:ces-2027@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027 (ces)
+DESCRIPTION:The Consumer Electronics Show\, officially dated 6–9 January 
+ 2027 in Las Vegas. The organizer states that registration is open.\nSour
+ ce: https://www.ces.tech/
+URL:https://www.ces.tech/
+END:VEVENT
+END:VCALENDAR

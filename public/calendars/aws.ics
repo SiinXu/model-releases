@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — aws
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:aws-reinvent-2026@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261205
+SUMMARY:AWS re:Invent 2026 (aws)
+DESCRIPTION:Amazon Web Services’ annual conference\, officially scheduled
+  for 30 November to 4 December 2026 in Las Vegas.\nSource: https://aws.a
+ mazon.com/events/reinvent/
+URL:https://aws.amazon.com/events/reinvent/
+END:VEVENT
+END:VCALENDAR

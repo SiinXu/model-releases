@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — mwc
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:mwc-2027@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC Barcelona 2027 (mwc)
+DESCRIPTION:The GSMA’s Mobile World Congress\, officially dated 1–4 March
+  2027 at Fira Gran Via in Barcelona.\nSource: https://www.mwcbarcelona.c
+ om/
+URL:https://www.mwcbarcelona.com/
+END:VEVENT
+END:VCALENDAR

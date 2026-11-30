@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — nvidia
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:nvidia-gtc-2027@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270319
+SUMMARY:NVIDIA GTC 2027 (nvidia)
+DESCRIPTION:NVIDIA’s GPU Technology Conference. The official site lists t
+ he 2027 San Jose meeting as 14–18 March.\nSource: https://www.nvidia.com
+ /gtc/
+URL:https://www.nvidia.com/gtc/
+END:VEVENT
+END:VCALENDAR

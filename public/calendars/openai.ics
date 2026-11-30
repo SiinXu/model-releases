@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — openai
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:astra-law-6-2@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Astra for Law 6.2 (openai)
+DESCRIPTION:OpenAI updated its legal specialist\, Astra for Law\, to vers
+ ion 6.2 alongside the GPT-6.2 family.\nSource: https://openai.com/index/
+ astra-law-6-2
+URL:https://openai.com/index/astra-law-6-2
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-2-astra@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GPT-6.2 Astra (openai)
+DESCRIPTION:OpenAI’s latest flagship for the hardest professional project
+ s. The company says it sets new marks on several long-horizon work evalu
+ ations at a lower cost.\nSource: https://openai.com/index/introducing-gp
+ t-6-2-astra-sol
+URL:https://openai.com/index/introducing-gpt-6-2-astra-sol
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-2-sol@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GPT-6.2 Sol (openai)
+DESCRIPTION:Released with GPT-6.2 Astra\, this is the everyday workhorse.
+  OpenAI says it is smarter and more token-efficient on multi-step agent 
+ workflows and writing.\nSource: https://openai.com/index/introducing-gpt
+ -6-2-astra-sol
+URL:https://openai.com/index/introducing-gpt-6-2-astra-sol
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-cyber@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:GPT-6 Cyber (openai)
+DESCRIPTION:OpenAI released GPT-6 Cyber for aligned cybersecurity agents\
+ , aimed at vetted security use cases.\nSource: https://openai.com/index/
+ introducing-gpt-6-cyber
+URL:https://openai.com/index/introducing-gpt-6-cyber
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-1-terra@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:GPT-6.1 Terra (openai)
+DESCRIPTION:A faster\, lower-cost GPT-6 model for visual reasoning\, prec
+ ise computer use\, and natural writing\, available in ChatGPT Work\, Cod
+ ex\, and the API.\nSource: https://openai.com/index/introducing-gpt-6-1-
+ terra
+URL:https://openai.com/index/introducing-gpt-6-1-terra
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-1-sol@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:GPT-6.1 Sol (openai)
+DESCRIPTION:OpenAI updated the Sol line with GPT-6.1 Sol\, aiming for nea
+ r-flagship quality at a lower cost.\nSource: https://openai.com/index/in
+ troducing-gpt-6-1-sol
+URL:https://openai.com/index/introducing-gpt-6-1-sol
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-luna@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:GPT-6 Luna (openai)
+DESCRIPTION:Released alongside Sol\, Luna is the efficient\, lower-cost G
+ PT-6 model for high-volume\, well-scoped tasks.\nSource: https://openai.
+ com/index/introducing-gpt-6-sol-and-luna
+URL:https://openai.com/index/introducing-gpt-6-sol-and-luna
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-sol@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:GPT-6 Sol (openai)
+DESCRIPTION:OpenAI expanded the GPT-6 family with GPT-6 Sol\, a balanced 
+ model for everyday complex work.\nSource: https://openai.com/index/intro
+ ducing-gpt-6-sol-and-luna
+URL:https://openai.com/index/introducing-gpt-6-sol-and-luna
+END:VEVENT
+BEGIN:VEVENT
+UID:astra-for-law@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:Astra for Law (openai)
+DESCRIPTION:OpenAI released a specialized Astra model for legal work\, in
+ cluding legal research and drafting.\nSource: https://openai.com/index/a
+ stra-for-law
+URL:https://openai.com/index/astra-for-law
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-astra@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:GPT-6 Astra (openai)
+DESCRIPTION:OpenAI introduced the flagship of its GPT-6 family\, aimed at
+  reasoning\, coding\, and computer use\, and rolled it out through the A
+ PI\, ChatGPT\, Azure\, and AWS.\nSource: https://openai.com/index/gpt-6-
+ astra
+URL:https://openai.com/index/gpt-6-astra
+END:VEVENT
+END:VCALENDAR

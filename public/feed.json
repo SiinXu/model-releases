@@ -1,0 +1,604 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Model Release Calendar",
+  "home_page_url": "https://model-releases.sinxu-xsy.workers.dev/",
+  "feed_url": "https://model-releases.sinxu-xsy.workers.dev/feed.json",
+  "description": "Confirmed AI model releases and developer conferences, with original sources.",
+  "items": [
+    {
+      "id": "nvidia-gtc-2027",
+      "url": "https://www.nvidia.com/gtc/",
+      "title": "NVIDIA GTC 2027",
+      "content_text": "NVIDIA’s GPU Technology Conference. The official site lists the 2027 San Jose meeting as 14–18 March.",
+      "date_published": "2027-03-14",
+      "authors": [
+        {
+          "name": "nvidia"
+        }
+      ],
+      "tags": [
+        "event",
+        "upcoming",
+        "nvidia"
+      ]
+    },
+    {
+      "id": "mwc-2027",
+      "url": "https://www.mwcbarcelona.com/",
+      "title": "MWC Barcelona 2027",
+      "content_text": "The GSMA’s Mobile World Congress, officially dated 1–4 March 2027 at Fira Gran Via in Barcelona.",
+      "date_published": "2027-03-01",
+      "authors": [
+        {
+          "name": "mwc"
+        }
+      ],
+      "tags": [
+        "event",
+        "upcoming",
+        "mwc"
+      ]
+    },
+    {
+      "id": "ces-2027",
+      "url": "https://www.ces.tech/",
+      "title": "CES 2027",
+      "content_text": "The Consumer Electronics Show, officially dated 6–9 January 2027 in Las Vegas. The organizer states that registration is open.",
+      "date_published": "2027-01-06",
+      "authors": [
+        {
+          "name": "ces"
+        }
+      ],
+      "tags": [
+        "event",
+        "upcoming",
+        "ces"
+      ]
+    },
+    {
+      "id": "neurips-2026",
+      "url": "https://neurips.cc/Conferences/2026",
+      "title": "NeurIPS 2026",
+      "content_text": "The 40th Conference on Neural Information Processing Systems. The official main meeting is in Sydney from 6 to 12 December 2026, with satellites in Atlanta and Paris.",
+      "date_published": "2026-12-06",
+      "authors": [
+        {
+          "name": "neurips"
+        }
+      ],
+      "tags": [
+        "event",
+        "upcoming",
+        "neurips"
+      ]
+    },
+    {
+      "id": "aws-reinvent-2026",
+      "url": "https://aws.amazon.com/events/reinvent/",
+      "title": "AWS re:Invent 2026",
+      "content_text": "Amazon Web Services’ annual conference, officially scheduled for 30 November to 4 December 2026 in Las Vegas.",
+      "date_published": "2026-11-30",
+      "authors": [
+        {
+          "name": "aws"
+        }
+      ],
+      "tags": [
+        "event",
+        "upcoming",
+        "aws"
+      ]
+    },
+    {
+      "id": "glm-5-4",
+      "url": "https://z.ai/blog/glm-5.4",
+      "title": "GLM-5.4",
+      "content_text": "Zhipu released GLM-5.4, a flagship model built on a Loop Transformer architecture, aimed at broader coding tasks. The lab says an API is coming soon and that weights will be opened after safety hardening.",
+      "date_published": "2026-11-23",
+      "authors": [
+        {
+          "name": "zhipu"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "zhipu"
+      ]
+    },
+    {
+      "id": "gemini-4-neon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "title": "Gemini 4 Neon",
+      "content_text": "A faster, lower-cost Gemini 4 frontier model for complex software engineering, knowledge work, and science workflows, offered on the paid Gemini API tier.",
+      "date_published": "2026-11-18",
+      "authors": [
+        {
+          "name": "google"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "google"
+      ]
+    },
+    {
+      "id": "astra-law-6-2",
+      "url": "https://openai.com/index/astra-law-6-2",
+      "title": "Astra for Law 6.2",
+      "content_text": "OpenAI updated its legal specialist, Astra for Law, to version 6.2 alongside the GPT-6.2 family.",
+      "date_published": "2026-11-17",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "openai"
+      ]
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "title": "GPT-6.2 Astra",
+      "content_text": "OpenAI’s latest flagship for the hardest professional projects. The company says it sets new marks on several long-horizon work evaluations at a lower cost.",
+      "date_published": "2026-11-17",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "openai"
+      ]
+    },
+    {
+      "id": "gpt-6-2-sol",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "title": "GPT-6.2 Sol",
+      "content_text": "Released with GPT-6.2 Astra, this is the everyday workhorse. OpenAI says it is smarter and more token-efficient on multi-step agent workflows and writing.",
+      "date_published": "2026-11-17",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "openai"
+      ]
+    },
+    {
+      "id": "qwen4-max",
+      "url": "https://www.alibabagroup.com/en-US/document-2060139246777270272",
+      "title": "Qwen4-Max",
+      "content_text": "Alibaba unveiled Qwen4-Max, a flagship multimodal model. The company describes native vision, a 1-million-token context, and availability through QwenCloud.",
+      "date_published": "2026-11-16",
+      "authors": [
+        {
+          "name": "qwen"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "qwen"
+      ]
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "title": "Gemini 4 Hydrogen",
+      "content_text": "A faster, lower-cost Gemini 4 model for everyday coding and agentic workflows, with a 1-million-token context, rolled out across a wider set of product tiers.",
+      "date_published": "2026-11-12",
+      "authors": [
+        {
+          "name": "google"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "google"
+      ]
+    },
+    {
+      "id": "gemini-4-carbon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+      "title": "Gemini 4 Carbon",
+      "content_text": "Google calls this its strongest model of the moment, aimed at long-horizon agentic work, complex software engineering, and scientific reasoning, on the paid API and Ultra plans.",
+      "date_published": "2026-11-10",
+      "authors": [
+        {
+          "name": "google"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "google"
+      ]
+    },
+    {
+      "id": "claude-fable-5-2",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "title": "Claude Fable 5.2",
+      "content_text": "A further Fable upgrade. Anthropic reports gains in coding, reasoning, and vision, faster output, and an optional fast mode, for the most open-ended technical work.",
+      "date_published": "2026-11-09",
+      "authors": [
+        {
+          "name": "anthropic"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "claude-mythos-5-2",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "title": "Claude Mythos 5.2",
+      "content_text": "The same underlying model as Fable 5.2, with fewer cybersecurity and biology safeguards, limited to organizations in Anthropic’s life-science and cyber verification programs.",
+      "date_published": "2026-11-09",
+      "authors": [
+        {
+          "name": "anthropic"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "gpt-6-cyber",
+      "url": "https://openai.com/index/introducing-gpt-6-cyber",
+      "title": "GPT-6 Cyber",
+      "content_text": "OpenAI released GPT-6 Cyber for aligned cybersecurity agents, aimed at vetted security use cases.",
+      "date_published": "2026-11-05",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "openai"
+      ]
+    },
+    {
+      "id": "mistral-large-4",
+      "url": "https://mistral.ai/news/mistral-large-4-oss/",
+      "title": "Mistral Large 4",
+      "content_text": "Mistral released open weights for Large 4. The lab describes it as a roughly 1-trillion-parameter, natively multimodal open-weight model, available on Hugging Face for self-hosting.",
+      "date_published": "2026-10-29",
+      "authors": [
+        {
+          "name": "mistral"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "mistral"
+      ]
+    },
+    {
+      "id": "gpt-6-1-terra",
+      "url": "https://openai.com/index/introducing-gpt-6-1-terra",
+      "title": "GPT-6.1 Terra",
+      "content_text": "A faster, lower-cost GPT-6 model for visual reasoning, precise computer use, and natural writing, available in ChatGPT Work, Codex, and the API.",
+      "date_published": "2026-10-26",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "openai"
+      ]
+    },
+    {
+      "id": "muse-spark-open",
+      "url": "https://research.meta.ai/blog/muse-spark-open",
+      "title": "Muse Spark Open",
+      "content_text": "Meta released an open-weight multimodal mixture-of-experts model. The lab cites about 816 billion total parameters, 42 billion active, and a 1-million-token context, available on Hugging Face.",
+      "date_published": "2026-10-15",
+      "authors": [
+        {
+          "name": "meta"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "meta"
+      ]
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "url": "https://www.anthropic.com/claude-haiku-5-5",
+      "title": "Claude Haiku 5.5",
+      "content_text": "Anthropic’s fastest, lowest-cost small model to date, built for high-volume, low-latency work such as summaries, subagents, and browser use.",
+      "date_published": "2026-10-07",
+      "authors": [
+        {
+          "name": "anthropic"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "mistral-large-4-preview",
+      "url": "https://mistral.ai/news/mistral-large-4/",
+      "title": "Mistral Large 4 Preview",
+      "content_text": "Mistral unveiled Large 4, also called Le Chonk, a natively multimodal model, first offered as a public preview on the API.",
+      "date_published": "2026-10-06",
+      "authors": [
+        {
+          "name": "mistral"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "mistral"
+      ]
+    },
+    {
+      "id": "gemini-4-argon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+      "title": "Gemini 4 Argon",
+      "content_text": "A Gemini 4 frontier model from Google DeepMind. It was first offered to trusted cyber defenders, then made more widely available to developers and enterprises on 13 October 2026.",
+      "date_published": "2026-09-30",
+      "authors": [
+        {
+          "name": "google"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "google"
+      ]
+    },
+    {
+      "id": "gpt-6-1-sol",
+      "url": "https://openai.com/index/introducing-gpt-6-1-sol",
+      "title": "GPT-6.1 Sol",
+      "content_text": "OpenAI updated the Sol line with GPT-6.1 Sol, aiming for near-flagship quality at a lower cost.",
+      "date_published": "2026-09-29",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "openai"
+      ]
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "url": "https://www.anthropic.com/claude-sonnet-5-5",
+      "title": "Claude Sonnet 5.5",
+      "content_text": "The mid-tier Claude 5.5 model for well-scoped everyday tasks, bug fixes, and polished documents. Anthropic says it is faster and cheaper per task than Sonnet 5.",
+      "date_published": "2026-09-28",
+      "authors": [
+        {
+          "name": "anthropic"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "claude-opus-5-5",
+      "url": "https://www.anthropic.com/claude-opus-5-5",
+      "title": "Claude Opus 5.5",
+      "content_text": "The first model in the Claude 5.5 family. Anthropic positions it as the strongest daily driver, saying it performs near Fable 5.1 on most work at a lower cost.",
+      "date_published": "2026-09-22",
+      "authors": [
+        {
+          "name": "anthropic"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "gpt-6-luna",
+      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+      "title": "GPT-6 Luna",
+      "content_text": "Released alongside Sol, Luna is the efficient, lower-cost GPT-6 model for high-volume, well-scoped tasks.",
+      "date_published": "2026-09-22",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "openai"
+      ]
+    },
+    {
+      "id": "gpt-6-sol",
+      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+      "title": "GPT-6 Sol",
+      "content_text": "OpenAI expanded the GPT-6 family with GPT-6 Sol, a balanced model for everyday complex work.",
+      "date_published": "2026-09-22",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "openai"
+      ]
+    },
+    {
+      "id": "grok-4-7",
+      "url": "https://x.ai/news/grok-4-7",
+      "title": "Grok 4.7",
+      "content_text": "xAI’s frontier model, presented for coding, agentic tasks, and knowledge work, with a 500,000-token context window according to the lab.",
+      "date_published": "2026-09-21",
+      "authors": [
+        {
+          "name": "xai"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "xai"
+      ]
+    },
+    {
+      "id": "astra-for-law",
+      "url": "https://openai.com/index/astra-for-law",
+      "title": "Astra for Law",
+      "content_text": "OpenAI released a specialized Astra model for legal work, including legal research and drafting.",
+      "date_published": "2026-09-17",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "openai"
+      ]
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "url": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/",
+      "title": "DeepSeek-V4.1-Flash",
+      "content_text": "DeepSeek released V4.1-Flash, described by the lab as a faster, more efficient multimodal model, available through the DeepSeek API. Reuters also reported the launch on the same day.",
+      "date_published": "2026-09-10",
+      "authors": [
+        {
+          "name": "deepseek"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "deepseek"
+      ]
+    },
+    {
+      "id": "gpt-6-astra",
+      "url": "https://openai.com/index/gpt-6-astra",
+      "title": "GPT-6 Astra",
+      "content_text": "OpenAI introduced the flagship of its GPT-6 family, aimed at reasoning, coding, and computer use, and rolled it out through the API, ChatGPT, Azure, and AWS.",
+      "date_published": "2026-09-03",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "openai"
+      ]
+    },
+    {
+      "id": "claude-fable-5-1",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+      "title": "Claude Fable 5.1",
+      "content_text": "Anthropic upgraded the Fable line for the most demanding technical work and made it broadly available. The same post introduced Mythos 5.1, with fewer safeguards.",
+      "date_published": "2026-09-01",
+      "authors": [
+        {
+          "name": "anthropic"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "claude-mythos-5-1",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+      "title": "Claude Mythos 5.1",
+      "content_text": "The same underlying model as Fable 5.1, with reduced cybersecurity and biology safeguards, available only to vetted organizations.",
+      "date_published": "2026-09-01",
+      "authors": [
+        {
+          "name": "anthropic"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "kimi-k3",
+      "url": "https://www.kimi.ai/blog/kimi-k3",
+      "title": "Kimi K3",
+      "content_text": "Moonshot released Kimi K3, an open frontier model. The technical blog describes about 2.8 trillion parameters, native vision, and a 1-million-token context, with weights planned by 27 July 2026. Reuters reported the launch.",
+      "date_published": "2026-07-17",
+      "authors": [
+        {
+          "name": "moonshot"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "moonshot"
+      ]
+    },
+    {
+      "id": "minimax-m3",
+      "url": "https://www.minimax.io/blog/minimax-m3",
+      "title": "MiniMax M3",
+      "content_text": "MiniMax released the open-weight M3 model. The lab highlights coding and agentic skill, a 1-million-token context, native image and video input, and the ability to operate a desktop computer.",
+      "date_published": "2026-06-01",
+      "authors": [
+        {
+          "name": "minimax"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "minimax"
+      ]
+    }
+  ]
+}

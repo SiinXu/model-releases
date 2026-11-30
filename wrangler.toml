@@ -1,0 +1,11 @@
+name = "model-releases"
+main = "src/worker.js"
+compatibility_date = "2026-11-29"
+account_id = "b6f78e421222341e2f28ded2341ab3cf"
+workers_dev = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"

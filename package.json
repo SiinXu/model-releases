@@ -1,0 +1,14 @@
+{
+  "name": "model-releases",
+  "private": true,
+  "type": "module",
+  "description": "模型发布日历 / Model Release Calendar — Incidental AI",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "update": "node scripts/update.mjs && node scripts/build.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

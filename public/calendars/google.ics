@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — google
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:gemini-4-neon@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Gemini 4 Neon (google)
+DESCRIPTION:A faster\, lower-cost Gemini 4 frontier model for complex sof
+ tware engineering\, knowledge work\, and science workflows\, offered on 
+ the paid Gemini API tier.\nSource: https://blog.google/innovation-and-ai
+ /models-and-research/gemini-models/introducing-gemini-4-neon/
+URL:https://blog.google/innovation-and-ai/models-and-research/gemini-mode
+ ls/introducing-gemini-4-neon/
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-hydrogen@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Gemini 4 Hydrogen (google)
+DESCRIPTION:A faster\, lower-cost Gemini 4 model for everyday coding and 
+ agentic workflows\, with a 1-million-token context\, rolled out across a
+  wider set of product tiers.\nSource: https://blog.google/innovation-and
+ -ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
+URL:https://blog.google/innovation-and-ai/models-and-research/gemini-mode
+ ls/introducing-gemini-4-hydrogen/
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-carbon@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Gemini 4 Carbon (google)
+DESCRIPTION:Google calls this its strongest model of the moment\, aimed a
+ t long-horizon agentic work\, complex software engineering\, and scienti
+ fic reasoning\, on the paid API and Ultra plans.\nSource: https://blog.g
+ oogle/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbo
+ n-now-available/
+URL:https://blog.google/innovation-and-ai/models-and-research/gemini-mode
+ ls/gemini-4-carbon-now-available/
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-argon@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Gemini 4 Argon (google)
+DESCRIPTION:A Gemini 4 frontier model from Google DeepMind. It was first 
+ offered to trusted cyber defenders\, then made more widely available to 
+ developers and enterprises on 13 October 2026.\nSource: https://blog.goo
+ gle/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/
+URL:https://blog.google/innovation-and-ai/models-and-research/gemini-mode
+ ls/gemini-4-argon/
+END:VEVENT
+END:VCALENDAR
