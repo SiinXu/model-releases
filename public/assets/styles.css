@@ -261,6 +261,7 @@ body.is-locked { overflow: hidden; }
 }
 :lang(ru) .site-title, :lang(de) .site-title, :lang(fr) .site-title, :lang(es) .site-title, :lang(pt) .site-title { font-size: clamp(2.3rem, 4.6vw, 4.5rem); }
 :lang(zh-Hans) .site-title, :lang(zh-Hant) .site-title, :lang(ja) .site-title, :lang(ko) .site-title { font-weight: 500; letter-spacing: 0.02em; line-height: 1.12; }
+:lang(ko) .site-title, :lang(ko) h2, :lang(ko) h3 { word-break: keep-all; overflow-wrap: anywhere; }
 .tagline {
   margin: 1.1rem 0 0;
   max-width: 30rem;
