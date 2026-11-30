@@ -58,7 +58,7 @@
   <div class="wrap">
     <p>Un calendrier non officiel tenu par Incidental AI, qui recense les sorties confirmées, les dates annoncées et les rumeurs assorties d’une source publique.</p>
     <p>Ce site n’est affilié à aucun des laboratoires cités. Il n’y a ni paiement ni lien d’affiliation. Chaque entrée renvoie à une source originale, et non seulement à un agrégateur.</p>
-    <p>Un workflow GitHub Actions récupère chaque heure les flux RSS officiels, Hugging Face et GitHub Releases, puis les fusionne avec un fichier source relu à la main. L’exécution n’appelle aucune API d’IA payante.</p>
+    <p>Un cron Cloudflare Worker récupère chaque heure les flux RSS officiels, les fusionne avec un fichier source curaté et enregistre le résultat dans Workers KV. Les pages, l’ICS et le RSS lisent KV et, en cas d’échec, reviennent à la source incluse. Aucune API d’IA payante n’est appelée.</p>
     <p>Les sources principales sont les blogs et communiqués officiels des laboratoires, Hugging Face, GitHub Releases, ainsi que des évaluations indépendantes comme LMArena et Artificial Analysis.</p>
     <p>Incidental AI · XU SIYIN</p>
   </div>

@@ -17,4 +17,16 @@ DESCRIPTION:DeepSeek released V4.1-Flash\, described by the lab as a fast
  w.deepseek.com/en/news/deepseek-v4-1-flash/
 URL:https://www.deepseek.com/en/news/deepseek-v4-1-flash/
 END:VEVENT
+BEGIN:VEVENT
+UID:deepseek-v4-1-pro@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:DeepSeek-V4.1-Pro (deepseek)
+DESCRIPTION:DeepSeek’s official API announcement for V4.1-Flash\, publish
+ ed September 10\, 2026\, says routing of deepseek-v4-pro requests to V4.
+ 1-Flash “will continue until V4.1-Pro launches.” No release date is give
+ n.\nSource: https://api-docs.deepseek.com/news/news260910/
+URL:https://api-docs.deepseek.com/news/news260910/
+END:VEVENT
 END:VCALENDAR

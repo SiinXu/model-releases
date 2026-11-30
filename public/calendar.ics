@@ -161,6 +161,32 @@ URL:https://blog.google/innovation-and-ai/models-and-research/gemini-mode
  ls/gemini-4-carbon-now-available/
 END:VEVENT
 BEGIN:VEVENT
+UID:grok-4-8@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Grok 4.8 (xai)
+DESCRIPTION:On November 10\, 2026\, Elon Musk wrote that Grok 4.8 had fin
+ ished pre-training\, was in reinforcement learning\, and would begin a l
+ imited rollout to Bot users later that week. xAI has not published a dat
+ e for a general or API release.\nSource: https://x.com/elonmusk/status/2
+ 120088070443655190
+URL:https://x.com/elonmusk/status/2120088070443655190
+END:VEVENT
+BEGIN:VEVENT
+UID:grok-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Grok 5 (xai)
+DESCRIPTION:TeslaNorth reported that\, in a November 10\, 2026 reply\, El
+ on Musk said Grok 5 “should exceed Opus 5.5 and maybe that happens in 2 
+ or 3 months.” That is an estimate\, not an official release date from xA
+ I. Treat the original report as the source of truth.\nSource: https://te
+ slanorth.com/2026/11/10/grok-4-8-coming-this-week-rebuild/
+URL:https://teslanorth.com/2026/11/10/grok-4-8-coming-this-week-rebuild/
+END:VEVENT
+BEGIN:VEVENT
 UID:claude-fable-5-2@model-releases
 DTSTAMP:20261129T223000Z
 DTSTART;VALUE=DATE:20261109
@@ -324,6 +350,34 @@ DESCRIPTION:OpenAI expanded the GPT-6 family with GPT-6 Sol\, a balanced
 URL:https://openai.com/index/introducing-gpt-6-sol-and-luna
 END:VEVENT
 BEGIN:VEVENT
+UID:qwen-4-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Qwen 4.5 (qwen)
+DESCRIPTION:At the September 22\, 2026 Apsara Conference\, Alibaba announ
+ ced a roadmap for the upcoming Qwen 4.5 model series\, projected to scal
+ e to 5 to 10 trillion parameters. No release date was published.\nSource
+ : https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-
+ full-stack-ai-strategy
+URL:https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on
+ -full-stack-ai-strategy
+END:VEVENT
+BEGIN:VEVENT
+UID:qwen-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Qwen 5 (qwen)
+DESCRIPTION:At the same September 22\, 2026 Apsara Conference\, Alibaba a
+ lso named the upcoming Qwen 5 model series on its full-stack AI roadmap\
+ , with the same 5-to-10-trillion-parameter scale target. No release date
+  was published.\nSource: https://www.alibabacloud.com/en/press-room/alib
+ aba-unveils-roadmap-on-full-stack-ai-strategy
+URL:https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on
+ -full-stack-ai-strategy
+END:VEVENT
+BEGIN:VEVENT
 UID:grok-4-7@model-releases
 DTSTAMP:20261129T223000Z
 DTSTART;VALUE=DATE:20260921
@@ -356,6 +410,18 @@ DESCRIPTION:DeepSeek released V4.1-Flash\, described by the lab as a fast
  I. Reuters also reported the launch on the same day.\nSource: https://ww
  w.deepseek.com/en/news/deepseek-v4-1-flash/
 URL:https://www.deepseek.com/en/news/deepseek-v4-1-flash/
+END:VEVENT
+BEGIN:VEVENT
+UID:deepseek-v4-1-pro@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:DeepSeek-V4.1-Pro (deepseek)
+DESCRIPTION:DeepSeek’s official API announcement for V4.1-Flash\, publish
+ ed September 10\, 2026\, says routing of deepseek-v4-pro requests to V4.
+ 1-Flash “will continue until V4.1-Pro launches.” No release date is give
+ n.\nSource: https://api-docs.deepseek.com/news/news260910/
+URL:https://api-docs.deepseek.com/news/news260910/
 END:VEVENT
 BEGIN:VEVENT
 UID:gpt-6-astra@model-releases

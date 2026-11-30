@@ -56,7 +56,7 @@
   <div class="wrap">
     <p>Incidental AI가 유지하는 비공식 캘린더로, 확인된 출시, 발표된 일정, 출처가 있는 소문을 다룹니다.</p>
     <p>이 사이트는 수록된 연구소와 제휴하지 않습니다. 결제와 제휴 링크가 없습니다. 모든 항목은 원문 출처로 연결되며, 모아보기 사이트만 링크하지 않습니다.</p>
-    <p>GitHub Actions가 매시간 공식 RSS, Hugging Face, GitHub Releases를 가져와 검수한 시드 데이터와 병합합니다. 실행 중 유료 AI API는 호출하지 않습니다.</p>
+    <p>Cloudflare Worker cron이 매시간 공식 RSS를 가져와 큐레이션된 시드와 병합한 뒤 Workers KV에 저장합니다. 페이지, ICS, RSS는 KV를 읽고, 가져오기에 실패하면 함께 배포된 시드로 돌아갑니다. 유료 AI API는 호출하지 않습니다.</p>
     <p>주요 출처는 각 연구소의 공식 블로그와 발표, Hugging Face, GitHub Releases, 그리고 LMArena와 Artificial Analysis 같은 독립 평가입니다.</p>
     <p>Incidental AI · XU SIYIN</p>
   </div>

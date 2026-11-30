@@ -227,6 +227,40 @@
       ]
     },
     {
+      "id": "grok-4-8",
+      "url": "https://x.com/elonmusk/status/2120088070443655190",
+      "title": "Grok 4.8",
+      "content_text": "On November 10, 2026, Elon Musk wrote that Grok 4.8 had finished pre-training, was in reinforcement learning, and would begin a limited rollout to Bot users later that week. xAI has not published a date for a general or API release.",
+      "date_published": "2026-11-10",
+      "authors": [
+        {
+          "name": "xai"
+        }
+      ],
+      "tags": [
+        "model",
+        "upcoming",
+        "xai"
+      ]
+    },
+    {
+      "id": "grok-5",
+      "url": "https://teslanorth.com/2026/11/10/grok-4-8-coming-this-week-rebuild/",
+      "title": "Grok 5",
+      "content_text": "TeslaNorth reported that, in a November 10, 2026 reply, Elon Musk said Grok 5 “should exceed Opus 5.5 and maybe that happens in 2 or 3 months.” That is an estimate, not an official release date from xAI. Treat the original report as the source of truth.",
+      "date_published": "2026-11-10",
+      "authors": [
+        {
+          "name": "xai"
+        }
+      ],
+      "tags": [
+        "model",
+        "rumor",
+        "xai"
+      ]
+    },
+    {
       "id": "claude-fable-5-2",
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "title": "Claude Fable 5.2",
@@ -465,6 +499,40 @@
       ]
     },
     {
+      "id": "qwen-4-5",
+      "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy",
+      "title": "Qwen 4.5",
+      "content_text": "At the September 22, 2026 Apsara Conference, Alibaba announced a roadmap for the upcoming Qwen 4.5 model series, projected to scale to 5 to 10 trillion parameters. No release date was published.",
+      "date_published": "2026-09-22",
+      "authors": [
+        {
+          "name": "qwen"
+        }
+      ],
+      "tags": [
+        "model",
+        "upcoming",
+        "qwen"
+      ]
+    },
+    {
+      "id": "qwen-5",
+      "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy",
+      "title": "Qwen 5",
+      "content_text": "At the same September 22, 2026 Apsara Conference, Alibaba also named the upcoming Qwen 5 model series on its full-stack AI roadmap, with the same 5-to-10-trillion-parameter scale target. No release date was published.",
+      "date_published": "2026-09-22",
+      "authors": [
+        {
+          "name": "qwen"
+        }
+      ],
+      "tags": [
+        "model",
+        "upcoming",
+        "qwen"
+      ]
+    },
+    {
       "id": "grok-4-7",
       "url": "https://x.ai/news/grok-4-7",
       "title": "Grok 4.7",
@@ -512,6 +580,23 @@
       "tags": [
         "model",
         "released",
+        "deepseek"
+      ]
+    },
+    {
+      "id": "deepseek-v4-1-pro",
+      "url": "https://api-docs.deepseek.com/news/news260910/",
+      "title": "DeepSeek-V4.1-Pro",
+      "content_text": "DeepSeek’s official API announcement for V4.1-Flash, published September 10, 2026, says routing of deepseek-v4-pro requests to V4.1-Flash “will continue until V4.1-Pro launches.” No release date is given.",
+      "date_published": "2026-09-10",
+      "authors": [
+        {
+          "name": "deepseek"
+        }
+      ],
+      "tags": [
+        "model",
+        "upcoming",
         "deepseek"
       ]
     },

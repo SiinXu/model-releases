@@ -56,7 +56,7 @@
   <div class="wrap">
     <p>An unofficial calendar maintained by Incidental AI, covering confirmed releases, announced dates, and rumors that have a public source.</p>
     <p>This site is not affiliated with the labs listed. There are no payments and no affiliate links. Every entry links to an original source, not just an aggregator.</p>
-    <p>A GitHub Actions workflow fetches official RSS feeds, Hugging Face, and GitHub Releases every hour and merges them with a curated seed file. The run does not call any paid AI API.</p>
+    <p>A Cloudflare Worker cron job fetches official RSS feeds every hour, merges them with a curated seed file, and stores the result in Workers KV. Pages, ICS, and RSS read KV and fall back to the bundled seed if a fetch fails. The run does not call any paid AI API.</p>
     <p>Primary sources include official lab blogs and press posts, Hugging Face, GitHub Releases, and independent evaluations such as LMArena and Artificial Analysis.</p>
     <p>Incidental AI · XU SIYIN</p>
   </div>

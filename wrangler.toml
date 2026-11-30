@@ -9,3 +9,20 @@ directory = "./public"
 binding = "ASSETS"
 html_handling = "auto-trailing-slash"
 not_found_handling = "404-page"
+run_worker_first = [
+  "/api/*",
+  "/data/*",
+  "/feed.json",
+  "/feed.xml",
+  "/calendar.ics",
+  "/calendars/*",
+  "/robots.txt",
+]
+
+[triggers]
+crons = ["0 * * * *"]
+
+# KV namespace id is filled in after `wrangler kv namespace create`.
+# [[kv_namespaces]]
+# binding = "SYNC"
+# id = "REPLACE"

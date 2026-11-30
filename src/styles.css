@@ -593,6 +593,8 @@ html[data-theme="dark"] .tab[aria-pressed="true"] {
 }
 .tile.is-dark .when .num { color: var(--red); }
 .tile.is-red .when .num { color: #fff; }
+.tile .when.is-undated { flex-direction: column; gap: 0.15rem; }
+.tile .when.is-undated .mon { text-transform: none; letter-spacing: 0.02em; font-size: 0.82rem; }
 .tile .when .mon {
   font-size: 0.78rem;
   letter-spacing: 0.08em;
@@ -763,7 +765,8 @@ html[data-theme="dark"] .tab[aria-pressed="true"] {
   text-wrap: balance;
 }
 .entry-page .lead { font-size: 1.12rem; max-width: 40rem; color: var(--ink); }
-.entry-page .meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; color: var(--muted); margin-bottom: 0.8rem; }
+.entry-page .meta, .dialog .meta { display: flex; flex-wrap: wrap; gap: 0.45rem 0.85rem; color: var(--muted); margin-bottom: 0.8rem; }
+.dialog .meta { margin: 0 0 0.7rem; }
 .note {
   background: var(--cream);
   border-radius: var(--radius-sm);
@@ -891,7 +894,7 @@ body.is-locked { overflow: hidden; }
     gap: 1.4rem;
     padding-top: 0.6rem;
   }
-  .hv-bento { min-height: 420px; }
+  .hv-bento { min-height: 0; }
   .tile-xl { flex-direction: column; }
   .tile-xl .tile-art { flex-basis: auto; height: 12rem; min-height: 0; }
   .entry-hero { grid-template-columns: 1fr; }
@@ -903,18 +906,34 @@ body.is-locked { overflow: hidden; }
   .tab-row { grid-template-columns: 1fr; gap: 0.25rem; }
 }
 @media (max-width: 620px) {
+  :root { --gutter: 1.15rem; }
   .tile-xl, .tile-lg, .tile-md { grid-column: span 12; }
   .tile-sm, .tile-half { grid-column: span 6; min-height: 13rem; }
+  .hero-visual { width: 100%; max-width: 100%; }
   .hv-bento {
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 120px minmax(200px, auto) 100px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    grid-template-rows: 10.75rem;
     min-height: 0;
+    gap: 0.55rem;
   }
-  .hv-disc { grid-column: 1; grid-row: 1 / span 2; }
-  .hv-orbits { grid-column: 2; grid-row: 1; }
-  .hv-date { grid-column: 2; grid-row: 2; }
-  .hv-bars { grid-column: 1; grid-row: 3; }
-  .hv-seal { grid-column: 2; grid-row: 3; }
+  .hv-disc { grid-column: 1; grid-row: 1; }
+  .hv-date {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+    padding: 0.65rem 0.7rem 0.55rem;
+    container-type: inline-size;
+  }
+  .hv-orbits, .hv-bars, .hv-seal { display: none; }
+  .hv-day {
+    font-size: clamp(3.15rem, 44cqi, 4.35rem);
+    line-height: 0.82;
+    letter-spacing: -0.06em;
+    max-width: 100%;
+  }
+  .hv-meta { margin-top: 0.4rem; font-size: 0.68rem; letter-spacing: 0.12em; }
+  .topbar { gap: 0.5rem; }
+  .tool-btn { padding: 0 0.7rem; }
   .month-board { gap: 0.3rem; }
   .day-slot { min-height: 3.6rem; }
   .day-tile { min-height: 4.2rem; padding: 0.35rem; }

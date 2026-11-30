@@ -74,7 +74,11 @@
     if (mins < 1) return t("updatedJustNow");
     if (mins < 60) return t("updatedMinutesAgo", { n: mins });
     const hours = Math.round(mins / 60);
-    if (hours < 48) return t("updatedHoursAgo", { n: hours });
+    if (hours < 48) {
+      let label = t("updatedHoursAgo", { n: hours });
+      if (hours === 1) label = label.replace("hours", "hour").replace("heures", "heure").replace("horas", "hora");
+      return label;
+    }
     return t("updatedDaysAgo", { n: Math.round(hours / 24) });
   }
   function tickUpdated() {
@@ -200,10 +204,17 @@
       return { e: e, size: "sm" };
     });
   }
+  function featuredSort(a, b) {
+    const au = a.undated ? 1 : 0;
+    const bu = b.undated ? 1 : 0;
+    if (au !== bu) return au - bu;
+    if (a.date !== b.date) return a.date < b.date ? -1 : 1;
+    return a.name.localeCompare(b.name);
+  }
   function pickFeatured(list) {
-    const upcoming = list.filter((e) => e.status === "upcoming").sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+    const upcoming = list.filter((e) => e.status === "upcoming").sort(featuredSort);
     const released = list.filter((e) => e.status === "released").sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
-    const up = upcoming.slice(0, 3);
+    const up = upcoming.slice(0, 4);
     const rel = released.slice(0, 4);
     const ids = new Set(up.concat(rel).map((e) => e.id));
     return { up: up, rel: rel, ids: ids };
@@ -237,7 +248,7 @@
     let html = "";
     if (feat.up.length) {
       html += '<section class="spotlight" id="spotlight-upcoming"><h2 class="section-kicker">' + escapeHtml(t("featuredUpcoming")) + '</h2><div class="bento">' +
-        feat.up.map((e, i) => cardHtml(e, ["xl", "lg", "md"][i] || "sm")).join("") + "</div></section>";
+        feat.up.map((e, i) => cardHtml(e, ["xl", "lg", "md", "half"][i] || "sm")).join("") + "</div></section>";
     }
     if (feat.rel.length) {
       html += '<section class="spotlight" id="spotlight-released"><h2 class="section-kicker">' + escapeHtml(t("featuredReleased")) + '</h2><div class="bento">' +
@@ -261,11 +272,14 @@
     const statusLabel = e.status === "released" ? t("statusReleased") : e.status === "upcoming" ? t("statusUpcoming") : t("statusRumor");
     const typeLabel = e.type === "event" ? t("typeEvent") : t("typeModel");
     const summary = size === "sm" ? "" : "<p>" + escapeHtml(summaryOf(e)) + "</p>";
+    const when = e.undated
+      ? '<div class="when is-undated"><span class="mon">' + escapeHtml(t("noOfficialDate")) + '</span><span class="mon">' + escapeHtml(t("announcedOn", { date: d.mon })) + "</span></div>"
+      : '<div class="when"><span class="num">' + escapeHtml(d.num) + '</span><span class="mon">' + escapeHtml(d.mon) + "</span></div>";
     return (
       '<article class="tile tile-' + size + toneClass(e, size) + ' card" data-id="' + escapeAttr(e.id) + '">' +
       '<a class="card-link" href="' + entryHref(e.id) + '" data-id="' + escapeAttr(e.id) + '"><span class="visually-hidden">' + escapeHtml(e.name) + "</span></a>" +
       '<div class="tile-art">' + markSvg(e.id, e.status) + "</div>" +
-      '<div class="tile-body"><div class="when"><span class="num">' + escapeHtml(d.num) + '</span><span class="mon">' + escapeHtml(d.mon) + "</span></div>" +
+      '<div class="tile-body">' + when +
       '<div class="meta"><span>' + escapeHtml(labName(e.lab)) + "</span><span>" + escapeHtml(typeLabel) + '</span><span class="' + badge + '">' + escapeHtml(statusLabel) + "</span></div>" +
       "<h3>" + escapeHtml(e.name) + "</h3>" + summary + "</div></article>"
     );
@@ -567,6 +581,38 @@
     document.head.appendChild(s);
   }
 
+  async function hydrateFromApi() {
+    try {
+      const all = [];
+      let page = 1;
+      let total = Infinity;
+      let updatedAt = "";
+      while (all.length < total && page <= 12) {
+        const res = await fetch("/api/releases?page=" + page + "&limit=20", { credentials: "same-origin" });
+        if (!res.ok) break;
+        const j = await res.json();
+        if (j.updatedAt) updatedAt = j.updatedAt;
+        total = typeof j.total === "number" ? j.total : all.length;
+        const batch = Array.isArray(j.entries) ? j.entries : [];
+        all.push.apply(all, batch);
+        if (!batch.length) break;
+        page += 1;
+      }
+      if (!all.length) return false;
+      entries.splice(0, entries.length);
+      Array.prototype.push.apply(entries, all);
+      DATA.entries = entries;
+      if (updatedAt) {
+        DATA.updatedAt = updatedAt;
+        const el = $("#updated-at");
+        if (el) el.setAttribute("data-iso", updatedAt);
+      }
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
   function init() {
     addVisuallyHiddenCss();
     initTheme();
@@ -578,12 +624,15 @@
     if (st.e || st.lab !== "all" || st.type !== "all" || st.status !== "all" || st.view === "month") {
       render();
     } else {
-      // Static cards already in the HTML; still bind count
       const count = $("#count-line");
       if (count) count.textContent = t("entriesCount", { n: filtered().length });
     }
-    // If landing with ?e=, open
     if (st.e) openModal(st.e, { push: false });
+    hydrateFromApi().then(function (ok) {
+      if (!ok) return;
+      tickUpdated();
+      render();
+    });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

@@ -17,4 +17,32 @@ DESCRIPTION:Alibaba unveiled Qwen4-Max\, a flagship multimodal model. The
  ocument-2060139246777270272
 URL:https://www.alibabagroup.com/en-US/document-2060139246777270272
 END:VEVENT
+BEGIN:VEVENT
+UID:qwen-4-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Qwen 4.5 (qwen)
+DESCRIPTION:At the September 22\, 2026 Apsara Conference\, Alibaba announ
+ ced a roadmap for the upcoming Qwen 4.5 model series\, projected to scal
+ e to 5 to 10 trillion parameters. No release date was published.\nSource
+ : https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-
+ full-stack-ai-strategy
+URL:https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on
+ -full-stack-ai-strategy
+END:VEVENT
+BEGIN:VEVENT
+UID:qwen-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Qwen 5 (qwen)
+DESCRIPTION:At the same September 22\, 2026 Apsara Conference\, Alibaba a
+ lso named the upcoming Qwen 5 model series on its full-stack AI roadmap\
+ , with the same 5-to-10-trillion-parameter scale target. No release date
+  was published.\nSource: https://www.alibabacloud.com/en/press-room/alib
+ aba-unveils-roadmap-on-full-stack-ai-strategy
+URL:https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on
+ -full-stack-ai-strategy
+END:VEVENT
 END:VCALENDAR

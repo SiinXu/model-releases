@@ -1141,6 +1141,136 @@
         "pt": "A GPU Technology Conference da NVIDIA. O sítio oficial indica a reunião de 2027 em San José de 14 a 18 de março.",
         "ru": "Конференция NVIDIA по GPU-технологиям. Официальный сайт указывает встречу 2027 года в Сан-Хосе на 14–18 марта."
       }
+    },
+    {
+      "id": "grok-4-8",
+      "type": "model",
+      "status": "upcoming",
+      "lab": "xai",
+      "date": "2026-11-10",
+      "undated": true,
+      "name": "Grok 4.8",
+      "source": {
+        "title": "Elon Musk on Grok 4.8 pre-training and limited rollout",
+        "url": "https://x.com/elonmusk/status/2120088070443655190"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "On November 10, 2026, Elon Musk wrote that Grok 4.8 had finished pre-training, was in reinforcement learning, and would begin a limited rollout to Bot users later that week. xAI has not published a date for a general or API release.",
+        "zh-Hans": "2026 年 11 月 10 日，埃隆·马斯克发帖称 Grok 4.8 已完成预训练、正在进行强化学习，并将于当周晚些时候向 Bot 用户小范围推送。xAI 尚未公布全面或 API 发布日期。",
+        "zh-Hant": "2026 年 11 月 10 日，埃隆·馬斯克發文稱 Grok 4.8 已完成預訓練、正在進行強化學習，並將於當週稍晚向 Bot 使用者小範圍推出。xAI 尚未公布全面或 API 發布日期。",
+        "ja": "2026年11月10日、イーロン・マスク氏は Grok 4.8 の事前学習が終わり強化学習中で、その週のうちに Bot ユーザーへの限定配信を始めると書きました。xAI は一般公開や API の日程を発表していません。",
+        "ko": "2026년 11월 10일 일론 머스크는 Grok 4.8의 사전 학습이 끝났고 강화 학습 중이며 그주 후반 Bot 사용자에게 제한적으로 배포할 것이라고 적었습니다. xAI는 일반 또는 API 출시일을 발표하지 않았습니다.",
+        "es": "El 10 de noviembre de 2026, Elon Musk escribió que Grok 4.8 había terminado el preentrenamiento, estaba en aprendizaje por refuerzo y comenzaría un despliegue limitado a usuarios de Bot esa misma semana. xAI no ha publicado una fecha de lanzamiento general o de API.",
+        "fr": "Le 10 novembre 2026, Elon Musk a écrit que Grok 4.8 avait terminé son préentraînement, était en apprentissage par renforcement, et commencerait un déploiement limité auprès des utilisateurs Bot plus tard dans la semaine. xAI n’a pas publié de date de sortie générale ou d’API.",
+        "de": "Am 10. November 2026 schrieb Elon Musk, Grok 4.8 habe das Vortraining abgeschlossen, befinde sich im Verstärkungslernen und werde später in jener Woche begrenzt an Bot-Nutzer ausgerollt. xAI hat kein Datum für eine allgemeine oder API-Veröffentlichung genannt.",
+        "pt": "Em 10 de novembro de 2026, Elon Musk escreveu que o Grok 4.8 havia concluído o pré-treino, estava em aprendizado por reforço e começaria uma liberação limitada para usuários do Bot mais tarde naquela semana. A xAI não publicou data para um lançamento geral ou de API.",
+        "ru": "10 ноября 2026 года Илон Маск написал, что у Grok 4.8 закончено предобучение, идёт обучение с подкреплением, и позднее на той неделе начнётся ограниченный доступ для пользователей Bot. xAI не публиковала дату общего или API-релиза."
+      }
+    },
+    {
+      "id": "grok-5",
+      "type": "model",
+      "status": "rumor",
+      "lab": "xai",
+      "date": "2026-11-10",
+      "undated": true,
+      "name": "Grok 5",
+      "source": {
+        "title": "Grok 4.8 Is Coming This Week After a Full Rebuild, Says Musk",
+        "url": "https://teslanorth.com/2026/11/10/grok-4-8-coming-this-week-rebuild/"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "TeslaNorth reported that, in a November 10, 2026 reply, Elon Musk said Grok 5 “should exceed Opus 5.5 and maybe that happens in 2 or 3 months.” That is an estimate, not an official release date from xAI. Treat the original report as the source of truth.",
+        "zh-Hans": "TeslaNorth 报道，马斯克在 2026 年 11 月 10 日的回复中称 Grok 5「应该会超过 Opus 5.5，也许需要两三个月」。这只是估测，并非 xAI 公布的正式发布日期。请以原始报道为准。",
+        "zh-Hant": "TeslaNorth 報導，馬斯克在 2026 年 11 月 10 日的回覆中稱 Grok 5「應該會超過 Opus 5.5，也許需要兩三個月」。這只是估測，並非 xAI 公布的正式發布日期。請以原始報導為準。",
+        "ja": "TeslaNorth によると、マスク氏は 2026年11月10日の返信で、Grok 5 は「Opus 5.5 を超えるはずで、それが2〜3か月後かもしれない」と述べました。公式の公開日ではなく見積もりです。一次報道を正確な出典として扱ってください。",
+        "ko": "TeslaNorth에 따르면, 머스크는 2026년 11월 10일 답글에서 Grok 5가 “Opus 5.5를 넘어설 것이며 아마 두세 달 안에 그럴 수 있다”고 했습니다. 이는 추정치이며 xAI의 공식 출시일이 아닙니다. 원 보도를 기준으로 삼으세요.",
+        "es": "TeslaNorth informó que, en una respuesta del 10 de noviembre de 2026, Elon Musk dijo que Grok 5 «debería superar a Opus 5.5 y tal vez eso ocurra en 2 o 3 meses». Es una estimación, no una fecha oficial de xAI. Tome el reportaje original como fuente.",
+        "fr": "TeslaNorth a rapporté que, dans une réponse du 10 novembre 2026, Elon Musk a dit que Grok 5 « devrait dépasser Opus 5.5 et que cela arrivera peut-être dans 2 ou 3 mois ». Il s’agit d’une estimation, pas d’une date officielle de xAI. Considérez le reportage original comme la source.",
+        "de": "TeslaNorth berichtete, Elon Musk habe in einer Antwort vom 10. November 2026 gesagt, Grok 5 „sollte Opus 5.5 übertreffen, und vielleicht passiert das in 2 oder 3 Monaten“. Das ist eine Schätzung, kein offizielles Datum von xAI. Maßgeblich ist der Originalbericht.",
+        "pt": "A TeslaNorth relatou que, em uma resposta de 10 de novembro de 2026, Elon Musk disse que o Grok 5 “deve superar o Opus 5.5 e talvez isso aconteça em 2 ou 3 meses”. É uma estimativa, não uma data oficial da xAI. Trate a reportagem original como a fonte.",
+        "ru": "TeslaNorth сообщил, что 10 ноября 2026 года в ответе Илон Маск сказал: Grok 5 «должен превзойти Opus 5.5, и, возможно, это случится через 2–3 месяца». Это оценка, а не официальная дата xAI. Ориентируйтесь на исходный материал."
+      }
+    },
+    {
+      "id": "deepseek-v4-1-pro",
+      "type": "model",
+      "status": "upcoming",
+      "lab": "deepseek",
+      "date": "2026-09-10",
+      "undated": true,
+      "name": "DeepSeek-V4.1-Pro",
+      "source": {
+        "title": "DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient",
+        "url": "https://api-docs.deepseek.com/news/news260910/"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "DeepSeek’s official API announcement for V4.1-Flash, published September 10, 2026, says routing of deepseek-v4-pro requests to V4.1-Flash “will continue until V4.1-Pro launches.” No release date is given.",
+        "zh-Hans": "DeepSeek 于 2026 年 9 月 10 日发布的 V4.1-Flash 官方 API 公告写明：对 deepseek-v4-pro 请求的改道路由「将持续到 V4.1-Pro 上线」。未给出发布日期。",
+        "zh-Hant": "DeepSeek 於 2026 年 9 月 10 日發布的 V4.1-Flash 官方 API 公告寫明：對 deepseek-v4-pro 請求的改道路由「將持續到 V4.1-Pro 上線」。未給出發布日期。",
+        "ja": "DeepSeek が 2026年9月10日に出した V4.1-Flash の公式 API 告知には、deepseek-v4-pro へのリクエストを V4.1-Flash に回す措置は「V4.1-Pro が公開されるまで続く」とあります。公開日は示されていません。",
+        "ko": "DeepSeek가 2026년 9월 10일 공개한 V4.1-Flash 공식 API 공지는 deepseek-v4-pro 요청을 V4.1-Flash로 보내는 조치가 “V4.1-Pro가 출시될 때까지 계속된다”고 적습니다. 출시일은 없습니다.",
+        "es": "El anuncio oficial de la API de DeepSeek sobre V4.1-Flash, publicado el 10 de septiembre de 2026, dice que el enrutado de las solicitudes de deepseek-v4-pro hacia V4.1-Flash «continuará hasta que se lance V4.1-Pro». No indica fecha.",
+        "fr": "L’annonce officielle de l’API DeepSeek pour V4.1-Flash, publiée le 10 septembre 2026, indique que le routage des requêtes deepseek-v4-pro vers V4.1-Flash « se poursuivra jusqu’au lancement de V4.1-Pro ». Aucune date n’est donnée.",
+        "de": "In der offiziellen API-Mitteilung zu V4.1-Flash vom 10. September 2026 schreibt DeepSeek, die Umleitung von deepseek-v4-pro-Anfragen auf V4.1-Flash „gilt, bis V4.1-Pro erscheint“. Ein Datum fehlt.",
+        "pt": "O anúncio oficial da API da DeepSeek sobre o V4.1-Flash, publicado em 10 de setembro de 2026, diz que o redirecionamento de pedidos deepseek-v4-pro para o V4.1-Flash “continuará até o lançamento do V4.1-Pro”. Não há data.",
+        "ru": "В официальном объявлении DeepSeek API о V4.1-Flash от 10 сентября 2026 года сказано, что перенаправление запросов deepseek-v4-pro на V4.1-Flash «будет продолжаться, пока не выйдет V4.1-Pro». Даты нет."
+      }
+    },
+    {
+      "id": "qwen-4-5",
+      "type": "model",
+      "status": "upcoming",
+      "lab": "qwen",
+      "date": "2026-09-22",
+      "undated": true,
+      "name": "Qwen 4.5",
+      "source": {
+        "title": "Alibaba Unveils Roadmap on Full-Stack AI Strategy from Chips, Cloud Infrastructure, Models to Agents",
+        "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "At the September 22, 2026 Apsara Conference, Alibaba announced a roadmap for the upcoming Qwen 4.5 model series, projected to scale to 5 to 10 trillion parameters. No release date was published.",
+        "zh-Hans": "在 2026 年 9 月 22 日的云栖大会上，阿里巴巴公布了即将推出的 Qwen 4.5 系列路线图，规模预计达到 5 万亿至 10 万亿参数。未公布发布日期。",
+        "zh-Hant": "在 2026 年 9 月 22 日的雲棲大會上，阿里巴巴公布了即將推出的 Qwen 4.5 系列路線圖，規模預計達到 5 兆至 10 兆參數。未公布發布日期。",
+        "ja": "2026年9月22日の雲栖大会で、アリババは今後の Qwen 4.5 シリーズのロードマップを発表し、規模は5兆〜10兆パラメータになると見込みました。公開日は示されていません。",
+        "ko": "2026년 9월 22일 윈치 콘퍼런스에서 알리바바는 향후 Qwen 4.5 시리즈 로드맵을 발표했고, 규모는 5조~10조 파라미터로 전망했습니다. 출시일은 없었습니다.",
+        "es": "En la conferencia Apsara del 22 de septiembre de 2026, Alibaba anunció una hoja de ruta para la próxima serie Qwen 4.5, prevista en una escala de 5 a 10 billones de parámetros. No se publicó fecha de lanzamiento.",
+        "fr": "Lors de la conférence Apsara du 22 septembre 2026, Alibaba a annoncé une feuille de route pour la future série Qwen 4.5, prévue pour atteindre 5 à 10 000 milliards de paramètres. Aucune date de sortie n’a été publiée.",
+        "de": "Auf der Apsara-Konferenz am 22. September 2026 kündigte Alibaba eine Roadmap für die kommende Qwen-4.5-Serie an, die auf 5 bis 10 Billionen Parameter ausgelegt sei. Ein Veröffentlichungsdatum wurde nicht genannt.",
+        "pt": "Na conferência Apsara de 22 de setembro de 2026, a Alibaba anunciou um roteiro para a futura série Qwen 4.5, prevista para chegar a 5–10 trilhões de parâmetros. Não foi publicada data de lançamento.",
+        "ru": "На конференции Apsara 22 сентября 2026 года Alibaba объявила дорожную карту будущей серии Qwen 4.5, которую планируют масштабировать до 5–10 трлн параметров. Даты релиза не было."
+      }
+    },
+    {
+      "id": "qwen-5",
+      "type": "model",
+      "status": "upcoming",
+      "lab": "qwen",
+      "date": "2026-09-22",
+      "undated": true,
+      "name": "Qwen 5",
+      "source": {
+        "title": "Alibaba Unveils Roadmap on Full-Stack AI Strategy from Chips, Cloud Infrastructure, Models to Agents",
+        "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "At the same September 22, 2026 Apsara Conference, Alibaba also named the upcoming Qwen 5 model series on its full-stack AI roadmap, with the same 5-to-10-trillion-parameter scale target. No release date was published.",
+        "zh-Hans": "在同一场 2026 年 9 月 22 日的云栖大会上，阿里巴巴还在全栈 AI 路线图中点名了即将推出的 Qwen 5 系列，规模目标同为 5 万亿至 10 万亿参数。未公布发布日期。",
+        "zh-Hant": "在同一場 2026 年 9 月 22 日的雲棲大會上，阿里巴巴還在全棧 AI 路線圖中點名了即將推出的 Qwen 5 系列，規模目標同為 5 兆至 10 兆參數。未公布發布日期。",
+        "ja": "同じ 2026年9月22日の雲栖大会で、アリババはフルスタック AI ロードマップに今後の Qwen 5 シリーズも掲げ、規模の目安は同じく5兆〜10兆パラメータとしました。公開日は示されていません。",
+        "ko": "같은 2026년 9월 22일 윈치 콘퍼런스에서 알리바바는 풀스택 AI 로드맵에 향후 Qwen 5 시리즈도 올렸고, 규모 목표는 마찬가지로 5조~10조 파라미터입니다. 출시일은 없었습니다.",
+        "es": "En la misma conferencia Apsara del 22 de septiembre de 2026, Alibaba también nombró la futura serie Qwen 5 en su hoja de ruta de IA de pila completa, con el mismo objetivo de 5 a 10 billones de parámetros. No se publicó fecha.",
+        "fr": "Lors de la même conférence Apsara du 22 septembre 2026, Alibaba a également inscrit la future série Qwen 5 dans sa feuille de route d’IA full-stack, avec le même objectif de 5 à 10 000 milliards de paramètres. Aucune date n’a été publiée.",
+        "de": "Auf derselben Apsara-Konferenz am 22. September 2026 nannte Alibaba auf der Full-Stack-KI-Roadmap auch die kommende Qwen-5-Serie, ebenfalls mit einem Ziel von 5 bis 10 Billionen Parametern. Ein Datum fehlt.",
+        "pt": "Na mesma conferência Apsara de 22 de setembro de 2026, a Alibaba também nomeou a futura série Qwen 5 no roteiro de IA full-stack, com a mesma meta de 5–10 trilhões de parâmetros. Não houve data.",
+        "ru": "На той же конференции Apsara 22 сентября 2026 года Alibaba также назвала будущую серию Qwen 5 в полной дорожной карте ИИ, с той же целью 5–10 трлн параметров. Даты релиза не было."
+      }
     }
   ]
 }

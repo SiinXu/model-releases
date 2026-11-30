@@ -197,11 +197,14 @@ function cardHtml(e, lang, size = "sm") {
     e.status === "released" ? t(lang, "statusReleased") : e.status === "upcoming" ? t(lang, "statusUpcoming") : t(lang, "statusRumor");
   const typeLabel = e.type === "event" ? t(lang, "typeEvent") : t(lang, "typeModel");
   const summary = size === "sm" ? "" : `<p>${esc(summaryOf(e, lang))}</p>`;
+  const when = e.undated
+    ? `<div class="when is-undated"><span class="mon">${esc(t(lang, "noOfficialDate"))}</span><span class="mon">${esc(t(lang, "announcedOn", { date: mon }))}</span></div>`
+    : `<div class="when"><span class="num">${d}</span><span class="mon">${esc(mon)}</span></div>`;
   return `<article class="tile tile-${size}${toneClass(e, size)} card" data-id="${esc(e.id)}">
   <a class="card-link" href="./e/${esc(e.id)}.html" data-id="${esc(e.id)}"><span class="visually-hidden">${esc(e.name)}</span></a>
   <div class="tile-art">${markSvg(e.id, e.status)}</div>
   <div class="tile-body">
-    <div class="when"><span class="num">${d}</span><span class="mon">${esc(mon)}</span></div>
+    ${when}
     <div class="meta"><span>${esc(labName(lang, e.lab))}</span><span>${esc(typeLabel)}</span><span class="badge badge-${esc(e.status)}">${esc(statusLabel)}</span></div>
     <h3>${esc(e.name)}</h3>
     ${summary}
@@ -209,10 +212,18 @@ function cardHtml(e, lang, size = "sm") {
 </article>`;
 }
 
+function featuredSort(a, b) {
+  const au = a.undated ? 1 : 0;
+  const bu = b.undated ? 1 : 0;
+  if (au !== bu) return au - bu;
+  if (a.date !== b.date) return a.date < b.date ? -1 : 1;
+  return a.name.localeCompare(b.name);
+}
+
 function pickFeatured() {
-  const upcoming = entries.filter((e) => e.status === "upcoming").sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+  const upcoming = entries.filter((e) => e.status === "upcoming").sort(featuredSort);
   const released = entries.filter((e) => e.status === "released").sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
-  const up = upcoming.slice(0, 3);
+  const up = upcoming.slice(0, 4);
   const rel = released.slice(0, 4);
   const ids = new Set([...up, ...rel].map((e) => e.id));
   return { up, rel, ids };
@@ -220,7 +231,7 @@ function pickFeatured() {
 
 function featuredHtml(lang) {
   const { up, rel } = pickFeatured();
-  const upSizes = ["xl", "lg", "md"];
+  const upSizes = ["xl", "lg", "md", "half"];
   const relSizes = ["lg", "md", "half", "half"];
   const upTiles = up.map((e, i) => cardHtml(e, lang, upSizes[i] || "sm")).join("");
   const relTiles = rel.map((e, i) => cardHtml(e, lang, relSizes[i] || "sm")).join("");
@@ -518,6 +529,40 @@ for (const f of fs.readdirSync(fontSrc)) {
   if (f.endsWith(".woff2")) fs.copyFileSync(path.join(fontSrc, f), path.join(fontDst, f));
 }
 write(path.join(publicDir, "data/releases.json"), JSON.stringify(data, null, 2));
+write(path.join(publicDir, "robots.txt"), `User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /data/
+Disallow: /feed.json
+`);
+
 write(path.join(root, "data/releases.json"), JSON.stringify(data, null, 2));
 
 write(

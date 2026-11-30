@@ -98,6 +98,20 @@
       <description>Google calls this its strongest model of the moment, aimed at long-horizon agentic work, complex software engineering, and scientific reasoning, on the paid API and Ultra plans.</description>
     </item>
     <item>
+      <title>Grok 4.8</title>
+      <link>https://x.com/elonmusk/status/2120088070443655190</link>
+      <guid isPermaLink="false">grok-4-8</guid>
+      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
+      <description>On November 10, 2026, Elon Musk wrote that Grok 4.8 had finished pre-training, was in reinforcement learning, and would begin a limited rollout to Bot users later that week. xAI has not published a date for a general or API release.</description>
+    </item>
+    <item>
+      <title>Grok 5</title>
+      <link>https://teslanorth.com/2026/11/10/grok-4-8-coming-this-week-rebuild/</link>
+      <guid isPermaLink="false">grok-5</guid>
+      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
+      <description>TeslaNorth reported that, in a November 10, 2026 reply, Elon Musk said Grok 5 “should exceed Opus 5.5 and maybe that happens in 2 or 3 months.” That is an estimate, not an official release date from xAI. Treat the original report as the source of truth.</description>
+    </item>
+    <item>
       <title>Claude Fable 5.2</title>
       <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
       <guid isPermaLink="false">claude-fable-5-2</guid>
@@ -196,6 +210,20 @@
       <description>OpenAI expanded the GPT-6 family with GPT-6 Sol, a balanced model for everyday complex work.</description>
     </item>
     <item>
+      <title>Qwen 4.5</title>
+      <link>https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy</link>
+      <guid isPermaLink="false">qwen-4-5</guid>
+      <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
+      <description>At the September 22, 2026 Apsara Conference, Alibaba announced a roadmap for the upcoming Qwen 4.5 model series, projected to scale to 5 to 10 trillion parameters. No release date was published.</description>
+    </item>
+    <item>
+      <title>Qwen 5</title>
+      <link>https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy</link>
+      <guid isPermaLink="false">qwen-5</guid>
+      <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
+      <description>At the same September 22, 2026 Apsara Conference, Alibaba also named the upcoming Qwen 5 model series on its full-stack AI roadmap, with the same 5-to-10-trillion-parameter scale target. No release date was published.</description>
+    </item>
+    <item>
       <title>Grok 4.7</title>
       <link>https://x.ai/news/grok-4-7</link>
       <guid isPermaLink="false">grok-4-7</guid>
@@ -215,6 +243,13 @@
       <guid isPermaLink="false">deepseek-v4-1-flash</guid>
       <pubDate>Thu, 10 Sep 2026 12:00:00 GMT</pubDate>
       <description>DeepSeek released V4.1-Flash, described by the lab as a faster, more efficient multimodal model, available through the DeepSeek API. Reuters also reported the launch on the same day.</description>
+    </item>
+    <item>
+      <title>DeepSeek-V4.1-Pro</title>
+      <link>https://api-docs.deepseek.com/news/news260910/</link>
+      <guid isPermaLink="false">deepseek-v4-1-pro</guid>
+      <pubDate>Thu, 10 Sep 2026 12:00:00 GMT</pubDate>
+      <description>DeepSeek’s official API announcement for V4.1-Flash, published September 10, 2026, says routing of deepseek-v4-pro requests to V4.1-Flash “will continue until V4.1-Pro launches.” No release date is given.</description>
     </item>
     <item>
       <title>GPT-6 Astra</title>
