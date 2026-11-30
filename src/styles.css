@@ -806,9 +806,9 @@ body.is-locked { overflow: hidden; }
   .month-board { display: flex; flex-direction: column; gap: 6px; }
   .dow, .day-slot.is-out, .day-slot.is-empty { display: none; }
   .day-slot { min-height: 0; }
-  .day-tile { flex-direction: row; flex-wrap: wrap; align-items: center; padding: 0.55rem; }
-  .day-tile .day-num { width: 2.4rem; font-size: 1.15rem; }
-  .day-item { width: auto; flex: 1 1 10rem; min-height: 40px; display: flex; align-items: center; }
+  .day-tile { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); align-items: center; gap: 6px; padding: 0.55rem; }
+  .day-tile .day-num { grid-column: 1; grid-row: 1 / span 20; align-self: start; padding-top: 0.55rem; font-size: 1.15rem; }
+  .day-item { grid-column: 2; width: 100%; min-height: 40px; display: flex; align-items: center; }
   .dialog {
     left: 0; right: 0; top: auto; bottom: 0; width: 100%; max-height: 92vh;
     border-radius: 28px 28px 0 0; padding: 1.1rem 1.15rem calc(1.4rem + env(safe-area-inset-bottom));

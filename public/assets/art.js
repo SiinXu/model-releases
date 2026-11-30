@@ -223,7 +223,7 @@
     });
     s += lines;
     // stars
-    var stars = "", labels = "";
+    var stars = "", labels = "", pending = [];
     (entries || []).forEach(function (e) {
       if (e.undated) return;
       var p = pos(e);
@@ -244,10 +244,24 @@
         stars += '<circle cx="' + x + '" cy="' + y + '" r="' + (recent ? 2.8 : 2) + '" fill="#fffaf0"/>';
       }
       var lab = opts.label ? opts.label(e) : "";
-      if (lab) {
-        var right = Math.cos(p.a) >= -0.15;
-        labels += '<text class="sky-label" x="' + f(p.x + (right ? 14 : -14)) + '" y="' + f(p.y + 4) + '" text-anchor="' + (right ? "start" : "end") + '">' + esc(lab) + "</text>";
+      if (lab) pending.push({ text: lab, x: p.x, y: p.y, right: Math.cos(p.a) >= -0.15 });
+    });
+    // place labels without collisions: same side, at least 26 units apart vertically
+    pending.sort(function (a, b) { return a.y - b.y; });
+    var placed = [];
+    pending.forEach(function (L) {
+      var y = L.y + 4;
+      for (var tries = 0; tries < 12; tries++) {
+        var clash = placed.some(function (q) { return q.right === L.right && Math.abs(q.y - y) < 26; });
+        if (!clash) break;
+        y += 26;
       }
+      placed.push({ right: L.right, y: y });
+      var lx = L.x + (L.right ? 14 : -14);
+      if (Math.abs(y - (L.y + 4)) > 6) {
+        labels += '<path d="M' + f(L.x) + " " + f(L.y) + "L" + f(lx) + " " + f(y - 4) + '" stroke="#f3e6cc" stroke-opacity=".35" stroke-width="1" fill="none"/>';
+      }
+      labels += '<text class="sky-label" x="' + f(lx) + '" y="' + f(y) + '" text-anchor="' + (L.right ? "start" : "end") + '">' + esc(L.text) + "</text>";
     });
     s += '<g class="sky-stars">' + stars + "</g>" + labels;
     s += '<circle cx="' + c + '" cy="' + c + '" r="74" fill="#120f0d" opacity=".82"/>';
