@@ -1,4 +1,4 @@
-import { buildIcs, buildRss, buildJsonFeed, refreshFromFeeds, applyDenylist, mergeSnapshots, SITE, CAL_NAMES } from "./feeds.mjs";
+import { buildIcs, buildRss, buildJsonFeed, buildEmbedHtml, refreshFromFeeds, applyDenylist, mergeSnapshots, SITE, CAL_NAMES } from "./feeds.mjs";
 
 const LANGS = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "es", "fr", "de", "pt", "ru"];
 const SNAPSHOT_URL = "https://raw.githubusercontent.com/SiinXu/model-releases/main/data/releases.json";
@@ -481,6 +481,20 @@ export default {
         headers: {
           "Content-Type": "application/rss+xml; charset=utf-8",
           "Cache-Control": "public, max-age=300",
+        },
+      });
+    }
+
+    if (url.pathname === "/embed/next" || url.pathname === "/embed/next.html") {
+      const qLang = url.searchParams.get("lang");
+      const lang = LANGS.includes(qLang) ? qLang : pickLang(request);
+      const data = await getData(env);
+      return new Response(buildEmbedHtml(data, { lang }), {
+        headers: {
+          "Content-Type": "text/html; charset=utf-8",
+          "Cache-Control": "public, max-age=300",
+          "Content-Security-Policy": "frame-ancestors *;",
+          "X-Content-Type-Options": "nosniff",
         },
       });
     }

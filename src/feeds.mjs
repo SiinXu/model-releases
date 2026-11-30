@@ -697,3 +697,118 @@ export function buildJsonFeed(data, origin = SITE) {
     2
   );
 }
+
+
+export function pickLatestRelease(list) {
+  return [...(list || [])]
+    .filter((e) => e && e.status === "released" && e.type === "model" && e.date && !e.undated)
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : String(a.name).localeCompare(String(b.name))))[0] || null;
+}
+
+function isNotYetStarted(e, today) {
+  return !!(e && e.date && !e.undated && e.date > today);
+}
+
+function isInProgress(e, today) {
+  if (!e || !e.date || e.undated) return false;
+  if (e.status === "released" && e.type === "model") return false;
+  const end = e.endDate || e.date;
+  return e.date <= today && end >= today;
+}
+
+function byStartDate(a, b) {
+  if (a.date !== b.date) return a.date < b.date ? -1 : 1;
+  return String(a.name || "").localeCompare(String(b.name || ""));
+}
+
+export function pickHappeningNow(list, today) {
+  return [...(list || [])].filter((e) => isInProgress(e, today)).sort(byStartDate)[0] || null;
+}
+
+export function pickNextConference(list, today) {
+  return [...(list || [])]
+    .filter((e) => e && e.type === "event" && isNotYetStarted(e, today))
+    .sort(byStartDate)[0] || null;
+}
+
+export function pickNextUp(list, today) {
+  return [...(list || [])]
+    .filter((e) => e && e.type === "model" && e.status === "upcoming" && e.date && !e.undated && e.date >= today)
+    .sort(byStartDate)[0] || null;
+}
+
+export function pickEmbedItem(list, today) {
+  const next = pickNextUp(list, today);
+  if (next) return { entry: next, kind: "nextUp" };
+  const now = pickHappeningNow(list, today);
+  if (now) return { entry: now, kind: "happeningNow" };
+  const conf = pickNextConference(list, today);
+  if (conf) return { entry: conf, kind: "nextConference" };
+  const latest = pickLatestRelease(list);
+  if (latest) return { entry: latest, kind: "latestRelease" };
+  return null;
+}
+
+const EMBED_UI = {
+  "zh-Hans": { nextUp: "即将到来", happeningNow: "正在进行", nextConference: "下一场大会", latestRelease: "最新发布", siteTitle: "模型发布日历", empty: "目前没有可显示的下一项。" },
+  "zh-Hant": { nextUp: "即將到來", happeningNow: "正在進行", nextConference: "下一場大會", latestRelease: "最新發布", siteTitle: "模型發布日曆", empty: "目前沒有可顯示的下一項。" },
+  en: { nextUp: "Next up", happeningNow: "Happening now", nextConference: "Next conference", latestRelease: "Latest release", siteTitle: "Model Release Calendar", empty: "Nothing upcoming is on file right now." },
+  ja: { nextUp: "次の予定", happeningNow: "開催中", nextConference: "次のカンファレンス", latestRelease: "最新の発表", siteTitle: "モデル公開カレンダー", empty: "現在、表示できる次の項目はありません。" },
+  ko: { nextUp: "다음 일정", happeningNow: "진행 중", nextConference: "다음 컨퍼런스", latestRelease: "최신 공개", siteTitle: "모델 출시 캘린더", empty: "지금 표시할 다음 항목이 없습니다." },
+  es: { nextUp: "Próximamente", happeningNow: "En curso", nextConference: "Próxima conferencia", latestRelease: "Último lanzamiento", siteTitle: "Calendario de lanzamientos de modelos", empty: "Ahora mismo no hay un próximo elemento." },
+  fr: { nextUp: "À venir", happeningNow: "En cours", nextConference: "Prochaine conférence", latestRelease: "Dernière sortie", siteTitle: "Calendrier des sorties de modèles", empty: "Rien à afficher pour le moment." },
+  de: { nextUp: "Als Nächstes", happeningNow: "Läuft gerade", nextConference: "Nächste Konferenz", latestRelease: "Neueste Veröffentlichung", siteTitle: "Modell-Veröffentlichungskalender", empty: "Derzeit steht kein nächster Eintrag fest." },
+  pt: { nextUp: "Em seguida", happeningNow: "Acontecendo agora", nextConference: "Próxima conferência", latestRelease: "Lançamento mais recente", siteTitle: "Calendário de lançamentos de modelos", empty: "Neste momento não há um próximo item." },
+  ru: { nextUp: "Далее", happeningNow: "Идёт сейчас", nextConference: "Следующая конференция", latestRelease: "Последний релиз", siteTitle: "Календарь релизов моделей", empty: "Сейчас нет следующего пункта для показа." },
+};
+
+function embedUi(lang, key) {
+  return (EMBED_UI[lang] || EMBED_UI.en)[key] || EMBED_UI.en[key] || key;
+}
+
+export function formatLongDateIntl(dateStr, lang, timeZone = "America/New_York") {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(dateStr || "")) return "";
+  const [y, m, d] = dateStr.split("-").map(Number);
+  const locale = lang === "zh-Hans" ? "zh-CN" : lang === "zh-Hant" ? "zh-TW" : lang;
+  const dt = new Date(Date.UTC(y, m - 1, d, 12));
+  return new Intl.DateTimeFormat(locale, { timeZone, year: "numeric", month: "long", day: "numeric" }).format(dt);
+}
+
+export function buildEmbedHtml(data, opts = {}) {
+  const lang = LANGS.includes(opts.lang) ? opts.lang : "en";
+  const today = opts.today || todayYMD();
+  const picked = pickEmbedItem(data?.entries || [], today);
+  const kicker = picked ? embedUi(lang, picked.kind) : embedUi(lang, "nextUp");
+  const name = picked ? picked.entry.name : embedUi(lang, "empty");
+  const when = picked && picked.entry.date ? formatLongDateIntl(picked.entry.date, lang) : "";
+  const href = picked ? SITE + "/" + lang + "/e/" + picked.entry.id : SITE + "/" + lang + "/";
+  const title = embedUi(lang, "siteTitle");
+  return `<!DOCTYPE html>
+<html lang="${esc(lang)}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(kicker)} · ${esc(title)}</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { color-scheme: light dark; --ink:#171614; --muted:#6d6962; --red:#c1121f; --paper:#f3f1ee; --cream:#efe8df; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.4 system-ui, sans-serif; }
+  a.embed { display: block; padding: 0.9rem 1rem 0.85rem; text-decoration: none; color: inherit; min-height: 100vh; }
+  .kicker { margin: 0 0 0.35rem; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--red); }
+  .name { margin: 0; font-size: 1.45rem; font-weight: 800; letter-spacing: -0.04em; line-height: 1.05; }
+  .when { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.92rem; }
+  .site { margin: 0.7rem 0 0; font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+</style>
+</head>
+<body>
+<a class="embed" href="${esc(href)}" target="_top" rel="noopener noreferrer">
+  <p class="kicker">${esc(kicker)}</p>
+  <p class="name">${esc(name)}</p>
+  ${when ? `<p class="when">${esc(when)}</p>` : ""}
+  <p class="site">${esc(title)}</p>
+</a>
+</body>
+</html>
+`;
+}

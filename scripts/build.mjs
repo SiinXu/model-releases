@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { markSvg, heroVisualHtml } from "../src/art.mjs";
-import { buildIcs, buildRss, buildJsonFeed, todayYMD, CAL_NAMES, TYPE_KEYS, ENTRY_TYPES } from "../src/feeds.mjs";
+import { buildIcs, buildRss, buildJsonFeed, buildEmbedHtml, todayYMD, CAL_NAMES, TYPE_KEYS, ENTRY_TYPES } from "../src/feeds.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const publicDir = path.join(root, "public");
@@ -899,6 +899,7 @@ for (const [lab, list] of Object.entries(byLab)) {
   write(path.join(publicDir, "calendars", lab + ".ics"), buildIcs({ ...data, entries: list }, CAL_NAMES.en + " — " + lab, { lang: "en" }));
   write(path.join(publicDir, "calendar", lab + ".ics"), buildIcs({ ...data, entries: list }, CAL_NAMES.en + " — " + lab, { lang: "en" }));
 }
+write(path.join(publicDir, "embed", "next.html"), buildEmbedHtml({ ...data, entries }, { lang: "en", today: todayYMD() }));
 write(path.join(publicDir, "feed.xml"), buildRss({ ...data, entries }, SITE, { lang: "en" }));
 write(path.join(publicDir, "feed.json"), buildJsonFeed({ ...data, entries }, SITE));
 for (const [lab, list] of Object.entries(byLab)) {
