@@ -59,7 +59,7 @@
   <div class="wrap">
     <p>Incidental AI が維持する非公式カレンダーです。確認済みの公開、発表済みの日程、出典のある噂を記録します。</p>
     <p>掲載の研究所とは提携していません。決済もアフィリエイトリンクもありません。各項目は一次情報へのリンクを持ち、まとめサイトだけを出典にしません。</p>
-    <p>Cloudflare Worker の cron が毎時公式 RSS を取得し、精選したシードと統合して Workers KV に保存します。ページ、ICS、RSS は KV を読み、取得に失敗した場合は同梱シードに戻します。有料の AI API は使いません。</p>
+    <p>GitHub Actions が毎時（純粋な Node で、AI API は使いません）公式 RSS をシードと統合し、data/releases.json を main にコミットします。Worker はその公開スナップショットを読み、必要なら Cloudflare D1 とエッジキャッシュ、最後に同梱シードへ戻します。</p>
     <p>主な出典は各研究所の公式ブログと発表、Hugging Face、GitHub Releases、および LMArena や Artificial Analysis などの独立評価です。</p>
     <p>Incidental AI · XU SIYIN</p>
   </div>

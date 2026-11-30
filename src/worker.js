@@ -1,12 +1,33 @@
-import { refreshFromFeeds, buildIcs, buildRss, buildJsonFeed } from "./feeds.mjs";
+import { buildIcs, buildRss, buildJsonFeed, refreshFromFeeds } from "./feeds.mjs";
 
 const LANGS = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "es", "fr", "de", "pt", "ru"];
-const KV_KEY = "releases";
-const CACHE_URL = "https://model-releases.internal/sync/releases.json";
+const SNAPSHOT_URL = "https://raw.githubusercontent.com/SiinXu/model-releases/main/data/releases.json";
+const CACHE_REQ = new Request("https://model-releases.internal/snapshot/releases.json");
+const CACHE_TTL_SECONDS = 720; // 12 minutes
 const PAGE_SIZE_MAX = 20;
 const RATE_LIMIT = 60;
 const AI_UA =
   /GPTBot|CCBot|ClaudeBot|Claude-Web|anthropic-ai|Bytespider|Google-Extended|Applebot-Extended|cohere-ai|Meta-ExternalAgent|Diffbot|Amazonbot|PetalBot/i;
+
+export class ReleaseSnapshot {
+  constructor(ctx) {
+    this.ctx = ctx;
+  }
+  async fetch(request) {
+    if (request.method === "PUT" || request.method === "POST") {
+      const text = await request.text();
+      const data = JSON.parse(text);
+      if (!data || !Array.isArray(data.entries) || !data.entries.length) {
+        return new Response("invalid", { status: 400 });
+      }
+      await this.ctx.storage.put("snapshot", text);
+      return new Response("ok");
+    }
+    const text = await this.ctx.storage.get("snapshot");
+    if (!text) return new Response("missing", { status: 404 });
+    return new Response(text, { headers: { "Content-Type": "application/json; charset=utf-8" } });
+  }
+}
 
 function pickLang(request) {
   const cookie = request.headers.get("Cookie") || "";
@@ -65,6 +86,33 @@ async function tooManyRequests(request) {
   return n > RATE_LIMIT;
 }
 
+function isFreshCache(res) {
+  const dateHdr = res.headers.get("Date");
+  if (!dateHdr) return false;
+  const then = Date.parse(dateHdr);
+  if (Number.isNaN(then)) return false;
+  return Date.now() - then < CACHE_TTL_SECONDS * 1000;
+}
+
+function validSnapshot(data) {
+  return data && Array.isArray(data.entries) && data.entries.length;
+}
+
+function stampMs(data) {
+  if (!data || !data.updatedAt) return 0;
+  const n = Date.parse(data.updatedAt);
+  return Number.isNaN(n) ? 0 : n;
+}
+
+function newestSnapshot(...candidates) {
+  let best = null;
+  for (const data of candidates) {
+    if (!validSnapshot(data)) continue;
+    if (!best || stampMs(data) >= stampMs(best)) best = data;
+  }
+  return best;
+}
+
 async function readBundled(env) {
   try {
     const res = await env.ASSETS.fetch(new Request("https://bundled/data/releases.json"));
@@ -75,27 +123,27 @@ async function readBundled(env) {
 
 async function readCache() {
   try {
-    const hit = await caches.default.match(new Request(CACHE_URL));
-    if (hit) {
-      const data = await hit.json();
-      if (data && Array.isArray(data.entries) && data.entries.length) return data;
-    }
+    const hit = await caches.default.match(CACHE_REQ);
+    if (!hit) return { data: null, fresh: false };
+    const data = await hit.clone().json();
+    if (!validSnapshot(data)) return { data: null, fresh: false };
+    return { data, fresh: isFreshCache(hit) };
   } catch (err) {
     console.error("cache read failed", err);
+    return { data: null, fresh: false };
   }
-  return null;
 }
 
-async function writeStore(env, data) {
-  const body = JSON.stringify(data);
-  if (env.SYNC) {
-    await env.SYNC.put(KV_KEY, body);
-  }
+async function writeCache(data) {
   try {
     await caches.default.put(
-      new Request(CACHE_URL),
-      new Response(body, {
-        headers: { "Content-Type": "application/json", "Cache-Control": "public, max-age=2592000" },
+      CACHE_REQ,
+      new Response(JSON.stringify(data), {
+        headers: {
+          "Content-Type": "application/json; charset=utf-8",
+          "Cache-Control": "public, max-age=" + CACHE_TTL_SECONDS,
+          Date: new Date().toUTCString(),
+        },
       })
     );
   } catch (err) {
@@ -103,18 +151,120 @@ async function writeStore(env, data) {
   }
 }
 
-async function getData(env) {
+async function readD1(env) {
+  if (!env.DB) return null;
   try {
-    if (env.SYNC) {
-      const fromKv = await env.SYNC.get(KV_KEY, "json");
-      if (fromKv && Array.isArray(fromKv.entries) && fromKv.entries.length) return fromKv;
-    }
+    const row = await env.DB.prepare(
+      "SELECT payload FROM model_releases_snapshot WHERE id = 1"
+    ).first();
+    if (!row || !row.payload) return null;
+    const data = JSON.parse(row.payload);
+    return validSnapshot(data) ? data : null;
   } catch (err) {
-    console.error("kv read failed", err);
+    console.error("d1 read failed", err);
+    return null;
   }
+}
+
+async function writeD1(env, data) {
+  if (!env.DB) return false;
+  try {
+    await env.DB.prepare(
+      "CREATE TABLE IF NOT EXISTS model_releases_snapshot (id INTEGER PRIMARY KEY CHECK (id = 1), updated_at TEXT NOT NULL, payload TEXT NOT NULL)"
+    ).run();
+    await env.DB.prepare(
+      "INSERT OR REPLACE INTO model_releases_snapshot (id, updated_at, payload) VALUES (1, ?, ?)"
+    )
+      .bind(data.updatedAt || "", JSON.stringify(data))
+      .run();
+    return true;
+  } catch (err) {
+    console.error("d1 write failed", err);
+    return false;
+  }
+}
+
+async function snapshotStub(env) {
+  if (!env.SNAPSHOT) return null;
+  const id = env.SNAPSHOT.idFromName("releases");
+  return env.SNAPSHOT.get(id);
+}
+
+async function readDurable(env) {
+  try {
+    const stub = await snapshotStub(env);
+    if (!stub) return null;
+    const res = await stub.fetch("https://snapshot/releases");
+    if (!res.ok) return null;
+    const data = await res.json();
+    return validSnapshot(data) ? data : null;
+  } catch (err) {
+    console.error("do read failed", err);
+    return null;
+  }
+}
+
+async function writeDurable(env, data) {
+  try {
+    const stub = await snapshotStub(env);
+    if (!stub) return false;
+    const res = await stub.fetch("https://snapshot/releases", {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data),
+    });
+    return res.ok;
+  } catch (err) {
+    console.error("do write failed", err);
+    return false;
+  }
+}
+
+async function readPersisted(env) {
+  return (await readD1(env)) || (await readDurable(env));
+}
+
+async function writePersisted(env, data) {
+  const d1 = await writeD1(env, data);
+  const dur = await writeDurable(env, data);
+  return d1 || dur;
+}
+
+async function fetchGithubSnapshot({ bypassCache } = {}) {
+  const init = {
+    headers: {
+      "User-Agent": "ModelReleaseCalendar/1.0 (Incidental AI)",
+      Accept: "application/json",
+    },
+  };
+  if (bypassCache) init.cache = "no-store";
+  else init.cf = { cacheTtl: CACHE_TTL_SECONDS, cacheEverything: true };
+  const res = await fetch(SNAPSHOT_URL, init);
+  if (!res.ok) throw new Error("github snapshot HTTP " + res.status);
+  const data = await res.json();
+  if (!validSnapshot(data)) throw new Error("github snapshot empty");
+  return data;
+}
+
+async function getData(env) {
   const cached = await readCache();
-  if (cached) return cached;
-  return readBundled(env);
+  const persisted = await readPersisted(env);
+  const bestStored = newestSnapshot(persisted, cached.data);
+  if (persisted && stampMs(persisted) >= stampMs(cached.data)) {
+    if (!cached.fresh || persisted.updatedAt !== cached.data?.updatedAt) await writeCache(persisted);
+    return persisted;
+  }
+  if (cached.fresh && cached.data) return cached.data;
+  try {
+    const github = await fetchGithubSnapshot({ bypassCache: false });
+    const winner = newestSnapshot(github, bestStored);
+    if (winner) await writeCache(winner);
+    return winner || readBundled(env);
+  } catch (err) {
+    console.error("github snapshot fetch failed", err);
+    if (bestStored) return bestStored;
+    return readBundled(env);
+  }
 }
 
 function robotsTxt() {
@@ -186,34 +336,46 @@ async function handleReleasesApi(request, env) {
       entries: slice,
     },
     200,
-    { cache: "public, max-age=120" }
+    { cache: "no-store" }
   );
 }
 
 async function scheduledRefresh(env) {
   const bundled = await readBundled(env);
-  const prev = (await getData(env)) || bundled;
+  let prev = await readPersisted(env);
+  if (!prev) {
+    const cached = await readCache();
+    prev = cached.data;
+  }
+  if (!prev) {
+    try {
+      prev = await fetchGithubSnapshot({ bypassCache: true });
+    } catch (_) {
+      prev = bundled;
+    }
+  }
   const result = await refreshFromFeeds(bundled, prev, fetch);
   if (result.allFailed) {
     console.error("scheduled: all feeds failed; keeping last data", result.errors);
-    return { ok: false, kept: true, errors: result.errors, count: (prev.entries || []).length, store: env.SYNC ? "kv" : "cache-or-bundled" };
+    if (prev && validSnapshot(prev)) await writeCache(prev);
+    return { ok: false, kept: true, count: prev && prev.entries ? prev.entries.length : 0, errors: result.errors };
   }
-  await writeStore(env, result.data);
+  const data = result.data;
+  const persisted = await writePersisted(env, data);
+  await writeCache(data);
   console.log(
     "scheduled: wrote",
-    result.data.entries.length,
+    data.entries.length,
     "entries, added",
     result.added.length,
     "errors",
-    result.errors.length
+    result.errors.length,
+    "persisted",
+    persisted,
+    "updatedAt",
+    data.updatedAt
   );
-  return {
-    ok: true,
-    updatedAt: result.data.updatedAt,
-    count: result.data.entries.length,
-    added: result.added,
-    errors: result.errors,
-  };
+  return { ok: true, updatedAt: data.updatedAt, count: data.entries.length, added: result.added.length, persisted };
 }
 
 export default {

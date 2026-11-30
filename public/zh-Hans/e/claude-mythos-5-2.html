@@ -56,7 +56,7 @@
   <div class="wrap">
     <p>这是一份由 Incidental AI 维护的非官方模型发布日历，记录已确认的发布、已公布的日程，以及有出处的传闻。</p>
     <p>本站与所列实验室均无隶属关系，不接受付款，不含联盟链接。每条记录都附有原始来源，绝不以聚合页代替原文。</p>
-    <p>Cloudflare Worker 每小时用定时触发器抓取官方 RSS，与精选种子数据合并后写入 Workers KV。页面、ICS 和 RSS 优先读 KV，抓取失败时回退到随站打包的种子数据。运行过程不调用任何付费 AI 接口。</p>
+    <p>GitHub Actions 每小时运行一次（纯 Node，不调用 AI 接口），将官方 RSS 与精选种子数据合并，并提交 data/releases.json 到 main。Worker 读取该公开快照，必要时回退到 Cloudflare D1 和边缘缓存，再不行则使用随站打包的种子数据。</p>
     <p>主要来源包括各实验室官方博客与新闻稿、Hugging Face、GitHub Releases，以及独立评测（LMArena、Artificial Analysis）。</p>
     <p>Incidental AI · XU SIYIN</p>
   </div>

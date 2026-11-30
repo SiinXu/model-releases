@@ -59,7 +59,7 @@
   <div class="wrap">
     <p>這是一份由 Incidental AI 維護的非官方模型發布日曆，記錄已確認的發布、已公布的行程，以及有出處的傳聞。</p>
     <p>本站與所列實驗室均無隸屬關係，不接受付款，不含聯盟連結。每筆記錄都附有原始來源，絕不以聚合頁代替原文。</p>
-    <p>Cloudflare Worker 每小時用定時觸發器抓取官方 RSS，與精選種子資料合併後寫入 Workers KV。頁面、ICS 和 RSS 優先讀 KV，抓取失敗時回退到隨站打包的種子資料。執行過程不呼叫任何付費 AI 介面。</p>
+    <p>GitHub Actions 每小時執行一次（純 Node，不呼叫 AI 介面），將官方 RSS 與精選種子資料合併，並提交 data/releases.json 到 main。Worker 讀取該公開快照，必要時回退到 Cloudflare D1 與邊緣快取，再不行則使用隨站打包的種子資料。</p>
     <p>主要來源包括各實驗室官方部落格與新聞稿、Hugging Face、GitHub Releases，以及獨立評測（LMArena、Artificial Analysis）。</p>
     <p>Incidental AI · XU SIYIN</p>
   </div>

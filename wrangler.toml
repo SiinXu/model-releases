@@ -22,7 +22,15 @@ run_worker_first = [
 [triggers]
 crons = ["0 * * * *"]
 
-# KV namespace id is filled in after `wrangler kv namespace create`.
-# [[kv_namespaces]]
-# binding = "SYNC"
-# id = "REPLACE"
+# D1 management API returns 401/10000 with the current token, so a D1
+# binding is omitted until a database can be created. Runtime will use
+# env.DB when present. Persistence is a Durable Object (global) plus
+# the Cache API (colo-local) and, when Actions can run, GitHub raw.
+
+[[durable_objects.bindings]]
+name = "SNAPSHOT"
+class_name = "ReleaseSnapshot"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["ReleaseSnapshot"]

@@ -72,14 +72,11 @@
     if (Number.isNaN(then)) return "";
     const mins = Math.max(0, Math.round((Date.now() - then) / 60000));
     if (mins < 1) return t("updatedJustNow");
-    if (mins < 60) return t("updatedMinutesAgo", { n: mins });
+    if (mins < 60) return t(mins === 1 ? "updatedMinuteAgo" : "updatedMinutesAgo", { n: mins });
     const hours = Math.round(mins / 60);
-    if (hours < 48) {
-      let label = t("updatedHoursAgo", { n: hours });
-      if (hours === 1) label = label.replace("hours", "hour").replace("heures", "heure").replace("horas", "hora");
-      return label;
-    }
-    return t("updatedDaysAgo", { n: Math.round(hours / 24) });
+    if (hours < 48) return t(hours === 1 ? "updatedHourAgo" : "updatedHoursAgo", { n: hours });
+    const days = Math.round(hours / 24);
+    return t(days === 1 ? "updatedDayAgo" : "updatedDaysAgo", { n: days });
   }
   function tickUpdated() {
     const el = $("#updated-at");
@@ -437,8 +434,9 @@
       '<div class="meta"><span>' + escapeHtml(labName(e.lab)) + "</span><span>" + escapeHtml(typeLabel) + '</span><span class="badge badge-' + e.status + '">' + escapeHtml(statusLabel) + "</span></div>" +
       '<p class="lead">' + escapeHtml(summaryOf(e)) + "</p>" + note +
       "<dl class=\"kv\">" +
-      "<dt>" + escapeHtml(t("updatedOn") === S.updatedOn ? (lang.startsWith("zh") ? d.mon : d.mon) : t("updatedOn")) + "</dt>" +
-      "<dt>" + escapeHtml(d.mon) + "</dt><dd>" + escapeHtml(e.date + end) + (loc ? " · " + escapeHtml(loc) : "") + "</dd>" +
+      (e.undated
+        ? "<dt>" + escapeHtml(t("noOfficialDate")) + "</dt><dd>" + escapeHtml(t("announcedOn", { date: d.mon })) + "</dd>"
+        : "<dt>" + escapeHtml(d.mon) + "</dt><dd>" + escapeHtml(e.date + end) + "</dd>") +
       (loc ? "<dt>" + escapeHtml(t("location")) + "</dt><dd>" + escapeHtml(loc) + "</dd>" : "") +
       "<dt>" + escapeHtml(t("officialSource")) + "</dt><dd><a href=\"" + escapeAttr(e.source.url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + escapeHtml(e.source.title) + "</a></dd>" +
       reviews + "</dl>" +

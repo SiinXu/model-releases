@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 /**
  * Hourly, unattended data refresh. No AI / LLM calls.
- * Used by GitHub Actions as a fallback. The preferred path is the
- * Worker Cron Trigger, which runs the same merge and writes KV.
+ * Used by GitHub Actions to commit data/releases.json when Actions can run.
+ * The Worker Cron Trigger runs the same merge and persists a snapshot
+ * (Durable Object / D1 when bound / Cache API) so the live stamp moves
+ * even if Actions are unavailable.
  */
 import fs from "node:fs";
 import path from "node:path";

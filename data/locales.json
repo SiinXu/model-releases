@@ -31,7 +31,7 @@
     "today": "今天",
     "footerAbout": "这是一份由 Incidental AI 维护的非官方模型发布日历，记录已确认的发布、已公布的日程，以及有出处的传闻。",
     "footerDisclaimer": "本站与所列实验室均无隶属关系，不接受付款，不含联盟链接。每条记录都附有原始来源，绝不以聚合页代替原文。",
-    "footerUpdate": "Cloudflare Worker 每小时用定时触发器抓取官方 RSS，与精选种子数据合并后写入 Workers KV。页面、ICS 和 RSS 优先读 KV，抓取失败时回退到随站打包的种子数据。运行过程不调用任何付费 AI 接口。",
+    "footerUpdate": "GitHub Actions 每小时运行一次（纯 Node，不调用 AI 接口），将官方 RSS 与精选种子数据合并，并提交 data/releases.json 到 main。Worker 读取该公开快照，必要时回退到 Cloudflare D1 和边缘缓存，再不行则使用随站打包的种子数据。",
     "footerSources": "主要来源包括各实验室官方博客与新闻稿、Hugging Face、GitHub Releases，以及独立评测（LMArena、Artificial Analysis）。",
     "noResults": "没有符合筛选条件的条目。",
     "copyLink": "复制链接",
@@ -105,7 +105,10 @@
     "statUpcoming": "{n} 项即将到来",
     "statLabs": "{n} 家实验室",
     "noOfficialDate": "尚无官方发布日期",
-    "announcedOn": "于 {date} 宣布"
+    "announcedOn": "于 {date} 宣布",
+    "updatedMinuteAgo": "{n} 分钟前更新",
+    "updatedHourAgo": "{n} 小时前更新",
+    "updatedDayAgo": "{n} 天前更新"
   },
   "zh-Hant": {
     "siteTitle": "模型發布日曆",
@@ -139,7 +142,7 @@
     "today": "今天",
     "footerAbout": "這是一份由 Incidental AI 維護的非官方模型發布日曆，記錄已確認的發布、已公布的行程，以及有出處的傳聞。",
     "footerDisclaimer": "本站與所列實驗室均無隸屬關係，不接受付款，不含聯盟連結。每筆記錄都附有原始來源，絕不以聚合頁代替原文。",
-    "footerUpdate": "Cloudflare Worker 每小時用定時觸發器抓取官方 RSS，與精選種子資料合併後寫入 Workers KV。頁面、ICS 和 RSS 優先讀 KV，抓取失敗時回退到隨站打包的種子資料。執行過程不呼叫任何付費 AI 介面。",
+    "footerUpdate": "GitHub Actions 每小時執行一次（純 Node，不呼叫 AI 介面），將官方 RSS 與精選種子資料合併，並提交 data/releases.json 到 main。Worker 讀取該公開快照，必要時回退到 Cloudflare D1 與邊緣快取，再不行則使用隨站打包的種子資料。",
     "footerSources": "主要來源包括各實驗室官方部落格與新聞稿、Hugging Face、GitHub Releases，以及獨立評測（LMArena、Artificial Analysis）。",
     "noResults": "沒有符合篩選條件的條目。",
     "copyLink": "複製連結",
@@ -213,7 +216,10 @@
     "statUpcoming": "{n} 項即將到來",
     "statLabs": "{n} 家實驗室",
     "noOfficialDate": "尚無官方發布日期",
-    "announcedOn": "於 {date} 宣布"
+    "announcedOn": "於 {date} 宣布",
+    "updatedMinuteAgo": "{n} 分鐘前更新",
+    "updatedHourAgo": "{n} 小時前更新",
+    "updatedDayAgo": "{n} 天前更新"
   },
   "en": {
     "siteTitle": "Model Release Calendar",
@@ -247,7 +253,7 @@
     "today": "Today",
     "footerAbout": "An unofficial calendar maintained by Incidental AI, covering confirmed releases, announced dates, and rumors that have a public source.",
     "footerDisclaimer": "This site is not affiliated with the labs listed. There are no payments and no affiliate links. Every entry links to an original source, not just an aggregator.",
-    "footerUpdate": "A Cloudflare Worker cron job fetches official RSS feeds every hour, merges them with a curated seed file, and stores the result in Workers KV. Pages, ICS, and RSS read KV and fall back to the bundled seed if a fetch fails. The run does not call any paid AI API.",
+    "footerUpdate": "A GitHub Actions workflow runs every hour (plain Node, no AI API), merges official RSS with a curated seed, and commits data/releases.json to main. The Worker reads that public snapshot, with a Cloudflare D1 and edge-cache fallback, and bundled seed if both are unavailable.",
     "footerSources": "Primary sources include official lab blogs and press posts, Hugging Face, GitHub Releases, and independent evaluations such as LMArena and Artificial Analysis.",
     "noResults": "No entries match these filters.",
     "copyLink": "Copy link",
@@ -321,7 +327,10 @@
     "statUpcoming": "{n} upcoming",
     "statLabs": "{n} labs",
     "noOfficialDate": "No official release date",
-    "announcedOn": "Announced {date}"
+    "announcedOn": "Announced {date}",
+    "updatedMinuteAgo": "Updated {n} minute ago",
+    "updatedHourAgo": "Updated {n} hour ago",
+    "updatedDayAgo": "Updated {n} day ago"
   },
   "ja": {
     "siteTitle": "モデル公開カレンダー",
@@ -355,7 +364,7 @@
     "today": "今日",
     "footerAbout": "Incidental AI が維持する非公式カレンダーです。確認済みの公開、発表済みの日程、出典のある噂を記録します。",
     "footerDisclaimer": "掲載の研究所とは提携していません。決済もアフィリエイトリンクもありません。各項目は一次情報へのリンクを持ち、まとめサイトだけを出典にしません。",
-    "footerUpdate": "Cloudflare Worker の cron が毎時公式 RSS を取得し、精選したシードと統合して Workers KV に保存します。ページ、ICS、RSS は KV を読み、取得に失敗した場合は同梱シードに戻します。有料の AI API は使いません。",
+    "footerUpdate": "GitHub Actions が毎時（純粋な Node で、AI API は使いません）公式 RSS をシードと統合し、data/releases.json を main にコミットします。Worker はその公開スナップショットを読み、必要なら Cloudflare D1 とエッジキャッシュ、最後に同梱シードへ戻します。",
     "footerSources": "主な出典は各研究所の公式ブログと発表、Hugging Face、GitHub Releases、および LMArena や Artificial Analysis などの独立評価です。",
     "noResults": "この条件に合う項目はありません。",
     "copyLink": "リンクをコピー",
@@ -429,7 +438,10 @@
     "statUpcoming": "{n} 件の予定",
     "statLabs": "{n} の研究室",
     "noOfficialDate": "公式の公開日は未発表",
-    "announcedOn": "{date} に発表"
+    "announcedOn": "{date} に発表",
+    "updatedMinuteAgo": "{n} 分前に更新",
+    "updatedHourAgo": "{n} 時間前に更新",
+    "updatedDayAgo": "{n} 日前に更新"
   },
   "ko": {
     "siteTitle": "모델 출시 캘린더",
@@ -463,7 +475,7 @@
     "today": "오늘",
     "footerAbout": "Incidental AI가 유지하는 비공식 캘린더로, 확인된 출시, 발표된 일정, 출처가 있는 소문을 다룹니다.",
     "footerDisclaimer": "이 사이트는 수록된 연구소와 제휴하지 않습니다. 결제와 제휴 링크가 없습니다. 모든 항목은 원문 출처로 연결되며, 모아보기 사이트만 링크하지 않습니다.",
-    "footerUpdate": "Cloudflare Worker cron이 매시간 공식 RSS를 가져와 큐레이션된 시드와 병합한 뒤 Workers KV에 저장합니다. 페이지, ICS, RSS는 KV를 읽고, 가져오기에 실패하면 함께 배포된 시드로 돌아갑니다. 유료 AI API는 호출하지 않습니다.",
+    "footerUpdate": "GitHub Actions가 매시간(순수 Node, AI API 없음) 공식 RSS를 시드와 병합해 data/releases.json을 main에 커밋합니다. Worker는 이 공개 스냅샷을 읽고, 필요하면 Cloudflare D1과 에지 캐시, 마지막에는 함께 배포된 시드로 돌아갑니다.",
     "footerSources": "주요 출처는 각 연구소의 공식 블로그와 발표, Hugging Face, GitHub Releases, 그리고 LMArena와 Artificial Analysis 같은 독립 평가입니다.",
     "noResults": "이 필터에 맞는 항목이 없습니다.",
     "copyLink": "링크 복사",
@@ -537,7 +549,10 @@
     "statUpcoming": "예정 {n}건",
     "statLabs": "연구소 {n}곳",
     "noOfficialDate": "공식 출시일 없음",
-    "announcedOn": "{date}에 발표됨"
+    "announcedOn": "{date}에 발표됨",
+    "updatedMinuteAgo": "{n}분 전에 업데이트됨",
+    "updatedHourAgo": "{n}시간 전에 업데이트됨",
+    "updatedDayAgo": "{n}일 전에 업데이트됨"
   },
   "es": {
     "siteTitle": "Calendario de lanzamientos de modelos",
@@ -571,7 +586,7 @@
     "today": "Hoy",
     "footerAbout": "Un calendario no oficial mantenido por Incidental AI, con lanzamientos confirmados, fechas anunciadas y rumores que tienen una fuente pública.",
     "footerDisclaimer": "Este sitio no está afiliado a los laboratorios mencionados. No hay pagos ni enlaces de afiliados. Cada entrada enlaza a una fuente original, no solo a un agregador.",
-    "footerUpdate": "Un cron de Cloudflare Worker recoge cada hora las fuentes RSS oficiales, las fusiona con un archivo semilla curado y guarda el resultado en Workers KV. Las páginas, el ICS y el RSS leen KV y, si la recogida falla, vuelven a la semilla incluida. No se llama a ninguna API de IA de pago.",
+    "footerUpdate": "Un flujo de GitHub Actions se ejecuta cada hora (Node, sin API de IA), fusiona los RSS oficiales con un archivo semilla y confirma data/releases.json en main. El Worker lee esa instantánea pública y, si hace falta, pasa a Cloudflare D1, a la caché perimetral y a la semilla incluida.",
     "footerSources": "Las fuentes principales son los blogs y comunicados oficiales de cada laboratorio, Hugging Face, GitHub Releases y evaluaciones independientes como LMArena y Artificial Analysis.",
     "noResults": "Ninguna entrada coincide con estos filtros.",
     "copyLink": "Copiar enlace",
@@ -645,7 +660,10 @@
     "statUpcoming": "{n} próximos",
     "statLabs": "{n} laboratorios",
     "noOfficialDate": "Sin fecha oficial de lanzamiento",
-    "announcedOn": "Anunciado el {date}"
+    "announcedOn": "Anunciado el {date}",
+    "updatedMinuteAgo": "Actualizado hace {n} minuto",
+    "updatedHourAgo": "Actualizado hace {n} hora",
+    "updatedDayAgo": "Actualizado hace {n} día"
   },
   "fr": {
     "siteTitle": "Calendrier des sorties de modèles",
@@ -679,7 +697,7 @@
     "today": "Aujourd’hui",
     "footerAbout": "Un calendrier non officiel tenu par Incidental AI, qui recense les sorties confirmées, les dates annoncées et les rumeurs assorties d’une source publique.",
     "footerDisclaimer": "Ce site n’est affilié à aucun des laboratoires cités. Il n’y a ni paiement ni lien d’affiliation. Chaque entrée renvoie à une source originale, et non seulement à un agrégateur.",
-    "footerUpdate": "Un cron Cloudflare Worker récupère chaque heure les flux RSS officiels, les fusionne avec un fichier source curaté et enregistre le résultat dans Workers KV. Les pages, l’ICS et le RSS lisent KV et, en cas d’échec, reviennent à la source incluse. Aucune API d’IA payante n’est appelée.",
+    "footerUpdate": "Un workflow GitHub Actions tourne chaque heure (Node, sans API d’IA), fusionne les flux RSS officiels avec un fichier source et envoie data/releases.json sur main. Le Worker lit cette copie publique, puis se rabat au besoin sur Cloudflare D1, le cache de bordure, et la source incluse.",
     "footerSources": "Les sources principales sont les blogs et communiqués officiels des laboratoires, Hugging Face, GitHub Releases, ainsi que des évaluations indépendantes comme LMArena et Artificial Analysis.",
     "noResults": "Aucune entrée ne correspond à ces filtres.",
     "copyLink": "Copier le lien",
@@ -753,7 +771,10 @@
     "statUpcoming": "{n} à venir",
     "statLabs": "{n} laboratoires",
     "noOfficialDate": "Pas de date de sortie officielle",
-    "announcedOn": "Annoncé le {date}"
+    "announcedOn": "Annoncé le {date}",
+    "updatedMinuteAgo": "Mis à jour il y a {n} minute",
+    "updatedHourAgo": "Mis à jour il y a {n} heure",
+    "updatedDayAgo": "Mis à jour il y a {n} jour"
   },
   "de": {
     "siteTitle": "Modell-Veröffentlichungskalender",
@@ -787,7 +808,7 @@
     "today": "Heute",
     "footerAbout": "Ein inoffizieller Kalender von Incidental AI mit bestätigten Veröffentlichungen, angekündigten Terminen und Gerüchten, die eine öffentliche Quelle haben.",
     "footerDisclaimer": "Diese Website ist nicht mit den genannten Laboren verbunden. Es gibt keine Zahlungen und keine Affiliate-Links. Jeder Eintrag verweist auf eine Originalquelle, nicht nur auf eine Sammelseite.",
-    "footerUpdate": "Ein Cloudflare-Worker-Cron holt stündlich offizielle RSS-Feeds, führt sie mit einer kuratierten Seed-Datei zusammen und speichert das Ergebnis in Workers KV. Seiten, ICS und RSS lesen KV und fallen bei Fehlern auf den mitgelieferten Seed zurück. Es wird keine kostenpflichtige KI-API aufgerufen.",
+    "footerUpdate": "Ein GitHub-Actions-Workflow läuft stündlich (reines Node, keine KI-API), führt offizielle RSS-Feeds mit einer Seed-Datei zusammen und committet data/releases.json nach main. Der Worker liest diesen öffentlichen Stand und fällt bei Bedarf auf Cloudflare D1, den Edge-Cache und den mitgelieferten Seed zurück.",
     "footerSources": "Zu den Hauptquellen gehören offizielle Blogs und Mitteilungen der Labore, Hugging Face, GitHub Releases sowie unabhängige Bewertungen wie LMArena und Artificial Analysis.",
     "noResults": "Keine Einträge passen zu diesen Filtern.",
     "copyLink": "Link kopieren",
@@ -861,7 +882,10 @@
     "statUpcoming": "{n} geplant",
     "statLabs": "{n} Labore",
     "noOfficialDate": "Kein offizielles Veröffentlichungsdatum",
-    "announcedOn": "Angekündigt am {date}"
+    "announcedOn": "Angekündigt am {date}",
+    "updatedMinuteAgo": "Vor {n} Minute aktualisiert",
+    "updatedHourAgo": "Vor {n} Stunde aktualisiert",
+    "updatedDayAgo": "Vor {n} Tag aktualisiert"
   },
   "pt": {
     "siteTitle": "Calendário de lançamentos de modelos",
@@ -895,7 +919,7 @@
     "today": "Hoje",
     "footerAbout": "Um calendário não oficial mantido pela Incidental AI, com lançamentos confirmados, datas anunciadas e rumores que têm uma fonte pública.",
     "footerDisclaimer": "Este site não é afiliado aos laboratórios listados. Não há pagamentos nem links de afiliados. Cada entrada liga a uma fonte original, e não apenas a um agregador.",
-    "footerUpdate": "Um cron do Cloudflare Worker busca a cada hora os feeds RSS oficiais, mescla-os com um arquivo semente curado e grava o resultado no Workers KV. Páginas, ICS e RSS leem o KV e, se a busca falhar, voltam à semente incluída. Não é chamada nenhuma API de IA paga.",
+    "footerUpdate": "Um fluxo do GitHub Actions roda a cada hora (Node, sem API de IA), mescla os RSS oficiais com um arquivo semente e confirma data/releases.json em main. O Worker lê esse retrato público e, se preciso, recorre ao Cloudflare D1, ao cache de borda e à semente incluída.",
     "footerSources": "As fontes principais incluem os blogs e comunicados oficiais dos laboratórios, o Hugging Face, o GitHub Releases e avaliações independentes como o LMArena e o Artificial Analysis.",
     "noResults": "Nenhuma entrada corresponde a estes filtros.",
     "copyLink": "Copiar ligação",
@@ -969,7 +993,10 @@
     "statUpcoming": "{n} em breve",
     "statLabs": "{n} laboratórios",
     "noOfficialDate": "Sem data oficial de lançamento",
-    "announcedOn": "Anunciado em {date}"
+    "announcedOn": "Anunciado em {date}",
+    "updatedMinuteAgo": "Atualizado há {n} minuto",
+    "updatedHourAgo": "Atualizado há {n} hora",
+    "updatedDayAgo": "Atualizado há {n} dia"
   },
   "ru": {
     "siteTitle": "Календарь релизов моделей",
@@ -1003,7 +1030,7 @@
     "today": "Сегодня",
     "footerAbout": "Неофициальный календарь, который ведёт Incidental AI: подтверждённые релизы, объявленные даты и слухи с публичным источником.",
     "footerDisclaimer": "Сайт не связан с перечисленными лабораториями. Нет оплаты и партнёрских ссылок. У каждой записи есть ссылка на первоисточник, а не только на агрегатор.",
-    "footerUpdate": "Cron Cloudflare Worker каждый час забирает официальные RSS, объединяет их с курируемым исходным файлом и сохраняет результат в Workers KV. Страницы, ICS и RSS читают KV и при сбое возвращаются к встроенному файлу. Платные ИИ-API не вызываются.",
+    "footerUpdate": "GitHub Actions каждый час (обычный Node, без ИИ-API) объединяет официальные RSS с исходным файлом и сохраняет data/releases.json в main. Worker читает этот открытый снимок и при необходимости переходит к Cloudflare D1, краевому кэшу и встроенному файлу.",
     "footerSources": "Основные источники — официальные блоги и сообщения лабораторий, Hugging Face, GitHub Releases, а также независимые оценки вроде LMArena и Artificial Analysis.",
     "noResults": "Нет записей, подходящих под эти фильтры.",
     "copyLink": "Копировать ссылку",
@@ -1077,6 +1104,9 @@
     "statUpcoming": "{n} ожидается",
     "statLabs": "{n} лабораторий",
     "noOfficialDate": "Официальной даты релиза нет",
-    "announcedOn": "Объявлено {date}"
+    "announcedOn": "Объявлено {date}",
+    "updatedMinuteAgo": "Обновлено {n} минуту назад",
+    "updatedHourAgo": "Обновлено {n} час назад",
+    "updatedDayAgo": "Обновлено {n} день назад"
   }
 }
