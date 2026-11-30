@@ -370,6 +370,7 @@ function footer(lang) {
     <p>${esc(t(lang, "footerSources"))}</p>
     <p class="site-nav">
       <a href="/${lang}/compare/">${esc(t(lang, "navCompare"))}</a>
+       · <a href="/${lang}/rumors/">${esc(t(lang, "navRumors"))}</a>
        · <a href="https://usage.incidental.site/">${esc(t(lang, "linkUsage"))}</a>
        · <a href="https://apiprice.incidental.site/">${esc(t(lang, "linkApiPrice"))}</a>
     </p>
@@ -483,6 +484,51 @@ function subpageChrome(lang, leaf) {
   <a class="back-link" href="/${lang}/">${esc(t(lang, "backToCalendar"))}</a>
   ${tools(lang, 2, "", leaf)}
 </div></header>`;
+}
+
+
+function rumorCardHtml(e, lang) {
+  const { y, m, d } = parseYMD(e.date);
+  const when = (locales[lang].months?.[m - 1] || m) + " " + pad(d) + ", " + y;
+  const src = e.source?.url
+    ? `<p class="rumor-source"><a href="${esc(e.source.url)}" target="_blank" rel="noopener noreferrer">${esc(e.source.title || e.source.url)}</a></p>`
+    : "";
+  return `<article class="rumor-card" data-type="${esc(e.type || "model")}" data-status="rumor">
+    <p class="meta"><span>${esc(labName(lang, e.lab))}</span><span>${esc(typeLabelOf(lang, e.type))}</span><time datetime="${esc(e.date)}">${esc(when)}</time></p>
+    <h2><a href="/${lang}/e/${esc(e.id)}">${esc(e.name)}</a></h2>
+    <p class="lead">${esc(summaryOf(e, lang))}</p>
+    <p class="note">${esc(t(lang, "rumorNote"))}</p>
+    ${src}
+  </article>`;
+}
+
+function rumorsPage(lang) {
+  const list = entries
+    .filter((e) => e && e.status === "rumor")
+    .slice()
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.name.localeCompare(b.name)));
+  const bodyList = list.length
+    ? `<div class="rumor-list">${list.map((e) => rumorCardHtml(e, lang)).join("")}</div>`
+    : `<p class="compare-empty">${esc(t(lang, "rumorsEmpty"))}</p>`;
+  const body = `${subpageChrome(lang, "rumors/")}
+<main id="content" class="entry-page" data-page="rumors">
+  <div class="wrap">
+    <h1>${esc(t(lang, "rumorsTitle"))}</h1>
+    <p class="lead">${esc(t(lang, "rumorsBlurb"))}</p>
+    ${bodyList}
+  </div>
+</main>
+${footer(lang)}
+<script>window.__LANG__=${JSON.stringify(lang)};window.__STRINGS__=${JSON.stringify(locales[lang])};</script>
+<script src="../../assets/app.js" defer></script>`;
+  return shell({
+    lang,
+    depth: 2,
+    title: t(lang, "rumorsTitle") + " · " + t(lang, "siteTitle"),
+    description: t(lang, "rumorsBlurb"),
+    body,
+    path: "/" + lang + "/rumors/",
+  });
 }
 
 function comparePage(lang) {
@@ -694,6 +740,7 @@ write(
 for (const lang of LANGS) {
   write(path.join(publicDir, lang, "index.html"), indexPage(lang));
   write(path.join(publicDir, lang, "compare", "index.html"), comparePage(lang));
+  write(path.join(publicDir, lang, "rumors", "index.html"), rumorsPage(lang));
   for (const e of entries) {
     write(path.join(publicDir, lang, "e", e.id + ".html"), entryPage(e, lang));
   }
@@ -755,6 +802,7 @@ const sitemapUrls = [SITE + "/"];
 for (const lang of LANGS) {
   sitemapUrls.push(SITE + "/" + lang + "/");
   sitemapUrls.push(SITE + "/" + lang + "/compare/");
+  sitemapUrls.push(SITE + "/" + lang + "/rumors/");
   for (const e of entries) sitemapUrls.push(SITE + "/" + lang + "/e/" + e.id + ".html");
 }
 write(

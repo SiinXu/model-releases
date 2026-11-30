@@ -139,7 +139,11 @@
     "compareSelect": "选择 2 到 4 个模型",
     "compareShare": "复制对比链接",
     "compareEmpty": "请至少选择两个模型再对比。",
-    "compareNoSpecs": "暂无带引用的数值规格。"
+    "compareNoSpecs": "暂无带引用的数值规格。",
+    "navRumors": "传闻追踪",
+    "rumorsTitle": "传闻追踪",
+    "rumorsBlurb": "此处只列出仍未获官方确认、但已有公开出处的条目。一旦官方确认，该条会回到主日历中相应的已发布或即将发布状态。",
+    "rumorsEmpty": "目前没有仍待确认的传闻。"
   },
   "zh-Hant": {
     "siteTitle": "模型發布日曆",
@@ -281,7 +285,11 @@
     "compareSelect": "選取 2 到 4 個模型",
     "compareShare": "複製對比連結",
     "compareEmpty": "請至少選取兩個模型再對比。",
-    "compareNoSpecs": "尚無帶引用的數值規格。"
+    "compareNoSpecs": "尚無帶引用的數值規格。",
+    "navRumors": "傳聞追蹤",
+    "rumorsTitle": "傳聞追蹤",
+    "rumorsBlurb": "此處只列出仍未獲官方確認、但已有公開出處的條目。一旦官方確認，該條會回到主日曆中相應的已發布或即將發布狀態。",
+    "rumorsEmpty": "目前沒有仍待確認的傳聞。"
   },
   "en": {
     "siteTitle": "Model Release Calendar",
@@ -423,7 +431,11 @@
     "compareSelect": "Choose two to four models",
     "compareShare": "Copy comparison link",
     "compareEmpty": "Select at least two models to compare.",
-    "compareNoSpecs": "No cited numeric specs on file."
+    "compareNoSpecs": "No cited numeric specs on file.",
+    "navRumors": "Rumor tracker",
+    "rumorsTitle": "Rumor tracker",
+    "rumorsBlurb": "Only unverified reports that still have a public source are listed here. Once an official confirmation is on file, the item returns to the main calendar as released or upcoming.",
+    "rumorsEmpty": "No unverified reports are on file right now."
   },
   "ja": {
     "siteTitle": "モデル公開カレンダー",
@@ -565,7 +577,11 @@
     "compareSelect": "2 から 4 のモデルを選ぶ",
     "compareShare": "比較リンクをコピー",
     "compareEmpty": "比較するにはモデルを 2 つ以上選んでください。",
-    "compareNoSpecs": "出典付きの数値スペックはありません。"
+    "compareNoSpecs": "出典付きの数値スペックはありません。",
+    "navRumors": "噂の追跡",
+    "rumorsTitle": "噂の追跡",
+    "rumorsBlurb": "ここには、公式未確認のまま公開出典がある項目だけを載せます。公式発表が確認されれば、主カレンダーの「公開済み」または「予定」に戻します。",
+    "rumorsEmpty": "現在、未確認の報道はありません。"
   },
   "ko": {
     "siteTitle": "모델 출시 캘린더",
@@ -707,7 +723,11 @@
     "compareSelect": "모델 2~4개를 선택하세요",
     "compareShare": "비교 링크 복사",
     "compareEmpty": "비교하려면 모델을 두 개 이상 선택하세요.",
-    "compareNoSpecs": "인용된 수치 사양이 없습니다."
+    "compareNoSpecs": "인용된 수치 사양이 없습니다.",
+    "navRumors": "소문 추적",
+    "rumorsTitle": "소문 추적",
+    "rumorsBlurb": "여기에는 아직 공식 확인이 없고 공개 출처가 있는 항목만 올립니다. 공식 확인이 있으면 해당 항목은 메인 캘린더의 출시 또는 예정 상태로 돌아갑니다.",
+    "rumorsEmpty": "지금 확인되지 않은 보도는 없습니다."
   },
   "es": {
     "siteTitle": "Calendario de lanzamientos de modelos",
@@ -849,7 +869,11 @@
     "compareSelect": "Elija de dos a cuatro modelos",
     "compareShare": "Copiar enlace de comparación",
     "compareEmpty": "Seleccione al menos dos modelos para comparar.",
-    "compareNoSpecs": "No hay especificaciones numéricas con fuente."
+    "compareNoSpecs": "No hay especificaciones numéricas con fuente.",
+    "navRumors": "Seguimiento de rumores",
+    "rumorsTitle": "Seguimiento de rumores",
+    "rumorsBlurb": "Aquí solo aparecen informes no verificados que aún tienen una fuente pública. Cuando haya una confirmación oficial, la ficha vuelve al calendario principal como lanzamiento o próxima fecha.",
+    "rumorsEmpty": "Ahora mismo no hay informes sin verificar."
   },
   "fr": {
     "siteTitle": "Calendrier des sorties de modèles",
@@ -991,7 +1015,11 @@
     "compareSelect": "Choisissez de deux à quatre modèles",
     "compareShare": "Copier le lien de comparaison",
     "compareEmpty": "Sélectionnez au moins deux modèles à comparer.",
-    "compareNoSpecs": "Aucune spécification chiffrée citée n’est enregistrée."
+    "compareNoSpecs": "Aucune spécification chiffrée citée n’est enregistrée.",
+    "navRumors": "Suivi des rumeurs",
+    "rumorsTitle": "Suivi des rumeurs",
+    "rumorsBlurb": "Seuls les signalements non vérifiés qui ont encore une source publique figurent ici. Dès qu’une confirmation officielle est enregistrée, la fiche revient dans le calendrier principal comme sortie ou à venir.",
+    "rumorsEmpty": "Aucun signalement non vérifié n’est enregistré pour le moment."
   },
   "de": {
     "siteTitle": "Modell-Veröffentlichungskalender",
@@ -1133,7 +1161,11 @@
     "compareSelect": "Zwei bis vier Modelle wählen",
     "compareShare": "Vergleichslink kopieren",
     "compareEmpty": "Wählen Sie mindestens zwei Modelle zum Vergleich.",
-    "compareNoSpecs": "Keine zitierten numerischen Angaben vorhanden."
+    "compareNoSpecs": "Keine zitierten numerischen Angaben vorhanden.",
+    "navRumors": "Gerüchte-Tracker",
+    "rumorsTitle": "Gerüchte-Tracker",
+    "rumorsBlurb": "Hier stehen nur unbestätigte Meldungen, die weiterhin eine öffentliche Quelle haben. Nach einer offiziellen Bestätigung kehrt der Eintrag als veröffentlicht oder geplant in den Hauptkalender zurück.",
+    "rumorsEmpty": "Derzeit sind keine unbestätigten Meldungen erfasst."
   },
   "pt": {
     "siteTitle": "Calendário de lançamentos de modelos",
@@ -1275,7 +1307,11 @@
     "compareSelect": "Escolha de dois a quatro modelos",
     "compareShare": "Copiar ligação da comparação",
     "compareEmpty": "Selecione pelo menos dois modelos para comparar.",
-    "compareNoSpecs": "Não há especificações numéricas com fonte."
+    "compareNoSpecs": "Não há especificações numéricas com fonte.",
+    "navRumors": "Rastreador de rumores",
+    "rumorsTitle": "Rastreador de rumores",
+    "rumorsBlurb": "Aqui só entram relatos não verificados que ainda têm uma fonte pública. Quando houver confirmação oficial, o item volta ao calendário principal como lançado ou previsto.",
+    "rumorsEmpty": "Neste momento não há relatos não verificados."
   },
   "ru": {
     "siteTitle": "Календарь релизов моделей",
@@ -1417,6 +1453,10 @@
     "compareSelect": "Выберите от двух до четырёх моделей",
     "compareShare": "Копировать ссылку сравнения",
     "compareEmpty": "Выберите хотя бы две модели для сравнения.",
-    "compareNoSpecs": "Цитируемых числовых характеристик нет."
+    "compareNoSpecs": "Цитируемых числовых характеристик нет.",
+    "navRumors": "Трекер слухов",
+    "rumorsTitle": "Трекер слухов",
+    "rumorsBlurb": "Здесь только непроверенные сообщения, у которых по-прежнему есть публичный источник. После официального подтверждения запись возвращается в основной календарь как выпуск или ожидаемое событие.",
+    "rumorsEmpty": "Сейчас нет непроверенных сообщений."
   }
 }
