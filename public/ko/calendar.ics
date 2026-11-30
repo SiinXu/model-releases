@@ -216,7 +216,7 @@ DTEND;VALUE=DATE:20261201
 SUMMARY:Claude Sonnet 4.5 API retirement (anthropic)
 DESCRIPTION:Anthropic 공식 지원 종료 문서에 따르면 Claude Sonne
  t 4.5(claude-sonnet-4-5-20250929 / claude-sonnet-4-5)는 2026년 11월 30
- 일 Claude API에서 退役합니다. 개발자 통지는 2026년 9월 30
+ 일 Claude API에서 퇴역합니다. 개발자 통지는 2026년 9월 30
  일이며\, 권장 대체 모델은 claude-sonnet-5-5입니다.\nSource: h
  ttps://platform.claude.com/docs/en/about-claude/model-deprecations
 URL:https://models.incidental.site/ko/e/anthropic-sonnet-4-5-retirement.htm

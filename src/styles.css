@@ -150,7 +150,15 @@ body.is-locked { overflow: hidden; }
     linear-gradient(180deg, #14110e 0%, var(--night) 70%);
   box-shadow: 0 40px 80px -50px rgba(20, 14, 8, 0.65);
 }
-[data-theme="dark"] .mast { margin: 0; border-radius: 0 0 clamp(22px, 3vw, 40px) clamp(22px, 3vw, 40px); }
+[data-theme="dark"] .mast {
+  /* full-bleed in dark: no rounded corners, and the floor dissolves into the page instead of ending on an edge */
+  margin: 0; border-radius: 0; box-shadow: none;
+  background:
+    radial-gradient(900px 520px at 78% 38%, rgba(232, 207, 156, 0.16), transparent 62%),
+    radial-gradient(700px 420px at 10% 72%, rgba(207, 159, 150, 0.12), transparent 66%),
+    radial-gradient(600px 300px at 30% -10%, rgba(255, 243, 218, 0.07), transparent 70%),
+    linear-gradient(180deg, #14110e 0%, var(--night) 62%, var(--bg) 100%);
+}
 .mast::before {
   /* soft spotlight falling from above, like stage haze in a dome */
   content: "";
