@@ -467,9 +467,17 @@ export default {
       }
     }
 
-    if (url.pathname === "/feed.xml") {
+    const feedLab = url.pathname.match(/^\/feeds?\/([a-z0-9-]+)\.xml$/);
+    if (url.pathname === "/feed.xml" || feedLab) {
+      const qLang = url.searchParams.get("lang");
+      const lang = LANGS.includes(qLang) ? qLang : pickLang(request);
+      const lab = feedLab ? feedLab[1] : (url.searchParams.get("lab") || "").toLowerCase();
+      if (lab && !/^[a-z0-9-]+$/.test(lab)) {
+        return new Response("not found", { status: 404, headers: { "Cache-Control": "no-store" } });
+      }
       const data = await getData(env);
-      return new Response(buildRss(data, SITE), {
+      const list = lab ? (data.entries || []).filter((e) => e.lab === lab) : data.entries || [];
+      return new Response(buildRss({ ...data, entries: list }, SITE, { lang, lab }), {
         headers: {
           "Content-Type": "application/rss+xml; charset=utf-8",
           "Cache-Control": "public, max-age=300",

@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { markSvg, heroVisualHtml } from "../src/art.mjs";
-import { buildIcs, todayYMD, CAL_NAMES, TYPE_KEYS, ENTRY_TYPES } from "../src/feeds.mjs";
+import { buildIcs, buildRss, buildJsonFeed, todayYMD, CAL_NAMES, TYPE_KEYS, ENTRY_TYPES } from "../src/feeds.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const publicDir = path.join(root, "public");
@@ -548,61 +548,15 @@ ${footer(lang)}`;
   });
 }
 
-// ICS / RSS (buildIcs imported from src/feeds.mjs)
-
-function buildRss() {
-  const items = entries
-    .map((e) => {
-      return `    <item>
-      <title>${esc(e.name)}</title>
-      <link>${esc(e.source?.url || "")}</link>
-      <guid isPermaLink="false">${esc(e.id)}</guid>
-      <pubDate>${new Date(e.date + "T12:00:00Z").toUTCString()}</pubDate>
-      <description>${esc(e.summary?.en || "")}</description>
-    </item>`;
-    })
-    .join("\n");
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-  <channel>
-    <title>Model Release Calendar</title>
-    <link>https://models.incidental.site/</link>
-    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
-    <lastBuildDate>${new Date(data.updatedAt).toUTCString()}</lastBuildDate>
-    <language>en</language>
-${items}
-  </channel>
-</rss>
-`;
-}
-
-function buildJsonFeed() {
-  return JSON.stringify(
-    {
-      version: "https://jsonfeed.org/version/1.1",
-      title: "Model Release Calendar",
-      home_page_url: SITE + "/",
-      feed_url: SITE + "/feed.json",
-      description: "Confirmed AI model releases and developer conferences, with original sources.",
-      items: entries.map((e) => ({
-        id: e.id,
-        url: e.source?.url,
-        title: e.name,
-        content_text: e.summary?.en || "",
-        date_published: e.date,
-        authors: [{ name: e.lab }],
-        tags: [e.type, e.status, e.lab],
-      })),
-    },
-    null,
-    2
-  );
-}
+// ICS / RSS / JSON feed builders imported from src/feeds.mjs
 
 // build
 rmrf(publicDir);
 mkdir(path.join(publicDir, "assets"));
 mkdir(path.join(publicDir, "calendars"));
+mkdir(path.join(publicDir, "calendar"));
+mkdir(path.join(publicDir, "feed"));
+mkdir(path.join(publicDir, "feeds"));
 mkdir(path.join(publicDir, "data"));
 fs.copyFileSync(path.join(root, "src/styles.css"), path.join(publicDir, "assets/styles.css"));
 fs.copyFileSync(path.join(root, "src/app.js"), path.join(publicDir, "assets/app.js"));
@@ -707,8 +661,13 @@ for (const [lab, list] of Object.entries(byLab)) {
   write(path.join(publicDir, "calendars", lab + ".ics"), buildIcs({ ...data, entries: list }, CAL_NAMES.en + " — " + lab, { lang: "en" }));
   write(path.join(publicDir, "calendar", lab + ".ics"), buildIcs({ ...data, entries: list }, CAL_NAMES.en + " — " + lab, { lang: "en" }));
 }
-write(path.join(publicDir, "feed.xml"), buildRss());
-write(path.join(publicDir, "feed.json"), buildJsonFeed());
+write(path.join(publicDir, "feed.xml"), buildRss({ ...data, entries }, SITE, { lang: "en" }));
+write(path.join(publicDir, "feed.json"), buildJsonFeed({ ...data, entries }, SITE));
+for (const [lab, list] of Object.entries(byLab)) {
+  const rss = buildRss({ ...data, entries: list }, SITE, { lang: "en", lab });
+  write(path.join(publicDir, "feed", lab + ".xml"), rss);
+  write(path.join(publicDir, "feeds", lab + ".xml"), rss);
+}
 
 const sitemapUrls = [SITE + "/"];
 for (const lang of LANGS) {

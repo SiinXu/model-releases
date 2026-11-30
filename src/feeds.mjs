@@ -640,24 +640,35 @@ export function buildIcs(data, name, opts = {}) {
   return lines.map(icsFold).join("\r\n") + "\r\n";
 }
 
-export function buildRss(data, origin = SITE) {
-  const items = (data.entries || [])
-    .map(
-      (e) => `    <item>
+export function buildRss(data, origin = SITE, opts = {}) {
+  const lang = LANGS.includes(opts.lang) ? opts.lang : "en";
+  const lab = opts.lab ? String(opts.lab).toLowerCase() : "";
+  const list = (data.entries || []).filter((e) => e && (!lab || e.lab === lab));
+  const title = (CAL_NAMES[lang] || CAL_NAMES.en) + (lab ? " — " + lab : "");
+  const items = list
+    .map((e) => {
+      const link = e.source?.url || origin + "/" + lang + "/e/" + e.id + ".html";
+      const pub =
+        e.date && /^\d{4}-\d{2}-\d{2}$/.test(e.date)
+          ? "\n      <pubDate>" + new Date(e.date + "T12:00:00Z").toUTCString() + "</pubDate>"
+          : "";
+      return `    <item>
       <title>${esc(e.name)}</title>
-      <link>${esc(e.source?.url || "")}</link>
-      <guid isPermaLink="false">${esc(e.id)}</guid>
-      <pubDate>${new Date((e.date || "") + "T12:00:00Z").toUTCString()}</pubDate>
-      <description>${esc(e.summary?.en || "")}</description>
-    </item>`
-    )
+      <link>${esc(link)}</link>
+      <guid isPermaLink="false">${esc(e.id)}</guid>${pub}
+      <category>${esc(e.type || "")}</category>
+      <description>${esc(summaryOf(e, lang))}</description>
+    </item>`;
+    })
     .join("\n");
+  const built = data.updatedAt ? "\n    <lastBuildDate>" + new Date(data.updatedAt).toUTCString() + "</lastBuildDate>" : "";
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>Model Release Calendar</title>
+    <title>${esc(title)}</title>
     <link>${esc(origin)}/</link>
-    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>${built}
+    <language>${lang === "zh-Hans" ? "zh-cn" : lang === "zh-Hant" ? "zh-tw" : lang}</language>
 ${items}
   </channel>
 </rss>
