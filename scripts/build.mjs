@@ -371,6 +371,7 @@ function footer(lang) {
     <p class="site-nav">
       <a href="/${lang}/compare/">${esc(t(lang, "navCompare"))}</a>
        · <a href="/${lang}/rumors/">${esc(t(lang, "navRumors"))}</a>
+       · <a href="/${lang}/review/${esc(String(todayYMD()).slice(0, 4))}/">${esc(t(lang, "navReview", { year: String(todayYMD()).slice(0, 4) }))}</a>
        · <a href="https://usage.incidental.site/">${esc(t(lang, "linkUsage"))}</a>
        · <a href="https://apiprice.incidental.site/">${esc(t(lang, "linkApiPrice"))}</a>
     </p>
@@ -500,6 +501,104 @@ function rumorCardHtml(e, lang) {
     <p class="note">${esc(t(lang, "rumorNote"))}</p>
     ${src}
   </article>`;
+}
+
+
+function reviewYears(list = entries) {
+  const ys = new Set();
+  for (const e of list || []) {
+    if (e?.date && /^\d{4}/.test(e.date)) ys.add(e.date.slice(0, 4));
+    if (e?.endDate && /^\d{4}/.test(e.endDate)) ys.add(e.endDate.slice(0, 4));
+  }
+  return [...ys].sort();
+}
+
+function entriesInYear(list, year) {
+  const y0 = year + "-01-01";
+  const y1 = year + "-12-31";
+  return (list || []).filter((e) => {
+    if (e?.date && e.date >= y0 && e.date <= y1) return true;
+    if (e?.endDate && e.date && e.date <= y1 && e.endDate >= y0) return true;
+    return false;
+  });
+}
+
+function formatReviewDate(lang, dateStr) {
+  if (!dateStr || !/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return "";
+  const { y, m, d } = parseYMD(dateStr);
+  return (locales[lang].months?.[m - 1] || m) + " " + pad(d) + ", " + y;
+}
+
+function reviewListHtml(lang, year, list) {
+  const items = entriesInYear(list, year).slice().sort((a, b) => {
+    if (a.date !== b.date) return a.date < b.date ? 1 : -1;
+    return a.name.localeCompare(b.name);
+  });
+  const byType = {};
+  const byLab = {};
+  for (const e of items) {
+    byType[e.type || "model"] = (byType[e.type || "model"] || 0) + 1;
+    byLab[e.lab] = (byLab[e.lab] || 0) + 1;
+  }
+  const typeRows = Object.entries(byType)
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([typ, n]) => `<div class="review-stat"><b>${esc(String(n))}</b><span>${esc(typeLabelOf(lang, typ))}</span></div>`)
+    .join("");
+  const labRows = Object.entries(byLab)
+    .sort((a, b) => b[1] - a[1] || labName(lang, a[0]).localeCompare(labName(lang, b[0])))
+    .map(([lab, n]) => `<div class="review-stat"><b>${esc(String(n))}</b><span>${esc(labName(lang, lab))}</span></div>`)
+    .join("");
+  const groups = [];
+  for (const typ of ENTRY_TYPES) {
+    const rows = items.filter((e) => (e.type || "model") === typ);
+    if (!rows.length) continue;
+    const lis = rows
+      .map((e) => {
+        const src = e.source?.url
+          ? `<a href="${esc(e.source.url)}" target="_blank" rel="noopener noreferrer">${esc(e.source.title || t(lang, "officialSource"))}</a>`
+          : "";
+        return `<li data-type="${esc(e.type || "model")}"><a href="/${lang}/e/${esc(e.id)}">${esc(e.name)}</a> · <time datetime="${esc(e.date || "")}">${esc(formatReviewDate(lang, e.date))}</time>${src ? " · " + src : ""}</li>`;
+      })
+      .join("");
+    groups.push(`<section class="review-group"><h3>${esc(typeLabelOf(lang, typ))}</h3><ul class="review-entries">${lis}</ul></section>`);
+  }
+  return `<p class="review-total">${esc(t(lang, "entriesCount", { n: items.length }))}</p>
+    <h2>${esc(t(lang, "reviewByType"))}</h2>
+    <div class="review-stats">${typeRows}</div>
+    <h2>${esc(t(lang, "reviewByLab"))}</h2>
+    <div class="review-stats">${labRows}</div>
+    <h2>${esc(t(lang, "reviewEntries"))}</h2>
+    ${groups.join("")}`;
+}
+
+function reviewPage(lang, year) {
+  const years = reviewYears();
+  const yearLinks = years
+    .map((y) => {
+      const cur = y === year ? " aria-current=\"page\"" : "";
+      return `<a href="/${lang}/review/${esc(y)}/"${cur}>${esc(t(lang, "navReview", { year: y }))}</a>`;
+    })
+    .join(" · ");
+  const body = `${subpageChrome(lang, "review/" + year + "/")}
+<main id="content" class="entry-page" data-page="review" data-year="${esc(year)}">
+  <div class="wrap">
+    <h1>${esc(t(lang, "navReview", { year }))}</h1>
+    <p class="lead">${esc(t(lang, "reviewBlurb", { year }))}</p>
+    ${yearLinks ? `<nav class="review-years">${yearLinks}</nav>` : ""}
+    <div id="review-root">${reviewListHtml(lang, year, entries)}</div>
+  </div>
+</main>
+${footer(lang)}
+<script>window.__LANG__=${JSON.stringify(lang)};window.__STRINGS__=${JSON.stringify(locales[lang])};window.__DATA__=${JSON.stringify({ updatedAt: data.updatedAt, entries })};</script>
+<script src="../../../assets/app.js" defer></script>`;
+  return shell({
+    lang,
+    depth: 3,
+    title: t(lang, "navReview", { year }) + " · " + t(lang, "siteTitle"),
+    description: t(lang, "reviewBlurb", { year }),
+    body,
+    path: "/" + lang + "/review/" + year + "/",
+  });
 }
 
 function rumorsPage(lang) {
@@ -741,6 +840,16 @@ for (const lang of LANGS) {
   write(path.join(publicDir, lang, "index.html"), indexPage(lang));
   write(path.join(publicDir, lang, "compare", "index.html"), comparePage(lang));
   write(path.join(publicDir, lang, "rumors", "index.html"), rumorsPage(lang));
+  const years = reviewYears();
+  for (const year of years) {
+    write(path.join(publicDir, lang, "review", year, "index.html"), reviewPage(lang, year));
+  }
+  const currentYear = String(todayYMD()).slice(0, 4);
+  const latestYear = years.includes(currentYear) ? currentYear : (years.filter((y) => y <= currentYear).slice(-1)[0] || years.slice(-1)[0] || currentYear);
+  write(
+    path.join(publicDir, lang, "review", "index.html"),
+    `<!DOCTYPE html><html lang="${lang}"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=./${latestYear}/"><link rel="canonical" href="${SITE}/${lang}/review/${latestYear}/"><title>${esc(t(lang, "navReview", { year: latestYear }))}</title></head><body><p><a href="./${latestYear}/">${esc(t(lang, "navReview", { year: latestYear }))}</a></p></body></html>`
+  );
   for (const e of entries) {
     write(path.join(publicDir, lang, "e", e.id + ".html"), entryPage(e, lang));
   }
@@ -803,6 +912,8 @@ for (const lang of LANGS) {
   sitemapUrls.push(SITE + "/" + lang + "/");
   sitemapUrls.push(SITE + "/" + lang + "/compare/");
   sitemapUrls.push(SITE + "/" + lang + "/rumors/");
+  sitemapUrls.push(SITE + "/" + lang + "/review/");
+  for (const year of reviewYears()) sitemapUrls.push(SITE + "/" + lang + "/review/" + year + "/");
   for (const e of entries) sitemapUrls.push(SITE + "/" + lang + "/e/" + e.id + ".html");
 }
 write(

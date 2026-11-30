@@ -4,6 +4,9 @@
   <url><loc>https://models.incidental.site/zh-Hans/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hans/compare/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hans/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/zh-Hans/review/</loc></url>
+  <url><loc>https://models.incidental.site/zh-Hans/review/2026/</loc></url>
+  <url><loc>https://models.incidental.site/zh-Hans/review/2027/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hans/e/nvidia-gtc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/zh-Hans/e/mwc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/zh-Hans/e/anthropic-opus-4-5-retirement.html</loc></url>
@@ -71,6 +74,9 @@
   <url><loc>https://models.incidental.site/zh-Hant/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hant/compare/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hant/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/zh-Hant/review/</loc></url>
+  <url><loc>https://models.incidental.site/zh-Hant/review/2026/</loc></url>
+  <url><loc>https://models.incidental.site/zh-Hant/review/2027/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hant/e/nvidia-gtc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/zh-Hant/e/mwc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/zh-Hant/e/anthropic-opus-4-5-retirement.html</loc></url>
@@ -138,6 +144,9 @@
   <url><loc>https://models.incidental.site/en/</loc></url>
   <url><loc>https://models.incidental.site/en/compare/</loc></url>
   <url><loc>https://models.incidental.site/en/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/en/review/</loc></url>
+  <url><loc>https://models.incidental.site/en/review/2026/</loc></url>
+  <url><loc>https://models.incidental.site/en/review/2027/</loc></url>
   <url><loc>https://models.incidental.site/en/e/nvidia-gtc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/en/e/mwc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/en/e/anthropic-opus-4-5-retirement.html</loc></url>
@@ -205,6 +214,9 @@
   <url><loc>https://models.incidental.site/ja/</loc></url>
   <url><loc>https://models.incidental.site/ja/compare/</loc></url>
   <url><loc>https://models.incidental.site/ja/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/ja/review/</loc></url>
+  <url><loc>https://models.incidental.site/ja/review/2026/</loc></url>
+  <url><loc>https://models.incidental.site/ja/review/2027/</loc></url>
   <url><loc>https://models.incidental.site/ja/e/nvidia-gtc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/ja/e/mwc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/ja/e/anthropic-opus-4-5-retirement.html</loc></url>
@@ -272,6 +284,9 @@
   <url><loc>https://models.incidental.site/ko/</loc></url>
   <url><loc>https://models.incidental.site/ko/compare/</loc></url>
   <url><loc>https://models.incidental.site/ko/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/ko/review/</loc></url>
+  <url><loc>https://models.incidental.site/ko/review/2026/</loc></url>
+  <url><loc>https://models.incidental.site/ko/review/2027/</loc></url>
   <url><loc>https://models.incidental.site/ko/e/nvidia-gtc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/ko/e/mwc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/ko/e/anthropic-opus-4-5-retirement.html</loc></url>
@@ -339,6 +354,9 @@
   <url><loc>https://models.incidental.site/es/</loc></url>
   <url><loc>https://models.incidental.site/es/compare/</loc></url>
   <url><loc>https://models.incidental.site/es/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/es/review/</loc></url>
+  <url><loc>https://models.incidental.site/es/review/2026/</loc></url>
+  <url><loc>https://models.incidental.site/es/review/2027/</loc></url>
   <url><loc>https://models.incidental.site/es/e/nvidia-gtc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/es/e/mwc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/es/e/anthropic-opus-4-5-retirement.html</loc></url>
@@ -406,6 +424,9 @@
   <url><loc>https://models.incidental.site/fr/</loc></url>
   <url><loc>https://models.incidental.site/fr/compare/</loc></url>
   <url><loc>https://models.incidental.site/fr/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/fr/review/</loc></url>
+  <url><loc>https://models.incidental.site/fr/review/2026/</loc></url>
+  <url><loc>https://models.incidental.site/fr/review/2027/</loc></url>
   <url><loc>https://models.incidental.site/fr/e/nvidia-gtc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/fr/e/mwc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/fr/e/anthropic-opus-4-5-retirement.html</loc></url>
@@ -473,6 +494,9 @@
   <url><loc>https://models.incidental.site/de/</loc></url>
   <url><loc>https://models.incidental.site/de/compare/</loc></url>
   <url><loc>https://models.incidental.site/de/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/de/review/</loc></url>
+  <url><loc>https://models.incidental.site/de/review/2026/</loc></url>
+  <url><loc>https://models.incidental.site/de/review/2027/</loc></url>
   <url><loc>https://models.incidental.site/de/e/nvidia-gtc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/de/e/mwc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/de/e/anthropic-opus-4-5-retirement.html</loc></url>
@@ -540,6 +564,9 @@
   <url><loc>https://models.incidental.site/pt/</loc></url>
   <url><loc>https://models.incidental.site/pt/compare/</loc></url>
   <url><loc>https://models.incidental.site/pt/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/pt/review/</loc></url>
+  <url><loc>https://models.incidental.site/pt/review/2026/</loc></url>
+  <url><loc>https://models.incidental.site/pt/review/2027/</loc></url>
   <url><loc>https://models.incidental.site/pt/e/nvidia-gtc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/pt/e/mwc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/pt/e/anthropic-opus-4-5-retirement.html</loc></url>
@@ -607,6 +634,9 @@
   <url><loc>https://models.incidental.site/ru/</loc></url>
   <url><loc>https://models.incidental.site/ru/compare/</loc></url>
   <url><loc>https://models.incidental.site/ru/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/ru/review/</loc></url>
+  <url><loc>https://models.incidental.site/ru/review/2026/</loc></url>
+  <url><loc>https://models.incidental.site/ru/review/2027/</loc></url>
   <url><loc>https://models.incidental.site/ru/e/nvidia-gtc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/ru/e/mwc-2027.html</loc></url>
   <url><loc>https://models.incidental.site/ru/e/anthropic-opus-4-5-retirement.html</loc></url>

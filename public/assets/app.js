@@ -856,6 +856,63 @@
 
 
 
+
+  function entriesInYear(list, year) {
+    const y0 = year + "-01-01";
+    const y1 = year + "-12-31";
+    return (list || []).filter((e) => {
+      if (e && e.date && e.date >= y0 && e.date <= y1) return true;
+      if (e && e.endDate && e.date && e.date <= y1 && e.endDate >= y0) return true;
+      return false;
+    });
+  }
+  function initReview() {
+    const root = document.getElementById("review-root");
+    const main = document.querySelector('[data-page="review"]');
+    if (!root || !main) return;
+    const year = main.getAttribute("data-year");
+    if (!year) return;
+    const items = entriesInYear(entries, year).slice().sort((a, b) => {
+      if (a.date !== b.date) return a.date < b.date ? 1 : -1;
+      return a.name.localeCompare(b.name);
+    });
+    const byType = {};
+    const byLab = {};
+    for (const e of items) {
+      byType[e.type || "model"] = (byType[e.type || "model"] || 0) + 1;
+      byLab[e.lab] = (byLab[e.lab] || 0) + 1;
+    }
+    const typeOrder = Object.keys(TYPE_KEYS);
+    const typeRows = Object.entries(byType)
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .map(([typ, n]) => '<div class="review-stat"><b>' + escapeHtml(String(n)) + "</b><span>" + escapeHtml(typeLabelOf(typ)) + "</span></div>")
+      .join("");
+    const labRows = Object.entries(byLab)
+      .sort((a, b) => b[1] - a[1] || labName(a[0]).localeCompare(labName(b[0])))
+      .map(([lab, n]) => '<div class="review-stat"><b>' + escapeHtml(String(n)) + "</b><span>" + escapeHtml(labName(lab)) + "</span></div>")
+      .join("");
+    const groups = [];
+    for (const typ of typeOrder) {
+      const rows = items.filter((e) => (e.type || "model") === typ);
+      if (!rows.length) continue;
+      const lis = rows
+        .map((e) => {
+          const src = e.source && e.source.url
+            ? ' · <a href="' + escapeHtml(e.source.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(e.source.title || t("officialSource")) + "</a>"
+            : "";
+          return '<li data-type="' + escapeHtml(e.type || "model") + '"><a href="/' + escapeHtml(lang) + "/e/" + escapeHtml(e.id) + '">' + escapeHtml(e.name) + '</a> · <time datetime="' + escapeHtml(e.date || "") + '">' + escapeHtml(formatCompareDate(e.date)) + "</time>" + src + "</li>";
+        })
+        .join("");
+      groups.push('<section class="review-group"><h3>' + escapeHtml(typeLabelOf(typ)) + '</h3><ul class="review-entries">' + lis + "</ul></section>");
+    }
+    root.innerHTML =
+      '<p class="review-total">' + escapeHtml(t("entriesCount", { n: items.length })) + "</p>" +
+      "<h2>" + escapeHtml(t("reviewByType")) + "</h2><div class=\"review-stats\">" + typeRows + "</div>" +
+      "<h2>" + escapeHtml(t("reviewByLab")) + "</h2><div class=\"review-stats\">" + labRows + "</div>" +
+      "<h2>" + escapeHtml(t("reviewEntries")) + "</h2>" +
+      groups.join("");
+  }
+
   const APIPRICE_LANG = { "zh-Hans": "zh-CN", "zh-Hant": "zh-TW", en: "en", ja: "ja", ko: "ko", es: "es", fr: "fr", de: "de" };
   const APIPRICE_PROVIDERS = new Set(["openai", "anthropic", "google", "xai", "mistral", "deepseek", "qwen", "moonshot", "zhipu"]);
   function siblingTrackerLang() {
@@ -1064,6 +1121,7 @@
     initEvents();
     initSubscribePicker();
     initCompare();
+    initReview();
     const isCalendar = !!document.getElementById("timeline");
     const st = readState();
     if (isCalendar) {
@@ -1081,6 +1139,7 @@
       initSubscribePicker();
       if (isCalendar) render();
       initCompare();
+    initReview();
     });
   }
 

@@ -1165,3 +1165,24 @@ body.is-locked { overflow: hidden; }
 }
 .rumor-card h2 a { color: inherit; text-decoration: none; }
 .rumor-source { margin: 0.7rem 0 0; }
+
+.review-years { margin: 0.8rem 0 1.4rem; }
+.review-total { font-weight: 600; }
+.review-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.6rem;
+  margin: 0.6rem 0 1.6rem;
+}
+.review-stat b {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.6rem;
+  letter-spacing: -0.04em;
+  margin-right: 0.35rem;
+  color: var(--ink);
+}
+.review-stat span { color: var(--muted); }
+.review-group h3 { margin: 1.4rem 0 0.5rem; font-size: 1.05rem; }
+.review-entries { list-style: none; padding: 0; margin: 0; max-width: 46rem; }
+.review-entries li { margin: 0 0 0.45rem; }

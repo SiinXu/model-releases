@@ -143,7 +143,12 @@
     "navRumors": "传闻追踪",
     "rumorsTitle": "传闻追踪",
     "rumorsBlurb": "此处只列出仍未获官方确认、但已有公开出处的条目。一旦官方确认，该条会回到主日历中相应的已发布或即将发布状态。",
-    "rumorsEmpty": "目前没有仍待确认的传闻。"
+    "rumorsEmpty": "目前没有仍待确认的传闻。",
+    "navReview": "{year} 年回顾",
+    "reviewBlurb": "根据已收录且标有日期的条目汇总 {year} 年的记录，只统计有来源的内容，不做额外推断。",
+    "reviewByType": "按类型",
+    "reviewByLab": "按实验室",
+    "reviewEntries": "条目列表"
   },
   "zh-Hant": {
     "siteTitle": "模型發布日曆",
@@ -289,7 +294,12 @@
     "navRumors": "傳聞追蹤",
     "rumorsTitle": "傳聞追蹤",
     "rumorsBlurb": "此處只列出仍未獲官方確認、但已有公開出處的條目。一旦官方確認，該條會回到主日曆中相應的已發布或即將發布狀態。",
-    "rumorsEmpty": "目前沒有仍待確認的傳聞。"
+    "rumorsEmpty": "目前沒有仍待確認的傳聞。",
+    "navReview": "{year} 年回顧",
+    "reviewBlurb": "根據已收錄且標有日期的條目匯總 {year} 年的紀錄，只統計有來源的內容，不做額外推斷。",
+    "reviewByType": "依類型",
+    "reviewByLab": "依實驗室",
+    "reviewEntries": "條目列表"
   },
   "en": {
     "siteTitle": "Model Release Calendar",
@@ -435,7 +445,12 @@
     "navRumors": "Rumor tracker",
     "rumorsTitle": "Rumor tracker",
     "rumorsBlurb": "Only unverified reports that still have a public source are listed here. Once an official confirmation is on file, the item returns to the main calendar as released or upcoming.",
-    "rumorsEmpty": "No unverified reports are on file right now."
+    "rumorsEmpty": "No unverified reports are on file right now.",
+    "navReview": "{year} in review",
+    "reviewBlurb": "A tally of dated, sourced entries on file for {year}. This page counts what the calendar already records; it does not infer anything further.",
+    "reviewByType": "By type",
+    "reviewByLab": "By lab",
+    "reviewEntries": "Entries"
   },
   "ja": {
     "siteTitle": "モデル公開カレンダー",
@@ -581,7 +596,12 @@
     "navRumors": "噂の追跡",
     "rumorsTitle": "噂の追跡",
     "rumorsBlurb": "ここには、公式未確認のまま公開出典がある項目だけを載せます。公式発表が確認されれば、主カレンダーの「公開済み」または「予定」に戻します。",
-    "rumorsEmpty": "現在、未確認の報道はありません。"
+    "rumorsEmpty": "現在、未確認の報道はありません。",
+    "navReview": "{year} 年の回顧",
+    "reviewBlurb": "{year} 年に日付と出典が付いている収録項目の集計です。カレンダー既載の記録だけを数え、それ以上の推測はしません。",
+    "reviewByType": "種類別",
+    "reviewByLab": "研究所別",
+    "reviewEntries": "項目一覧"
   },
   "ko": {
     "siteTitle": "모델 출시 캘린더",
@@ -727,7 +747,12 @@
     "navRumors": "소문 추적",
     "rumorsTitle": "소문 추적",
     "rumorsBlurb": "여기에는 아직 공식 확인이 없고 공개 출처가 있는 항목만 올립니다. 공식 확인이 있으면 해당 항목은 메인 캘린더의 출시 또는 예정 상태로 돌아갑니다.",
-    "rumorsEmpty": "지금 확인되지 않은 보도는 없습니다."
+    "rumorsEmpty": "지금 확인되지 않은 보도는 없습니다.",
+    "navReview": "{year}년 돌아보기",
+    "reviewBlurb": "날짜와 출처가 있는 {year}년 수록 항목의 집계입니다. 캘린더에 이미 있는 기록만 세며, 그 이상의 추측은 하지 않습니다.",
+    "reviewByType": "유형별",
+    "reviewByLab": "연구소별",
+    "reviewEntries": "항목 목록"
   },
   "es": {
     "siteTitle": "Calendario de lanzamientos de modelos",
@@ -873,7 +898,12 @@
     "navRumors": "Seguimiento de rumores",
     "rumorsTitle": "Seguimiento de rumores",
     "rumorsBlurb": "Aquí solo aparecen informes no verificados que aún tienen una fuente pública. Cuando haya una confirmación oficial, la ficha vuelve al calendario principal como lanzamiento o próxima fecha.",
-    "rumorsEmpty": "Ahora mismo no hay informes sin verificar."
+    "rumorsEmpty": "Ahora mismo no hay informes sin verificar.",
+    "navReview": "{year} en resumen",
+    "reviewBlurb": "Un recuento de las fichas fechadas y con fuente registradas para {year}. Esta página cuenta lo que ya está en el calendario; no infiere nada más.",
+    "reviewByType": "Por tipo",
+    "reviewByLab": "Por laboratorio",
+    "reviewEntries": "Fichas"
   },
   "fr": {
     "siteTitle": "Calendrier des sorties de modèles",
@@ -1019,7 +1049,12 @@
     "navRumors": "Suivi des rumeurs",
     "rumorsTitle": "Suivi des rumeurs",
     "rumorsBlurb": "Seuls les signalements non vérifiés qui ont encore une source publique figurent ici. Dès qu’une confirmation officielle est enregistrée, la fiche revient dans le calendrier principal comme sortie ou à venir.",
-    "rumorsEmpty": "Aucun signalement non vérifié n’est enregistré pour le moment."
+    "rumorsEmpty": "Aucun signalement non vérifié n’est enregistré pour le moment.",
+    "navReview": "{year} en revue",
+    "reviewBlurb": "Un décompte des fiches datées et sourcées déjà enregistrées pour {year}. Cette page compte ce qui figure dans le calendrier ; elle n’en déduit rien de plus.",
+    "reviewByType": "Par type",
+    "reviewByLab": "Par laboratoire",
+    "reviewEntries": "Fiches"
   },
   "de": {
     "siteTitle": "Modell-Veröffentlichungskalender",
@@ -1165,7 +1200,12 @@
     "navRumors": "Gerüchte-Tracker",
     "rumorsTitle": "Gerüchte-Tracker",
     "rumorsBlurb": "Hier stehen nur unbestätigte Meldungen, die weiterhin eine öffentliche Quelle haben. Nach einer offiziellen Bestätigung kehrt der Eintrag als veröffentlicht oder geplant in den Hauptkalender zurück.",
-    "rumorsEmpty": "Derzeit sind keine unbestätigten Meldungen erfasst."
+    "rumorsEmpty": "Derzeit sind keine unbestätigten Meldungen erfasst.",
+    "navReview": "{year} im Rückblick",
+    "reviewBlurb": "Eine Zählung der datierten, belegten Einträge für {year}. Diese Seite zählt, was der Kalender bereits erfasst; sie ergänzt keine Deutungen.",
+    "reviewByType": "Nach Typ",
+    "reviewByLab": "Nach Labor",
+    "reviewEntries": "Einträge"
   },
   "pt": {
     "siteTitle": "Calendário de lançamentos de modelos",
@@ -1311,7 +1351,12 @@
     "navRumors": "Rastreador de rumores",
     "rumorsTitle": "Rastreador de rumores",
     "rumorsBlurb": "Aqui só entram relatos não verificados que ainda têm uma fonte pública. Quando houver confirmação oficial, o item volta ao calendário principal como lançado ou previsto.",
-    "rumorsEmpty": "Neste momento não há relatos não verificados."
+    "rumorsEmpty": "Neste momento não há relatos não verificados.",
+    "navReview": "{year} em revista",
+    "reviewBlurb": "Uma contagem das entradas datadas e com fonte já registadas para {year}. Esta página conta o que o calendário já tem; não infere mais nada.",
+    "reviewByType": "Por tipo",
+    "reviewByLab": "Por laboratório",
+    "reviewEntries": "Entradas"
   },
   "ru": {
     "siteTitle": "Календарь релизов моделей",
@@ -1457,6 +1502,11 @@
     "navRumors": "Трекер слухов",
     "rumorsTitle": "Трекер слухов",
     "rumorsBlurb": "Здесь только непроверенные сообщения, у которых по-прежнему есть публичный источник. После официального подтверждения запись возвращается в основной календарь как выпуск или ожидаемое событие.",
-    "rumorsEmpty": "Сейчас нет непроверенных сообщений."
+    "rumorsEmpty": "Сейчас нет непроверенных сообщений.",
+    "navReview": "{year} в обзоре",
+    "reviewBlurb": "Подсчёт датированных записей с источником за {year} год. Страница считает только то, что уже есть в календаре, без дополнительных выводов.",
+    "reviewByType": "По типу",
+    "reviewByLab": "По лаборатории",
+    "reviewEntries": "Записи"
   }
 }
