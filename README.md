@@ -13,7 +13,7 @@ The Worker is also available at https://model-releases.sinxu-xsy.workers.dev/ (c
 - Rumors are labeled unverified; none are included unless a public source exists
 - Subscribe: [`/calendar.ics`](https://models.incidental.site/calendar.ics), per-lab feeds under `/calendars/`, plus [`/feed.xml`](https://models.incidental.site/feed.xml) and [`/feed.json`](https://models.incidental.site/feed.json)
 - 10 languages, with UI and summaries translated
-- White / ink / calendar red with a Syne + Inter Tight pairing, a textured hero collage, and borderless mixed-size tiles
+- "Night Observatory" visual system: warm obsidian with champagne starlight, moon silver and smoked rose; Unbounded + Manrope + Cormorant Garamond italic (all SIL OFL, self-hosted); a live star-dial hero (rolling 12-month sky with today at the top), generated star-plate art per entry, grain and slow micro-motion that respects prefers-reduced-motion
 - Unattended hourly updates (plain Node, no AI API): GitHub Actions `update.yml` commits `data/releases.json` to `main` when Actions can run. The Worker reads that public snapshot from `raw.githubusercontent.com`. If Actions cannot run, the Worker Cron Trigger (`0 * * * *` UTC) runs the same merge and stores the snapshot in a Durable Object, with a Cache API copy and the bundled seed as fallbacks. `keepalive.yml` prevents Actions from being disabled after 60 days.
 - Anti-scraping: `robots.txt` disallows GPTBot, CCBot, ClaudeBot, Bytespider, and similar AI crawlers while allowing Googlebot and Bingbot; `/api/releases` is paginated, same-origin, and rate-limited to 60 requests per IP per minute. A full JSON dump is not served.
 

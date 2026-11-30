@@ -1,0 +1,33 @@
+# Preview Worker for the "Night Observatory" redesign (branch `redesign`).
+# Same code and assets as production, but no cron and no custom domain, so it
+# never touches models.incidental.site or the production Durable Object.
+# Its API falls back to the GitHub raw snapshot and the bundled seed.
+name = "model-releases-preview"
+main = "src/worker.js"
+compatibility_date = "2026-11-29"
+account_id = "b6f78e421222341e2f28ded2341ab3cf"
+workers_dev = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+run_worker_first = [
+  "/api/*",
+  "/data/*",
+  "/feed.json",
+  "/feed.xml",
+  "/calendar.ics",
+  "/calendars/*",
+  "/calendar/*",
+  "/robots.txt",
+]
+
+[[durable_objects.bindings]]
+name = "SNAPSHOT"
+class_name = "ReleaseSnapshot"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ReleaseSnapshot"]

@@ -1,10 +1,16 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { markSvg, heroVisualHtml } from "../src/art.mjs";
+import vm from "node:vm";
 import { buildIcs, todayYMD, CAL_NAMES } from "../src/feeds.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+// Shared observatory art (same file runs in the browser as /assets/art.js).
+const artCtx = { Math, Date, String, Object, Array };
+artCtx.globalThis = artCtx;
+vm.runInNewContext(fs.readFileSync(path.join(root, "src/art-shared.js"), "utf8"), artCtx);
+const MRArt = artCtx.MRArt;
+const markSvg = (id, status, type) => MRArt.emblem(id, status, type);
 const publicDir = path.join(root, "public");
 const SITE = "https://models.incidental.site";
 const LANGS = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "es", "fr", "de", "pt", "ru"];
@@ -227,7 +233,7 @@ function cardHtml(e, lang, size = "sm") {
     : `<div class="when"><span class="num">${d}</span><span class="mon">${esc(mon)}</span></div>`;
   return `<article class="tile tile-${size}${toneClass(e, size)} card" data-id="${esc(e.id)}">
   <a class="card-link" href="./e/${esc(e.id)}.html" data-id="${esc(e.id)}"><span class="visually-hidden">${esc(e.name)}</span></a>
-  <div class="tile-art">${markSvg(e.id, e.status)}</div>
+  <div class="tile-art">${markSvg(e.id, e.status, e.type)}</div>
   <div class="tile-body">
     ${when}
     <div class="meta"><span>${esc(labName(lang, e.lab))}</span><span>${esc(typeLabel)}</span><span class="badge badge-${esc(e.status)}">${esc(statusLabel)}</span></div>
@@ -337,6 +343,7 @@ function timelineHtml(lang) {
 
 function footer(lang) {
   return `<footer class="site-footer">
+  <div class="footer-horizon" aria-hidden="true"></div>
   <div class="wrap">
     <p>${esc(t(lang, "footerAbout"))}</p>
     <p>${esc(t(lang, "footerDisclaimer"))}</p>
@@ -431,6 +438,18 @@ function conferenceTileHtml(lang, e, today) {
     <p class="hv-when">${esc(when)}</p>`;
 }
 
+// Inline data carries only this page's language (plus English fallback), so
+// non-Chinese pages never ship Chinese strings in their HTML.
+function pickLangs(obj, lang) {
+  if (!obj || typeof obj !== "object") return obj;
+  const out = {};
+  for (const k of [lang, "en"]) if (obj[k] != null) out[k] = obj[k];
+  return out;
+}
+function entriesForLang(list, lang) {
+  return list.map((e) => ({ ...e, summary: pickLangs(e.summary, lang), location: pickLangs(e.location, lang) }));
+}
+
 function indexPage(lang) {
   const now = new Date();
   const today = ymdToday();
@@ -442,7 +461,7 @@ function indexPage(lang) {
   const body = `<a class="skip" href="#content">${esc(t(lang, "skipToContent"))}</a>
 <header class="mast">
   <div class="wrap topbar">
-    <a class="wordmark" href="./">${esc(t(lang, "byline"))}</a>
+    <a class="wordmark" href="./"><span class="wm-star" aria-hidden="true"></span>${esc(t(lang, "byline"))}</a>
     ${tools(lang, 1)}
   </div>
   <div class="wrap hero">
@@ -454,7 +473,14 @@ function indexPage(lang) {
       <p class="tagline">${esc(t(lang, "siteTagline"))}</p>
       ${subscribeRow(lang, 1)}
     </div>
-    ${heroVisualHtml(now.getDate(), my, { latestHtml: latestTileHtml(lang, latest), conferenceHtml: conferenceTileHtml(lang, conference, today) })}
+    <div class="hero-visual">
+      <div class="sky" id="sky">${MRArt.heroSky(entries, today)}</div>
+      <div class="hv-date" id="hero-date" aria-hidden="true"><span class="hv-day">${esc(today.slice(8, 10))}</span><span class="hv-meta">${esc(today.slice(5, 7) + " / " + today.slice(0, 4))}</span></div>
+      <div class="hv-plates">
+        <div class="hv-cell hv-latest" id="hero-latest">${latestTileHtml(lang, latest)}</div>
+        <div class="hv-cell hv-conf" id="hero-conference">${conferenceTileHtml(lang, conference, today)}</div>
+      </div>
+    </div>
   </div>
 </header>
 ${statsHtml(lang)}
@@ -468,7 +494,8 @@ ${statsHtml(lang)}
 </main>
 ${footer(lang)}
 ${modalChrome(lang)}
-<script>window.__LANG__=${JSON.stringify(lang)};window.__STRINGS__=${JSON.stringify(locales[lang])};window.__DATA__=${JSON.stringify({ updatedAt: data.updatedAt, entries })};</script>
+<script>window.__LANG__=${JSON.stringify(lang)};window.__STRINGS__=${JSON.stringify(locales[lang])};window.__DATA__=${JSON.stringify({ updatedAt: data.updatedAt, entries: entriesForLang(entries, lang) }).replace(/</g, "\\u003c")};</script>
+<script src="../assets/art.js" defer></script>
 <script src="../assets/app.js" defer></script>`;
   return shell({
     lang,
@@ -508,7 +535,7 @@ function entryPage(e, lang) {
 </div></header>
 <main id="content" class="entry-page"><div class="wrap">
   <div class="entry-hero">
-    <div class="entry-art">${markSvg(e.id, e.status)}</div>
+    <div class="entry-art">${markSvg(e.id, e.status, e.type)}</div>
     <div>
       <p class="entry-hero-date">${pad(d)}</p>
       <p class="eyebrow">${esc(mon)} · ${esc(labName(lang, e.lab))}</p>
@@ -595,6 +622,7 @@ mkdir(path.join(publicDir, "calendars"));
 mkdir(path.join(publicDir, "data"));
 fs.copyFileSync(path.join(root, "src/styles.css"), path.join(publicDir, "assets/styles.css"));
 fs.copyFileSync(path.join(root, "src/app.js"), path.join(publicDir, "assets/app.js"));
+fs.copyFileSync(path.join(root, "src/art-shared.js"), path.join(publicDir, "assets/art.js"));
 const fontSrc = path.join(root, "src/fonts");
 const fontDst = path.join(publicDir, "fonts");
 mkdir(fontDst);
@@ -642,7 +670,7 @@ write(path.join(root, "data/releases.json"), JSON.stringify(data, null, 2));
 
 write(
   path.join(publicDir, "favicon.svg"),
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="#171614" width="32" height="32" rx="8"/><circle cx="16" cy="16" r="10" fill="#efe8df"/><circle cx="16" cy="16" r="3" fill="#e10600"/></svg>`
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff3da"/><stop offset=".35" stop-color="#e8cf9c" stop-opacity=".7"/><stop offset="1" stop-color="#e8cf9c" stop-opacity="0"/></radialGradient></defs><rect fill="#100e0c" width="32" height="32" rx="9"/><circle cx="16" cy="16" r="12" fill="url(#g)"/><path d="M16 4.5l1.4 10.1L27.5 16l-10.1 1.4L16 27.5l-1.4-10.1L4.5 16l10.1-1.4z" fill="#fff3da"/></svg>`
 );
 
 for (const lang of LANGS) {

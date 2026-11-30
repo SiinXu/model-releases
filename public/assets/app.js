@@ -344,33 +344,18 @@
     }
     return h >>> 0;
   }
-  function markSvg(id, status) {
-    const pal = {
-      released: { bg: "#1a1917", a: "#4a4742", b: "#efe8df", c: "#2c2a27", d: "#f6f5f3" },
-      upcoming: { bg: "#e7e1d7", a: "#171614", b: "#f6f5f3", c: "#8a857c", d: "#2a2724" },
-      rumor: { bg: "#2a2724", a: "#efe8df", b: "#171614", c: "#6d6962", d: "#f3f1ee" },
-    };
-    const h = hashId(id);
-    const p = pal[status] || pal.released;
-    const v = h % 6;
-    const fid = "g" + (h % 9973);
-    const rot = (h % 24) - 12;
-    let inner = "";
-    if (v === 0) inner = '<circle cx="70" cy="80" r="70" fill="' + p.a + '"/><circle cx="130" cy="50" r="42" fill="' + p.b + '"/><circle cx="40" cy="30" r="18" fill="' + p.c + '"/>';
-    else if (v === 1) {
-      const widths = [18, 32, 12, 44, 22, 14, 28];
-      let x = 0;
-      inner = widths.map(function (w, i) {
-        const fill = i % 3 === 0 ? p.a : i % 3 === 1 ? p.b : p.c;
-        const bar = '<rect x="' + x + '" y="' + ((h >> i) % 40) + '" width="' + w + '" height="' + (120 - ((h >> i) % 40)) + '" fill="' + fill + '"/>';
-        x += w + 8;
-        return bar;
-      }).join("");
-    } else if (v === 2) inner = '<rect x="-20" y="20" width="140" height="140" rx="70" fill="' + p.a + '" transform="rotate(' + rot + ' 50 90)"/><circle cx="130" cy="30" r="36" fill="' + p.b + '"/>';
-    else if (v === 3) inner = '<path d="M0 0h200L80 160H0z" fill="' + p.a + '"/><path d="M200 0v160H70z" fill="' + p.c + '"/><circle cx="100" cy="70" r="28" fill="' + p.b + '"/>';
-    else if (v === 4) inner = '<circle cx="80" cy="80" r="68" fill="none" stroke="' + p.a + '" stroke-width="16"/><circle cx="80" cy="80" r="42" fill="none" stroke="' + p.b + '" stroke-width="10"/><circle cx="80" cy="80" r="14" fill="' + p.a + '"/>';
-    else inner = '<rect x="8" y="18" width="70" height="90" rx="16" fill="' + p.a + '"/><rect x="50" y="48" width="90" height="80" rx="16" fill="' + p.b + '"/><rect x="100" y="8" width="50" height="50" rx="12" fill="' + p.c + '"/>';
-    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><filter id="' + fid + '"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="4"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.55"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter></defs><rect width="200" height="160" fill="' + p.bg + '"/><g filter="url(#' + fid + ')">' + inner + "</g></svg>";
+  function markSvg(id, status, type) {
+    return window.MRArt ? window.MRArt.emblem(id, status, type) : "";
+  }
+  let skySig = "";
+  function renderSky(force) {
+    const el = $("#sky");
+    if (!el || !window.MRArt) return;
+    const today = todayYMD();
+    const sig = today + "|" + entries.map((e) => e.id + e.date + e.status).join(",");
+    if (!force && sig === skySig) return;
+    skySig = sig;
+    el.innerHTML = window.MRArt.heroSky(entries, today);
   }
   function toneClass(e, size) {
     if (e.status === "upcoming" && (size === "xl" || size === "lg")) return " is-dark";
@@ -501,7 +486,7 @@
     return (
       '<article class="tile tile-' + size + toneClass(e, size) + ' card" data-id="' + escapeAttr(e.id) + '">' +
       '<a class="card-link" href="' + entryHref(e.id) + '" data-id="' + escapeAttr(e.id) + '"><span class="visually-hidden">' + escapeHtml(e.name) + "</span></a>" +
-      '<div class="tile-art">' + markSvg(e.id, e.status) + "</div>" +
+      '<div class="tile-art">' + markSvg(e.id, e.status, e.type) + "</div>" +
       '<div class="tile-body">' + when +
       '<div class="meta"><span>' + escapeHtml(labName(e.lab)) + "</span><span>" + escapeHtml(typeLabel) + '</span><span class="' + badge + '">' + escapeHtml(statusLabel) + "</span></div>" +
       "<h3>" + escapeHtml(e.name) + "</h3>" + summary + "</div></article>"
@@ -659,6 +644,7 @@
 
     $("#dialog-title").textContent = e.name;
     $("#dialog-body").innerHTML =
+      '<div class="dialog-art">' + markSvg(e.id, e.status, e.type) + "</div>" +
       '<div class="meta"><span>' + escapeHtml(labName(e.lab)) + "</span><span>" + escapeHtml(typeLabel) + '</span><span class="badge badge-' + e.status + '">' + escapeHtml(statusLabel) + "</span></div>" +
       '<p class="lead">' + escapeHtml(summaryOf(e)) + "</p>" + note +
       "<dl class=\"kv\">" +
@@ -845,6 +831,7 @@
     addVisuallyHiddenCss();
     initTheme();
     renderHeroDate();
+    renderSky();
     renderStats();
     renderHeroLive(true);
     tickUpdated();
@@ -862,6 +849,7 @@
     hydrateFromApi().then(function (ok) {
       if (!ok) return;
       tickUpdated();
+      renderSky();
       render();
     });
   }
