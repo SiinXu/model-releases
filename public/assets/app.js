@@ -854,6 +854,62 @@
     }
   }
 
+
+  const SITE_ORIGIN = "https://models.incidental.site";
+
+  function feedUrls(lab) {
+    const origin = ($("#subscribe-picker")?.getAttribute("data-origin") || SITE_ORIGIN).replace(/\/$/, "");
+    const icsPath = lab ? "/calendar/" + encodeURIComponent(lab) + ".ics" : "/calendar.ics";
+    const rssPath = lab ? "/feed/" + encodeURIComponent(lab) + ".xml" : "/feed.xml";
+    const ics = origin + icsPath + "?lang=" + encodeURIComponent(lang);
+    const rss = origin + rssPath + "?lang=" + encodeURIComponent(lang);
+    return { ics, rss, webcal: ics.replace(/^https:/, "webcal:") };
+  }
+
+  function initSubscribePicker() {
+    const root = $("#subscribe-picker");
+    if (!root) return;
+    const select = $("#sub-lab");
+    if (select) {
+      const seen = new Set([...select.options].map((o) => o.value));
+      const labs = [...new Set(entries.map((e) => e.lab).filter(Boolean))].sort();
+      for (const id of labs) {
+        if (seen.has(id)) continue;
+        const opt = document.createElement("option");
+        opt.value = id;
+        opt.textContent = labName(id);
+        select.appendChild(opt);
+      }
+    }
+    function sync() {
+      const lab = select?.value || "";
+      const urls = feedUrls(lab);
+      const webcal = $("#sub-webcal");
+      const rss = $("#sub-rss");
+      if (webcal) webcal.setAttribute("href", urls.webcal);
+      if (rss) rss.setAttribute("href", urls.rss);
+      root.setAttribute("data-ics", urls.ics);
+      root.setAttribute("data-rss", urls.rss);
+    }
+    if (!root.dataset.bound) {
+      root.dataset.bound = "1";
+      select?.addEventListener("change", sync);
+      root.addEventListener("click", async (ev) => {
+        const btn = ev.target.closest("[data-copy]");
+        if (!btn) return;
+        ev.preventDefault();
+        const kind = btn.getAttribute("data-copy");
+        const url = kind === "rss" ? root.getAttribute("data-rss") : root.getAttribute("data-ics");
+        if (!url) return;
+        try {
+          await navigator.clipboard.writeText(url);
+          btn.textContent = t("copied");
+        } catch (_) {}
+      });
+    }
+    sync();
+  }
+
   function init() {
     addVisuallyHiddenCss();
     initTheme();
@@ -864,6 +920,7 @@
     setInterval(tickUpdated, 30000);
     setInterval(function () { renderHeroLive(); }, reduceMotion ? 30000 : 1000);
     initEvents();
+    initSubscribePicker();
     const st = readState();
     if (st.e || st.lab !== "all" || st.type !== "all" || st.status !== "all" || st.view === "month") {
       render();
@@ -875,6 +932,7 @@
     hydrateFromApi().then(function (ok) {
       if (!ok) return;
       tickUpdated();
+      initSubscribePicker();
       render();
     });
   }

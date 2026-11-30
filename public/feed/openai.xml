@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — openai</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>OpenAI GPT-4o and GPT-4.1 shutdown</title>
+      <link>https://developers.openai.com/api/docs/deprecations</link>
+      <guid isPermaLink="false">openai-gpt4o-41-shutdown</guid>
+      <pubDate>Thu, 14 Jan 2027 12:00:00 GMT</pubDate>
+      <category>deprecation</category>
+      <description>OpenAI will shut down GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20), GPT-4o mini, GPT-4.1, and GPT-4.1 mini on 14 January 2027. Notice date: 14 October 2026. The recommended replacement is gpt-6-luna.</description>
+    </item>
+    <item>
+      <title>OpenAI TTS-1 and GPT-4o mini TTS shutdown</title>
+      <link>https://developers.openai.com/api/docs/deprecations</link>
+      <guid isPermaLink="false">openai-tts-shutdown</guid>
+      <pubDate>Wed, 06 Jan 2027 12:00:00 GMT</pubDate>
+      <category>deprecation</category>
+      <description>OpenAI lists a 6 January 2027 shutdown for tts-1, tts-1-hd, and gpt-4o-mini-tts (including dated aliases). Notice date: 1 October 2026. The recommended replacement is gpt-realtime-2.1-mini.</description>
+    </item>
+    <item>
+      <title>OpenAI GPT-5 and o3 family shutdown</title>
+      <link>https://developers.openai.com/api/docs/deprecations</link>
+      <guid isPermaLink="false">openai-gpt5-o3-shutdown</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <category>deprecation</category>
+      <description>OpenAI will shut down the GPT-5 family (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro and dated aliases) and o3 / o3-pro on 11 December 2026, according to its deprecations page. Notice date: 11 June 2026. Recommended replacements are gpt-6.1-sol, gpt-6.1-terra, or gpt-6-luna, with pro reasoning via the Responses API where noted.</description>
+    </item>
+    <item>
+      <title>OpenAI GPT Image 1 family shutdown</title>
+      <link>https://developers.openai.com/api/docs/deprecations</link>
+      <guid isPermaLink="false">openai-gpt-image-1-shutdown</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>deprecation</category>
+      <description>OpenAI’s deprecations page lists a 1 December 2026 shutdown for gpt-image-1-mini, gpt-image-1.5 (including gpt-image-1.5-2025-12-16), and chatgpt-image-latest. Notice date: 2 June 2026. Recommended replacements are gpt-image-2.6-sunburst or gpt-image-2.6-flare.</description>
+    </item>
+    <item>
+      <title>Astra for Law 6.2</title>
+      <link>https://openai.com/index/astra-law-6-2</link>
+      <guid isPermaLink="false">astra-law-6-2</guid>
+      <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>OpenAI updated its legal specialist, Astra for Law, to version 6.2 alongside the GPT-6.2 family.</description>
+    </item>
+    <item>
+      <title>GPT-6.2 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-astra-sol</link>
+      <guid isPermaLink="false">gpt-6-2-astra</guid>
+      <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>OpenAI’s latest flagship for the hardest professional projects. The company says it sets new marks on several long-horizon work evaluations at a lower cost.</description>
+    </item>
+    <item>
+      <title>GPT-6.2 Sol</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-astra-sol</link>
+      <guid isPermaLink="false">gpt-6-2-sol</guid>
+      <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>Released with GPT-6.2 Astra, this is the everyday workhorse. OpenAI says it is smarter and more token-efficient on multi-step agent workflows and writing.</description>
+    </item>
+    <item>
+      <title>GPT-6 Cyber</title>
+      <link>https://openai.com/index/introducing-gpt-6-cyber</link>
+      <guid isPermaLink="false">gpt-6-cyber</guid>
+      <pubDate>Thu, 05 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>OpenAI released GPT-6 Cyber for aligned cybersecurity agents, aimed at vetted security use cases.</description>
+    </item>
+    <item>
+      <title>GPT-6.1 Terra</title>
+      <link>https://openai.com/index/introducing-gpt-6-1-terra</link>
+      <guid isPermaLink="false">gpt-6-1-terra</guid>
+      <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>A faster, lower-cost GPT-6 model for visual reasoning, precise computer use, and natural writing, available in ChatGPT Work, Codex, and the API.</description>
+    </item>
+    <item>
+      <title>GPT-6.1 Sol</title>
+      <link>https://openai.com/index/introducing-gpt-6-1-sol</link>
+      <guid isPermaLink="false">gpt-6-1-sol</guid>
+      <pubDate>Tue, 29 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>OpenAI updated the Sol line with GPT-6.1 Sol, aiming for near-flagship quality at a lower cost.</description>
+    </item>
+    <item>
+      <title>GPT-6 Luna</title>
+      <link>https://openai.com/index/introducing-gpt-6-sol-and-luna</link>
+      <guid isPermaLink="false">gpt-6-luna</guid>
+      <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>Released alongside Sol, Luna is the efficient, lower-cost GPT-6 model for high-volume, well-scoped tasks.</description>
+    </item>
+    <item>
+      <title>GPT-6 Sol</title>
+      <link>https://openai.com/index/introducing-gpt-6-sol-and-luna</link>
+      <guid isPermaLink="false">gpt-6-sol</guid>
+      <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>OpenAI expanded the GPT-6 family with GPT-6 Sol, a balanced model for everyday complex work.</description>
+    </item>
+    <item>
+      <title>Astra for Law</title>
+      <link>https://openai.com/index/astra-for-law</link>
+      <guid isPermaLink="false">astra-for-law</guid>
+      <pubDate>Thu, 17 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>OpenAI released a specialized Astra model for legal work, including legal research and drafting.</description>
+    </item>
+    <item>
+      <title>GPT-6 Astra</title>
+      <link>https://openai.com/index/gpt-6-astra</link>
+      <guid isPermaLink="false">gpt-6-astra</guid>
+      <pubDate>Thu, 03 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>OpenAI introduced the flagship of its GPT-6 family, aimed at reasoning, coding, and computer use, and rolled it out through the API, ChatGPT, Azure, and AWS.</description>
+    </item>
+    <item>
+      <title>GPT-Live</title>
+      <link>https://openai.com/index/introducing-gpt-live</link>
+      <guid isPermaLink="false">gpt-live</guid>
+      <pubDate>Wed, 08 Jul 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>OpenAI introduced GPT-Live on July 8, 2026, a new generation of voice models for natural human-AI interaction, now powering ChatGPT Voice.</description>
+    </item>
+  </channel>
+</rss>

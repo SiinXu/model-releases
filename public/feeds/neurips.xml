@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — neurips</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>NeurIPS 2026</title>
+      <link>https://neurips.cc/Conferences/2026</link>
+      <guid isPermaLink="false">neurips-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>event</category>
+      <description>The 40th Conference on Neural Information Processing Systems. The official main meeting is in Sydney from 6 to 12 December 2026, with satellites in Atlanta and Paris.</description>
+    </item>
+  </channel>
+</rss>

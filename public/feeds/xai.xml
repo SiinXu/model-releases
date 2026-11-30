@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — xai</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>Grok 4.8</title>
+      <link>https://x.com/elonmusk/status/2120088070443655190</link>
+      <guid isPermaLink="false">grok-4-8</guid>
+      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>On November 10, 2026, Elon Musk wrote that Grok 4.8 had finished pre-training, was in reinforcement learning, and would begin a limited rollout to Bot users later that week. xAI has not published a date for a general or API release.</description>
+    </item>
+    <item>
+      <title>Grok 5</title>
+      <link>https://teslanorth.com/2026/11/10/grok-4-8-coming-this-week-rebuild/</link>
+      <guid isPermaLink="false">grok-5</guid>
+      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>TeslaNorth reported that, in a November 10, 2026 reply, Elon Musk said Grok 5 “should exceed Opus 5.5 and maybe that happens in 2 or 3 months.” That is an estimate, not an official release date from xAI. Treat the original report as the source of truth.</description>
+    </item>
+    <item>
+      <title>Grok 4.7</title>
+      <link>https://x.ai/news/grok-4-7</link>
+      <guid isPermaLink="false">grok-4-7</guid>
+      <pubDate>Mon, 21 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>xAI’s frontier model, presented for coding, agentic tasks, and knowledge work, with a 500,000-token context window according to the lab.</description>
+    </item>
+  </channel>
+</rss>

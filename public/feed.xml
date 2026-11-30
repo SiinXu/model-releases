@@ -11,6 +11,7 @@
       <link>https://www.nvidia.com/gtc/</link>
       <guid isPermaLink="false">nvidia-gtc-2027</guid>
       <pubDate>Sun, 14 Mar 2027 12:00:00 GMT</pubDate>
+      <category>event</category>
       <description>NVIDIA’s GPU Technology Conference. The official site lists the 2027 San Jose meeting as 14–18 March.</description>
     </item>
     <item>
@@ -18,6 +19,7 @@
       <link>https://www.mwcbarcelona.com/</link>
       <guid isPermaLink="false">mwc-2027</guid>
       <pubDate>Mon, 01 Mar 2027 12:00:00 GMT</pubDate>
+      <category>event</category>
       <description>The GSMA’s Mobile World Congress, officially dated 1–4 March 2027 at Fira Gran Via in Barcelona.</description>
     </item>
     <item>
@@ -25,6 +27,7 @@
       <link>https://platform.claude.com/docs/en/about-claude/model-deprecations</link>
       <guid isPermaLink="false">anthropic-opus-4-5-retirement</guid>
       <pubDate>Fri, 22 Jan 2027 12:00:00 GMT</pubDate>
+      <category>deprecation</category>
       <description>On 23 November 2026 Anthropic notified developers that Claude Opus 4.5 (claude-opus-4-5-20251101 and claude-opus-4-5) will retire from the Claude API on 22 January 2027. The recommended replacement is claude-opus-5-5.</description>
     </item>
     <item>
@@ -32,6 +35,7 @@
       <link>https://developers.openai.com/api/docs/deprecations</link>
       <guid isPermaLink="false">openai-gpt4o-41-shutdown</guid>
       <pubDate>Thu, 14 Jan 2027 12:00:00 GMT</pubDate>
+      <category>deprecation</category>
       <description>OpenAI will shut down GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20), GPT-4o mini, GPT-4.1, and GPT-4.1 mini on 14 January 2027. Notice date: 14 October 2026. The recommended replacement is gpt-6-luna.</description>
     </item>
     <item>
@@ -39,6 +43,7 @@
       <link>https://www.ces.tech/</link>
       <guid isPermaLink="false">ces-2027</guid>
       <pubDate>Wed, 06 Jan 2027 12:00:00 GMT</pubDate>
+      <category>event</category>
       <description>The Consumer Electronics Show, officially dated 6–9 January 2027 in Las Vegas. The organizer states that registration is open.</description>
     </item>
     <item>
@@ -46,6 +51,7 @@
       <link>https://developers.openai.com/api/docs/deprecations</link>
       <guid isPermaLink="false">openai-tts-shutdown</guid>
       <pubDate>Wed, 06 Jan 2027 12:00:00 GMT</pubDate>
+      <category>deprecation</category>
       <description>OpenAI lists a 6 January 2027 shutdown for tts-1, tts-1-hd, and gpt-4o-mini-tts (including dated aliases). Notice date: 1 October 2026. The recommended replacement is gpt-realtime-2.1-mini.</description>
     </item>
     <item>
@@ -53,6 +59,7 @@
       <link>https://developers.openai.com/api/docs/deprecations</link>
       <guid isPermaLink="false">openai-gpt5-o3-shutdown</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <category>deprecation</category>
       <description>OpenAI will shut down the GPT-5 family (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro and dated aliases) and o3 / o3-pro on 11 December 2026, according to its deprecations page. Notice date: 11 June 2026. Recommended replacements are gpt-6.1-sol, gpt-6.1-terra, or gpt-6-luna, with pro reasoning via the Responses API where noted.</description>
     </item>
     <item>
@@ -60,6 +67,7 @@
       <link>https://neurips.cc/Conferences/2026</link>
       <guid isPermaLink="false">neurips-2026</guid>
       <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>event</category>
       <description>The 40th Conference on Neural Information Processing Systems. The official main meeting is in Sydney from 6 to 12 December 2026, with satellites in Atlanta and Paris.</description>
     </item>
     <item>
@@ -67,6 +75,7 @@
       <link>https://aws.amazon.com/events/reinvent/sessions/keynotes/</link>
       <guid isPermaLink="false">reinvent-2026-technical-keynote</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <category>keynote</category>
       <description>AWS lists the re:Invent 2026 Technical Innovations Keynote for Thursday, 3 December, 8:30–10:00 AM in Las Vegas, with Dr. Matt Wood and AWS infrastructure leaders, on silicon-to-storage infrastructure for agentic workloads.</description>
     </item>
     <item>
@@ -74,6 +83,7 @@
       <link>https://aws.amazon.com/events/reinvent/sessions/keynotes/</link>
       <guid isPermaLink="false">reinvent-2026-data-ai-keynote</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <category>keynote</category>
       <description>AWS lists the re:Invent 2026 Data &amp; AI Keynote for Wednesday, 2 December, 8:30–10:00 AM in Las Vegas, led by Dr. Swami Sivasubramanian, on getting agents into production, databases and analytics, and a building block called context.</description>
     </item>
     <item>
@@ -81,6 +91,7 @@
       <link>https://aws.amazon.com/events/reinvent/sessions/keynotes/</link>
       <guid isPermaLink="false">reinvent-2026-partner-keynote</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <category>keynote</category>
       <description>AWS lists the re:Invent 2026 Partner Keynote for Wednesday, 2 December, 3:00–4:00 PM in Las Vegas, with Dr. Ruba Borno, Matt Garman, and partners, on where partners should invest in the agentic era.</description>
     </item>
     <item>
@@ -88,6 +99,7 @@
       <link>https://developers.openai.com/api/docs/deprecations</link>
       <guid isPermaLink="false">openai-gpt-image-1-shutdown</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>deprecation</category>
       <description>OpenAI’s deprecations page lists a 1 December 2026 shutdown for gpt-image-1-mini, gpt-image-1.5 (including gpt-image-1.5-2025-12-16), and chatgpt-image-latest. Notice date: 2 June 2026. Recommended replacements are gpt-image-2.6-sunburst or gpt-image-2.6-flare.</description>
     </item>
     <item>
@@ -95,6 +107,7 @@
       <link>https://aws.amazon.com/events/reinvent/sessions/keynotes/</link>
       <guid isPermaLink="false">reinvent-2026-ceo-keynote</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>keynote</category>
       <description>AWS lists the re:Invent 2026 CEO Keynote for Tuesday, 1 December, 8:30–10:45 AM in Las Vegas. Speakers include AWS CEO Matt Garman, Peter DeSantis, Barbara Karuth-Zelle, Tony Xu, and Sam Altman, on new launches and the agentic era.</description>
     </item>
     <item>
@@ -102,6 +115,7 @@
       <link>https://aws.amazon.com/events/reinvent/</link>
       <guid isPermaLink="false">aws-reinvent-2026</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <category>event</category>
       <description>Amazon Web Services’ annual conference, officially scheduled for 30 November to 4 December 2026 in Las Vegas.</description>
     </item>
     <item>
@@ -109,6 +123,7 @@
       <link>https://platform.claude.com/docs/en/about-claude/model-deprecations</link>
       <guid isPermaLink="false">anthropic-sonnet-4-5-retirement</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <category>deprecation</category>
       <description>Anthropic’s deprecation docs say Claude Sonnet 4.5 (claude-sonnet-4-5-20250929 / claude-sonnet-4-5) retires on the Claude API on 30 November 2026. Developers were notified on 30 September 2026. The recommended replacement is claude-sonnet-5-5.</description>
     </item>
     <item>
@@ -116,6 +131,7 @@
       <link>https://aws.amazon.com/events/reinvent/sessions/keynotes/</link>
       <guid isPermaLink="false">reinvent-2026-developer-keynote</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <category>keynote</category>
       <description>AWS lists the re:Invent 2026 Developer Keynote for Monday, 30 November, 7:30 PM to 8:45 PM in Las Vegas, with Eric Johnson, Marc Brooker, Martin Beeby, and Neha Rungta, on going from idea to a live app and building agents.</description>
     </item>
     <item>
@@ -123,6 +139,7 @@
       <link>https://z.ai/blog/glm-5.4</link>
       <guid isPermaLink="false">glm-5-4</guid>
       <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>Zhipu released GLM-5.4, a flagship model built on a Loop Transformer architecture, aimed at broader coding tasks. The lab says an API is coming soon and that weights will be opened after safety hardening.</description>
     </item>
     <item>
@@ -130,6 +147,7 @@
       <link>https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B</link>
       <guid isPermaLink="false">hf-microsoft-aion-1-0</guid>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
       <description>Microsoft listed Aion-1.0-Instruct-2.3B on Hugging Face on 18 November 2026 as an official open-weights text-generation model.</description>
     </item>
     <item>
@@ -137,6 +155,7 @@
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/</link>
       <guid isPermaLink="false">gemini-4-neon</guid>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>A faster, lower-cost Gemini 4 frontier model for complex software engineering, knowledge work, and science workflows, offered on the paid Gemini API tier.</description>
     </item>
     <item>
@@ -144,6 +163,7 @@
       <link>https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset</link>
       <guid isPermaLink="false">lmarena-gemini-4-neon-top3</guid>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
+      <category>benchmark</category>
       <description>On the 18 November 2026 LMArena text overall snapshot, Gemini 4 Neon (High) entered the top three at #2, with Carbon still #1. Claude Opus 5.5 (High) left the top three that day.</description>
     </item>
     <item>
@@ -151,6 +171,7 @@
       <link>https://openai.com/index/astra-law-6-2</link>
       <guid isPermaLink="false">astra-law-6-2</guid>
       <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>OpenAI updated its legal specialist, Astra for Law, to version 6.2 alongside the GPT-6.2 family.</description>
     </item>
     <item>
@@ -158,6 +179,7 @@
       <link>https://www.anthropic.com/research/claude-black-hole-physics</link>
       <guid isPermaLink="false">anthropic-claude-black-hole-physics</guid>
       <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
+      <category>paper</category>
       <description>On 17 November 2026 Anthropic published a research post describing how Claude solved two open problems in the physics of black holes, in the search for a theory of quantum gravity.</description>
     </item>
     <item>
@@ -165,6 +187,7 @@
       <link>https://openai.com/index/introducing-gpt-6-2-astra-sol</link>
       <guid isPermaLink="false">gpt-6-2-astra</guid>
       <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>OpenAI’s latest flagship for the hardest professional projects. The company says it sets new marks on several long-horizon work evaluations at a lower cost.</description>
     </item>
     <item>
@@ -172,6 +195,7 @@
       <link>https://openai.com/index/introducing-gpt-6-2-astra-sol</link>
       <guid isPermaLink="false">gpt-6-2-sol</guid>
       <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>Released with GPT-6.2 Astra, this is the everyday workhorse. OpenAI says it is smarter and more token-efficient on multi-step agent workflows and writing.</description>
     </item>
     <item>
@@ -179,6 +203,7 @@
       <link>https://www.alibabagroup.com/en-US/document-2060139246777270272</link>
       <guid isPermaLink="false">qwen4-max</guid>
       <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>Alibaba unveiled Qwen4-Max, a flagship multimodal model. The company describes native vision, a 1-million-token context, and availability through QwenCloud.</description>
     </item>
     <item>
@@ -186,6 +211,7 @@
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/</link>
       <guid isPermaLink="false">gemini-4-hydrogen</guid>
       <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>A faster, lower-cost Gemini 4 model for everyday coding and agentic workflows, with a 1-million-token context, rolled out across a wider set of product tiers.</description>
     </item>
     <item>
@@ -193,6 +219,7 @@
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/</link>
       <guid isPermaLink="false">gemini-4-carbon</guid>
       <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>Google calls this its strongest model of the moment, aimed at long-horizon agentic work, complex software engineering, and scientific reasoning, on the paid API and Ultra plans.</description>
     </item>
     <item>
@@ -200,6 +227,7 @@
       <link>https://x.com/elonmusk/status/2120088070443655190</link>
       <guid isPermaLink="false">grok-4-8</guid>
       <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>On November 10, 2026, Elon Musk wrote that Grok 4.8 had finished pre-training, was in reinforcement learning, and would begin a limited rollout to Bot users later that week. xAI has not published a date for a general or API release.</description>
     </item>
     <item>
@@ -207,6 +235,7 @@
       <link>https://teslanorth.com/2026/11/10/grok-4-8-coming-this-week-rebuild/</link>
       <guid isPermaLink="false">grok-5</guid>
       <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>TeslaNorth reported that, in a November 10, 2026 reply, Elon Musk said Grok 5 “should exceed Opus 5.5 and maybe that happens in 2 or 3 months.” That is an estimate, not an official release date from xAI. Treat the original report as the source of truth.</description>
     </item>
     <item>
@@ -214,6 +243,7 @@
       <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
       <guid isPermaLink="false">claude-fable-5-2</guid>
       <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>A further Fable upgrade. Anthropic reports gains in coding, reasoning, and vision, faster output, and an optional fast mode, for the most open-ended technical work.</description>
     </item>
     <item>
@@ -221,6 +251,7 @@
       <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
       <guid isPermaLink="false">claude-mythos-5-2</guid>
       <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>The same underlying model as Fable 5.2, with fewer cybersecurity and biology safeguards, limited to organizations in Anthropic’s life-science and cyber verification programs.</description>
     </item>
     <item>
@@ -228,6 +259,7 @@
       <link>https://openai.com/index/introducing-gpt-6-cyber</link>
       <guid isPermaLink="false">gpt-6-cyber</guid>
       <pubDate>Thu, 05 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>OpenAI released GPT-6 Cyber for aligned cybersecurity agents, aimed at vetted security use cases.</description>
     </item>
     <item>
@@ -235,6 +267,7 @@
       <link>https://www.anthropic.com/research/investigating-vault-particles-with-claude</link>
       <guid isPermaLink="false">anthropic-vault-particles</guid>
       <pubDate>Wed, 04 Nov 2026 12:00:00 GMT</pubDate>
+      <category>paper</category>
       <description>On 4 November 2026 Anthropic published a research post on investigating vault particles with Claude, describing how Claude helped at each step of the work.</description>
     </item>
     <item>
@@ -242,6 +275,7 @@
       <link>https://huggingface.co/MiniMaxAI/MiniMax-H3-Image</link>
       <guid isPermaLink="false">hf-minimax-h3-image</guid>
       <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
       <description>MiniMax listed MiniMax-H3-Image on Hugging Face on 3 November 2026 as an official open-weights text-to-image model under the MiniMaxAI organization.</description>
     </item>
     <item>
@@ -249,6 +283,7 @@
       <link>https://huggingface.co/moonshotai/Kimi-K3.1-Pro</link>
       <guid isPermaLink="false">hf-kimi-k3-1-pro</guid>
       <pubDate>Mon, 02 Nov 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
       <description>Moonshot listed Kimi-K3.1-Pro on Hugging Face on 2 November 2026 as an official open-weights image-text model under the moonshotai organization.</description>
     </item>
     <item>
@@ -256,6 +291,7 @@
       <link>https://mistral.ai/news/mistral-large-4-oss/</link>
       <guid isPermaLink="false">mistral-large-4</guid>
       <pubDate>Thu, 29 Oct 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>Mistral released open weights for Large 4. The lab describes it as a roughly 1-trillion-parameter, natively multimodal open-weight model, available on Hugging Face for self-hosting.</description>
     </item>
     <item>
@@ -263,6 +299,7 @@
       <link>https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset</link>
       <guid isPermaLink="false">lmarena-gemini-4-carbon-overall-1</guid>
       <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
+      <category>benchmark</category>
       <description>On the 28 October 2026 snapshot of LMArena’s official text overall leaderboard, Gemini 4 Carbon (High) took first place, ahead of Gemini 4 Argon (High). It remained #1 in the latest 22 November 2026 snapshot.</description>
     </item>
     <item>
@@ -270,6 +307,7 @@
       <link>https://openai.com/index/introducing-gpt-6-1-terra</link>
       <guid isPermaLink="false">gpt-6-1-terra</guid>
       <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>A faster, lower-cost GPT-6 model for visual reasoning, precise computer use, and natural writing, available in ChatGPT Work, Codex, and the API.</description>
     </item>
     <item>
@@ -277,6 +315,7 @@
       <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017</link>
       <guid isPermaLink="false">hf-deepseek-v4-1-flash-1017</guid>
       <pubDate>Sat, 17 Oct 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
       <description>DeepSeek listed DeepSeek-V4.1-Flash-1017 on Hugging Face on 17 October 2026 as an official open-weights image-text checkpoint under deepseek-ai.</description>
     </item>
     <item>
@@ -284,6 +323,7 @@
       <link>https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash</link>
       <guid isPermaLink="false">hf-minimax-m3-1-flash</guid>
       <pubDate>Sat, 17 Oct 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
       <description>MiniMax listed MiniMax-M3.1-Flash on Hugging Face on 17 October 2026 as an official open-weights image-text model under MiniMaxAI.</description>
     </item>
     <item>
@@ -291,6 +331,7 @@
       <link>https://research.meta.ai/blog/muse-spark-open</link>
       <guid isPermaLink="false">muse-spark-open</guid>
       <pubDate>Thu, 15 Oct 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>Meta released an open-weight multimodal mixture-of-experts model. The lab cites about 816 billion total parameters, 42 billion active, and a 1-million-token context, available on Hugging Face.</description>
     </item>
     <item>
@@ -298,6 +339,7 @@
       <link>https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo</link>
       <guid isPermaLink="false">hf-qwen-image-2-1-turbo</guid>
       <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
       <description>Alibaba’s Qwen org listed Qwen-Image-2.1-Turbo on Hugging Face on 9 October 2026 as an official open-weights text-to-image model.</description>
     </item>
     <item>
@@ -305,6 +347,7 @@
       <link>https://www.anthropic.com/claude-haiku-5-5</link>
       <guid isPermaLink="false">claude-haiku-5-5</guid>
       <pubDate>Wed, 07 Oct 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>Anthropic’s fastest, lowest-cost small model to date, built for high-volume, low-latency work such as summaries, subagents, and browser use.</description>
     </item>
     <item>
@@ -312,6 +355,7 @@
       <link>https://mistral.ai/news/mistral-large-4/</link>
       <guid isPermaLink="false">mistral-large-4-preview</guid>
       <pubDate>Tue, 06 Oct 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>Mistral unveiled Large 4, also called Le Chonk, a natively multimodal model, first offered as a public preview on the API.</description>
     </item>
     <item>
@@ -319,6 +363,7 @@
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/</link>
       <guid isPermaLink="false">gemini-4-argon</guid>
       <pubDate>Wed, 30 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>A Gemini 4 frontier model from Google DeepMind. It was first offered to trusted cyber defenders, then made more widely available to developers and enterprises on 13 October 2026.</description>
     </item>
     <item>
@@ -326,6 +371,7 @@
       <link>https://openai.com/index/introducing-gpt-6-1-sol</link>
       <guid isPermaLink="false">gpt-6-1-sol</guid>
       <pubDate>Tue, 29 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>OpenAI updated the Sol line with GPT-6.1 Sol, aiming for near-flagship quality at a lower cost.</description>
     </item>
     <item>
@@ -333,6 +379,7 @@
       <link>https://www.anthropic.com/claude-sonnet-5-5</link>
       <guid isPermaLink="false">claude-sonnet-5-5</guid>
       <pubDate>Mon, 28 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>The mid-tier Claude 5.5 model for well-scoped everyday tasks, bug fixes, and polished documents. Anthropic says it is faster and cheaper per task than Sonnet 5.</description>
     </item>
     <item>
@@ -340,6 +387,7 @@
       <link>https://www.anthropic.com/claude-opus-5-5</link>
       <guid isPermaLink="false">claude-opus-5-5</guid>
       <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>The first model in the Claude 5.5 family. Anthropic positions it as the strongest daily driver, saying it performs near Fable 5.1 on most work at a lower cost.</description>
     </item>
     <item>
@@ -347,6 +395,7 @@
       <link>https://openai.com/index/introducing-gpt-6-sol-and-luna</link>
       <guid isPermaLink="false">gpt-6-luna</guid>
       <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>Released alongside Sol, Luna is the efficient, lower-cost GPT-6 model for high-volume, well-scoped tasks.</description>
     </item>
     <item>
@@ -354,6 +403,7 @@
       <link>https://openai.com/index/introducing-gpt-6-sol-and-luna</link>
       <guid isPermaLink="false">gpt-6-sol</guid>
       <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>OpenAI expanded the GPT-6 family with GPT-6 Sol, a balanced model for everyday complex work.</description>
     </item>
     <item>
@@ -361,6 +411,7 @@
       <link>https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy</link>
       <guid isPermaLink="false">qwen-4-5</guid>
       <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>At the September 22, 2026 Apsara Conference, Alibaba announced a roadmap for the upcoming Qwen 4.5 model series, projected to scale to 5 to 10 trillion parameters. No release date was published.</description>
     </item>
     <item>
@@ -368,6 +419,7 @@
       <link>https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy</link>
       <guid isPermaLink="false">qwen-5</guid>
       <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>At the same September 22, 2026 Apsara Conference, Alibaba also named the upcoming Qwen 5 model series on its full-stack AI roadmap, with the same 5-to-10-trillion-parameter scale target. No release date was published.</description>
     </item>
     <item>
@@ -375,6 +427,7 @@
       <link>https://x.ai/news/grok-4-7</link>
       <guid isPermaLink="false">grok-4-7</guid>
       <pubDate>Mon, 21 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>xAI’s frontier model, presented for coding, agentic tasks, and knowledge work, with a 500,000-token context window according to the lab.</description>
     </item>
     <item>
@@ -382,6 +435,7 @@
       <link>https://openai.com/index/astra-for-law</link>
       <guid isPermaLink="false">astra-for-law</guid>
       <pubDate>Thu, 17 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>OpenAI released a specialized Astra model for legal work, including legal research and drafting.</description>
     </item>
     <item>
@@ -389,6 +443,7 @@
       <link>https://huggingface.co/google/embeddinggemma-2</link>
       <guid isPermaLink="false">hf-embeddinggemma-2</guid>
       <pubDate>Mon, 14 Sep 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
       <description>Google listed embeddinggemma-2 on Hugging Face on 14 September 2026 as an official open-weights embedding model under the google organization.</description>
     </item>
     <item>
@@ -396,6 +451,7 @@
       <link>https://huggingface.co/Qwen/Qwen-Image-2.1</link>
       <guid isPermaLink="false">hf-qwen-image-2-1</guid>
       <pubDate>Mon, 14 Sep 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
       <description>Alibaba’s Qwen org listed Qwen-Image-2.1 on Hugging Face on 14 September 2026 as an official open-weights text-to-image model.</description>
     </item>
     <item>
@@ -403,6 +459,7 @@
       <link>https://www.deepseek.com/en/news/deepseek-v4-1-flash/</link>
       <guid isPermaLink="false">deepseek-v4-1-flash</guid>
       <pubDate>Thu, 10 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>DeepSeek released V4.1-Flash, described by the lab as a faster, more efficient multimodal model, available through the DeepSeek API. Reuters also reported the launch on the same day.</description>
     </item>
     <item>
@@ -410,6 +467,7 @@
       <link>https://api-docs.deepseek.com/news/news260910/</link>
       <guid isPermaLink="false">deepseek-v4-1-pro</guid>
       <pubDate>Thu, 10 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>DeepSeek’s official API announcement for V4.1-Flash, published September 10, 2026, says routing of deepseek-v4-pro requests to V4.1-Flash “will continue until V4.1-Pro launches.” No release date is given.</description>
     </item>
     <item>
@@ -417,6 +475,7 @@
       <link>https://openai.com/index/gpt-6-astra</link>
       <guid isPermaLink="false">gpt-6-astra</guid>
       <pubDate>Thu, 03 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>OpenAI introduced the flagship of its GPT-6 family, aimed at reasoning, coding, and computer use, and rolled it out through the API, ChatGPT, Azure, and AWS.</description>
     </item>
     <item>
@@ -424,6 +483,7 @@
       <link>https://www.anthropic.com/claude-fable-and-mythos-5-1</link>
       <guid isPermaLink="false">claude-fable-5-1</guid>
       <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>Anthropic upgraded the Fable line for the most demanding technical work and made it broadly available. The same post introduced Mythos 5.1, with fewer safeguards.</description>
     </item>
     <item>
@@ -431,6 +491,7 @@
       <link>https://www.anthropic.com/claude-fable-and-mythos-5-1</link>
       <guid isPermaLink="false">claude-mythos-5-1</guid>
       <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>The same underlying model as Fable 5.1, with reduced cybersecurity and biology safeguards, available only to vetted organizations.</description>
     </item>
     <item>
@@ -438,6 +499,7 @@
       <link>https://www.kimi.ai/blog/kimi-k3</link>
       <guid isPermaLink="false">kimi-k3</guid>
       <pubDate>Fri, 17 Jul 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>Moonshot released Kimi K3, an open frontier model. The technical blog describes about 2.8 trillion parameters, native vision, and a 1-million-token context, with weights planned by 27 July 2026. Reuters reported the launch.</description>
     </item>
     <item>
@@ -445,6 +507,7 @@
       <link>https://openai.com/index/introducing-gpt-live</link>
       <guid isPermaLink="false">gpt-live</guid>
       <pubDate>Wed, 08 Jul 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>OpenAI introduced GPT-Live on July 8, 2026, a new generation of voice models for natural human-AI interaction, now powering ChatGPT Voice.</description>
     </item>
     <item>
@@ -452,6 +515,7 @@
       <link>https://www.minimax.io/blog/minimax-m3</link>
       <guid isPermaLink="false">minimax-m3</guid>
       <pubDate>Mon, 01 Jun 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
       <description>MiniMax released the open-weight M3 model. The lab highlights coding and agentic skill, a 1-million-token context, native image and video input, and the ability to operate a desktop computer.</description>
     </item>
   </channel>

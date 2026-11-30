@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — mistral</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>Mistral Large 4</title>
+      <link>https://mistral.ai/news/mistral-large-4-oss/</link>
+      <guid isPermaLink="false">mistral-large-4</guid>
+      <pubDate>Thu, 29 Oct 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>Mistral released open weights for Large 4. The lab describes it as a roughly 1-trillion-parameter, natively multimodal open-weight model, available on Hugging Face for self-hosting.</description>
+    </item>
+    <item>
+      <title>Mistral Large 4 Preview</title>
+      <link>https://mistral.ai/news/mistral-large-4/</link>
+      <guid isPermaLink="false">mistral-large-4-preview</guid>
+      <pubDate>Tue, 06 Oct 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>Mistral unveiled Large 4, also called Le Chonk, a natively multimodal model, first offered as a public preview on the API.</description>
+    </item>
+  </channel>
+</rss>

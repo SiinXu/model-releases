@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — zhipu</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>GLM-5.4</title>
+      <link>https://z.ai/blog/glm-5.4</link>
+      <guid isPermaLink="false">glm-5-4</guid>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>Zhipu released GLM-5.4, a flagship model built on a Loop Transformer architecture, aimed at broader coding tasks. The lab says an API is coming soon and that weights will be opened after safety hardening.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — qwen</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>Qwen4-Max</title>
+      <link>https://www.alibabagroup.com/en-US/document-2060139246777270272</link>
+      <guid isPermaLink="false">qwen4-max</guid>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>Alibaba unveiled Qwen4-Max, a flagship multimodal model. The company describes native vision, a 1-million-token context, and availability through QwenCloud.</description>
+    </item>
+    <item>
+      <title>Qwen-Image-2.1-Turbo (open weights)</title>
+      <link>https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo</link>
+      <guid isPermaLink="false">hf-qwen-image-2-1-turbo</guid>
+      <pubDate>Fri, 09 Oct 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
+      <description>Alibaba’s Qwen org listed Qwen-Image-2.1-Turbo on Hugging Face on 9 October 2026 as an official open-weights text-to-image model.</description>
+    </item>
+    <item>
+      <title>Qwen 4.5</title>
+      <link>https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy</link>
+      <guid isPermaLink="false">qwen-4-5</guid>
+      <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>At the September 22, 2026 Apsara Conference, Alibaba announced a roadmap for the upcoming Qwen 4.5 model series, projected to scale to 5 to 10 trillion parameters. No release date was published.</description>
+    </item>
+    <item>
+      <title>Qwen 5</title>
+      <link>https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy</link>
+      <guid isPermaLink="false">qwen-5</guid>
+      <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>At the same September 22, 2026 Apsara Conference, Alibaba also named the upcoming Qwen 5 model series on its full-stack AI roadmap, with the same 5-to-10-trillion-parameter scale target. No release date was published.</description>
+    </item>
+    <item>
+      <title>Qwen-Image-2.1 (open weights)</title>
+      <link>https://huggingface.co/Qwen/Qwen-Image-2.1</link>
+      <guid isPermaLink="false">hf-qwen-image-2-1</guid>
+      <pubDate>Mon, 14 Sep 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
+      <description>Alibaba’s Qwen org listed Qwen-Image-2.1 on Hugging Face on 14 September 2026 as an official open-weights text-to-image model.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — minimax</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>MiniMax-H3-Image (open weights)</title>
+      <link>https://huggingface.co/MiniMaxAI/MiniMax-H3-Image</link>
+      <guid isPermaLink="false">hf-minimax-h3-image</guid>
+      <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
+      <description>MiniMax listed MiniMax-H3-Image on Hugging Face on 3 November 2026 as an official open-weights text-to-image model under the MiniMaxAI organization.</description>
+    </item>
+    <item>
+      <title>MiniMax-M3.1-Flash (open weights)</title>
+      <link>https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash</link>
+      <guid isPermaLink="false">hf-minimax-m3-1-flash</guid>
+      <pubDate>Sat, 17 Oct 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
+      <description>MiniMax listed MiniMax-M3.1-Flash on Hugging Face on 17 October 2026 as an official open-weights image-text model under MiniMaxAI.</description>
+    </item>
+    <item>
+      <title>MiniMax M3</title>
+      <link>https://www.minimax.io/blog/minimax-m3</link>
+      <guid isPermaLink="false">minimax-m3</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>MiniMax released the open-weight M3 model. The lab highlights coding and agentic skill, a 1-million-token context, native image and video input, and the ability to operate a desktop computer.</description>
+    </item>
+  </channel>
+</rss>

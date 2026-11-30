@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — microsoft</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>Aion-1.0-Instruct-2.3B (open weights)</title>
+      <link>https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B</link>
+      <guid isPermaLink="false">hf-microsoft-aion-1-0</guid>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
+      <description>Microsoft listed Aion-1.0-Instruct-2.3B on Hugging Face on 18 November 2026 as an official open-weights text-generation model.</description>
+    </item>
+  </channel>
+</rss>

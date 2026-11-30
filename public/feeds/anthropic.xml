@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — anthropic</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>Claude Opus 4.5 API retirement</title>
+      <link>https://platform.claude.com/docs/en/about-claude/model-deprecations</link>
+      <guid isPermaLink="false">anthropic-opus-4-5-retirement</guid>
+      <pubDate>Fri, 22 Jan 2027 12:00:00 GMT</pubDate>
+      <category>deprecation</category>
+      <description>On 23 November 2026 Anthropic notified developers that Claude Opus 4.5 (claude-opus-4-5-20251101 and claude-opus-4-5) will retire from the Claude API on 22 January 2027. The recommended replacement is claude-opus-5-5.</description>
+    </item>
+    <item>
+      <title>Claude Sonnet 4.5 API retirement</title>
+      <link>https://platform.claude.com/docs/en/about-claude/model-deprecations</link>
+      <guid isPermaLink="false">anthropic-sonnet-4-5-retirement</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <category>deprecation</category>
+      <description>Anthropic’s deprecation docs say Claude Sonnet 4.5 (claude-sonnet-4-5-20250929 / claude-sonnet-4-5) retires on the Claude API on 30 November 2026. Developers were notified on 30 September 2026. The recommended replacement is claude-sonnet-5-5.</description>
+    </item>
+    <item>
+      <title>Claude solves two open problems in black hole physics</title>
+      <link>https://www.anthropic.com/research/claude-black-hole-physics</link>
+      <guid isPermaLink="false">anthropic-claude-black-hole-physics</guid>
+      <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
+      <category>paper</category>
+      <description>On 17 November 2026 Anthropic published a research post describing how Claude solved two open problems in the physics of black holes, in the search for a theory of quantum gravity.</description>
+    </item>
+    <item>
+      <title>Claude Fable 5.2</title>
+      <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
+      <guid isPermaLink="false">claude-fable-5-2</guid>
+      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>A further Fable upgrade. Anthropic reports gains in coding, reasoning, and vision, faster output, and an optional fast mode, for the most open-ended technical work.</description>
+    </item>
+    <item>
+      <title>Claude Mythos 5.2</title>
+      <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
+      <guid isPermaLink="false">claude-mythos-5-2</guid>
+      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>The same underlying model as Fable 5.2, with fewer cybersecurity and biology safeguards, limited to organizations in Anthropic’s life-science and cyber verification programs.</description>
+    </item>
+    <item>
+      <title>Investigating vault particles with Claude</title>
+      <link>https://www.anthropic.com/research/investigating-vault-particles-with-claude</link>
+      <guid isPermaLink="false">anthropic-vault-particles</guid>
+      <pubDate>Wed, 04 Nov 2026 12:00:00 GMT</pubDate>
+      <category>paper</category>
+      <description>On 4 November 2026 Anthropic published a research post on investigating vault particles with Claude, describing how Claude helped at each step of the work.</description>
+    </item>
+    <item>
+      <title>Claude Haiku 5.5</title>
+      <link>https://www.anthropic.com/claude-haiku-5-5</link>
+      <guid isPermaLink="false">claude-haiku-5-5</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>Anthropic’s fastest, lowest-cost small model to date, built for high-volume, low-latency work such as summaries, subagents, and browser use.</description>
+    </item>
+    <item>
+      <title>Claude Sonnet 5.5</title>
+      <link>https://www.anthropic.com/claude-sonnet-5-5</link>
+      <guid isPermaLink="false">claude-sonnet-5-5</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>The mid-tier Claude 5.5 model for well-scoped everyday tasks, bug fixes, and polished documents. Anthropic says it is faster and cheaper per task than Sonnet 5.</description>
+    </item>
+    <item>
+      <title>Claude Opus 5.5</title>
+      <link>https://www.anthropic.com/claude-opus-5-5</link>
+      <guid isPermaLink="false">claude-opus-5-5</guid>
+      <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>The first model in the Claude 5.5 family. Anthropic positions it as the strongest daily driver, saying it performs near Fable 5.1 on most work at a lower cost.</description>
+    </item>
+    <item>
+      <title>Claude Fable 5.1</title>
+      <link>https://www.anthropic.com/claude-fable-and-mythos-5-1</link>
+      <guid isPermaLink="false">claude-fable-5-1</guid>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>Anthropic upgraded the Fable line for the most demanding technical work and made it broadly available. The same post introduced Mythos 5.1, with fewer safeguards.</description>
+    </item>
+    <item>
+      <title>Claude Mythos 5.1</title>
+      <link>https://www.anthropic.com/claude-fable-and-mythos-5-1</link>
+      <guid isPermaLink="false">claude-mythos-5-1</guid>
+      <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>The same underlying model as Fable 5.1, with reduced cybersecurity and biology safeguards, available only to vetted organizations.</description>
+    </item>
+  </channel>
+</rss>

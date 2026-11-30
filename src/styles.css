@@ -393,6 +393,41 @@ html[data-theme="dark"] .subscribe a:hover { background: var(--red); color: #fff
   color: var(--muted);
   font-size: 0.82rem;
 }
+.subscribe-picker {
+  margin: 0;
+  flex: 1 1 100%;
+}
+.subscribe-picker summary {
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink);
+  width: fit-content;
+}
+.subscribe-picker .picker-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.7rem;
+  margin-top: 0.55rem;
+}
+.subscribe-picker select,
+.subscribe-picker .text-btn,
+.subscribe-picker a {
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  padding: 0;
+  min-height: 0;
+  border-radius: 0;
+}
+.subscribe-picker a:link,
+.subscribe-picker a:visited { color: var(--ink); }
+.subscribe-picker .text-btn { cursor: pointer; }
+.subscribe-picker select { padding-inline: 0 0.4rem; }
 
 /* Hero key visual — collage with live data tiles */
 .hero-visual { min-width: 0; }

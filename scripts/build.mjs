@@ -156,12 +156,29 @@ function tools(lang, depth) {
 
 function subscribeRow(lang, depth) {
   const prefix = assetPrefix(depth);
+  const labs = [...new Set(entries.map((e) => e.lab))];
+  const labOpts = [`<option value="">${esc(t(lang, "allLabsFeed"))}</option>`]
+    .concat(labs.map((id) => `<option value="${esc(id)}">${esc(labName(lang, id))}</option>`))
+    .join("");
   return `<div class="sub-row">
   <div class="subscribe">
     <a href="${prefix}calendar.ics?lang=${lang}">${esc(t(lang, "subscribeIcs"))}</a>
     <a href="${prefix}feed.xml">${esc(t(lang, "subscribeRss"))}</a>
     <a href="${prefix}feed.json">${esc(t(lang, "subscribeJson"))}</a>
   </div>
+  <details class="subscribe-picker" id="subscribe-picker" data-origin="${esc(SITE)}" data-lang="${esc(lang)}">
+    <summary>${esc(t(lang, "labFeed"))}</summary>
+    <div class="picker-body">
+      <label>
+        <span class="visually-hidden">${esc(t(lang, "filterLab"))}</span>
+        <select id="sub-lab" name="lab">${labOpts}</select>
+      </label>
+      <a id="sub-webcal" href="webcal://models.incidental.site/calendar.ics?lang=${esc(lang)}">${esc(t(lang, "subscribeWebcal"))}</a>
+      <button type="button" class="text-btn" id="sub-copy-ics" data-copy="ics">${esc(t(lang, "copyIcs"))}</button>
+      <a id="sub-rss" href="${esc(SITE)}/feed.xml?lang=${esc(lang)}">${esc(t(lang, "subscribeRss"))}</a>
+      <button type="button" class="text-btn" id="sub-copy-rss" data-copy="rss">${esc(t(lang, "copyRss"))}</button>
+    </div>
+  </details>
   <time class="updated" id="updated-at" data-iso="${esc(data.updatedAt)}">${esc(t(lang, "updatedOn"))}: ${esc(data.updatedAt)}</time>
 </div>`;
 }

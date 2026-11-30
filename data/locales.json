@@ -129,7 +129,10 @@
     "countdownMinute": "{n} 分钟",
     "countdownMinutes": "{n} 分钟",
     "linkUsage": "用量追踪",
-    "linkApiPrice": "API 价格追踪"
+    "linkApiPrice": "API 价格追踪",
+    "copyIcs": "复制日历链接",
+    "copyRss": "复制 RSS 链接",
+    "subscribeWebcal": "在日历中打开"
   },
   "zh-Hant": {
     "siteTitle": "模型發布日曆",
@@ -261,7 +264,10 @@
     "countdownMinute": "{n} 分鐘",
     "countdownMinutes": "{n} 分鐘",
     "linkUsage": "用量追蹤",
-    "linkApiPrice": "API 價格追蹤"
+    "linkApiPrice": "API 價格追蹤",
+    "copyIcs": "複製日曆連結",
+    "copyRss": "複製 RSS 連結",
+    "subscribeWebcal": "在日曆中打開"
   },
   "en": {
     "siteTitle": "Model Release Calendar",
@@ -393,7 +399,10 @@
     "countdownMinute": "{n} minute",
     "countdownMinutes": "{n} minutes",
     "linkUsage": "Usage tracker",
-    "linkApiPrice": "API price tracker"
+    "linkApiPrice": "API price tracker",
+    "copyIcs": "Copy calendar URL",
+    "copyRss": "Copy RSS URL",
+    "subscribeWebcal": "Open in calendar"
   },
   "ja": {
     "siteTitle": "モデル公開カレンダー",
@@ -525,7 +534,10 @@
     "countdownMinute": "{n} 分",
     "countdownMinutes": "{n} 分",
     "linkUsage": "利用状況トラッカー",
-    "linkApiPrice": "API 価格トラッカー"
+    "linkApiPrice": "API 価格トラッカー",
+    "copyIcs": "カレンダーURLをコピー",
+    "copyRss": "RSS URL をコピー",
+    "subscribeWebcal": "カレンダーで開く"
   },
   "ko": {
     "siteTitle": "모델 출시 캘린더",
@@ -657,7 +669,10 @@
     "countdownMinute": "{n}분",
     "countdownMinutes": "{n}분",
     "linkUsage": "사용량 트래커",
-    "linkApiPrice": "API 가격 트래커"
+    "linkApiPrice": "API 가격 트래커",
+    "copyIcs": "캘린더 URL 복사",
+    "copyRss": "RSS URL 복사",
+    "subscribeWebcal": "캘린더에서 열기"
   },
   "es": {
     "siteTitle": "Calendario de lanzamientos de modelos",
@@ -789,7 +804,10 @@
     "countdownMinute": "{n} minuto",
     "countdownMinutes": "{n} minutos",
     "linkUsage": "Seguimiento de uso",
-    "linkApiPrice": "Precios de API"
+    "linkApiPrice": "Precios de API",
+    "copyIcs": "Copiar URL del calendario",
+    "copyRss": "Copiar URL del RSS",
+    "subscribeWebcal": "Abrir en el calendario"
   },
   "fr": {
     "siteTitle": "Calendrier des sorties de modèles",
@@ -921,7 +939,10 @@
     "countdownMinute": "{n} minute",
     "countdownMinutes": "{n} minutes",
     "linkUsage": "Suivi d’usage",
-    "linkApiPrice": "Suivi des prix d’API"
+    "linkApiPrice": "Suivi des prix d’API",
+    "copyIcs": "Copier l’URL du calendrier",
+    "copyRss": "Copier l’URL RSS",
+    "subscribeWebcal": "Ouvrir dans le calendrier"
   },
   "de": {
     "siteTitle": "Modell-Veröffentlichungskalender",
@@ -1053,7 +1074,10 @@
     "countdownMinute": "{n} Minute",
     "countdownMinutes": "{n} Minuten",
     "linkUsage": "Nutzungs-Tracker",
-    "linkApiPrice": "API-Preis-Tracker"
+    "linkApiPrice": "API-Preis-Tracker",
+    "copyIcs": "Kalender-URL kopieren",
+    "copyRss": "RSS-URL kopieren",
+    "subscribeWebcal": "Im Kalender öffnen"
   },
   "pt": {
     "siteTitle": "Calendário de lançamentos de modelos",
@@ -1185,7 +1209,10 @@
     "countdownMinute": "{n} minuto",
     "countdownMinutes": "{n} minutos",
     "linkUsage": "Rastreador de uso",
-    "linkApiPrice": "Preços de API"
+    "linkApiPrice": "Preços de API",
+    "copyIcs": "Copiar URL do calendário",
+    "copyRss": "Copiar URL do RSS",
+    "subscribeWebcal": "Abrir no calendário"
   },
   "ru": {
     "siteTitle": "Календарь релизов моделей",
@@ -1317,6 +1344,9 @@
     "countdownMinute": "{n} минута",
     "countdownMinutes": "{n} мин.",
     "linkUsage": "Трекер использования",
-    "linkApiPrice": "Трекер цен API"
+    "linkApiPrice": "Трекер цен API",
+    "copyIcs": "Копировать URL календаря",
+    "copyRss": "Копировать URL RSS",
+    "subscribeWebcal": "Открыть в календаре"
   }
 }
