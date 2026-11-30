@@ -158,6 +158,268 @@ function mergeItemFromFeed(it, lab, today, byId, byUrl) {
   return entry;
 }
 
+
+export const ENTRY_TYPES = ["model", "event", "benchmark", "price", "weights", "deprecation", "keynote", "paper"];
+
+export const TYPE_KEYS = {
+  model: "typeModel",
+  event: "typeEvent",
+  benchmark: "typeBenchmark",
+  price: "typePrice",
+  weights: "typeWeights",
+  deprecation: "typeDeprecation",
+  keynote: "typeKeynote",
+  paper: "typePaper",
+};
+
+export const HF_ORGS = {
+  "meta-llama": "meta",
+  mistralai: "mistral",
+  Qwen: "qwen",
+  "deepseek-ai": "deepseek",
+  google: "google",
+  openai: "openai",
+  moonshotai: "moonshot",
+  "zai-org": "zhipu",
+  THUDM: "zhipu",
+  MiniMaxAI: "minimax",
+  "xai-org": "xai",
+  microsoft: "microsoft",
+};
+
+const WEIGHT_SKIP = /(?:GGUF|NVFP4|MXFP8|-FP8(?:-|$)|ONNX|Draft|-PE$|-I2I|-T2I|lora|LoRA)/i;
+
+function autoSummary(name, prefix) {
+  const full = prefix + name;
+  return {
+    en: full,
+    "zh-Hans": "官方来源：" + name,
+    "zh-Hant": "官方來源：" + name,
+    ja: "公式情報： " + name,
+    ko: "공식 출처: " + name,
+    es: "Fuente oficial: " + name,
+    fr: "Source officielle : " + name,
+    de: "Offizielle Quelle: " + name,
+    pt: "Fonte oficial: " + name,
+    ru: "Официальный источник: " + name,
+  };
+}
+
+function ymdDaysAgo(today, days) {
+  const [y, m, d] = String(today).split("-").map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d - days));
+  const yy = dt.getUTCFullYear();
+  const mm = String(dt.getUTCMonth() + 1).padStart(2, "0");
+  const dd = String(dt.getUTCDate()).padStart(2, "0");
+  return yy + "-" + mm + "-" + dd;
+}
+
+async function ingestHfWeights(fetcher, today, byId, byUrl, added, errors) {
+  const cutoff = ymdDaysAgo(today, 180);
+  for (const [org, lab] of Object.entries(HF_ORGS)) {
+    try {
+      const url =
+        "https://huggingface.co/api/models?author=" +
+        encodeURIComponent(org) +
+        "&sort=createdAt&direction=-1&limit=12";
+      const res = await fetcher(url, {
+        headers: { "user-agent": "ModelReleaseCalendar/1.0 (Incidental AI)" },
+        signal: AbortSignal.timeout(20000),
+      });
+      if (!res.ok) throw new Error("hf " + org + " HTTP " + res.status);
+      const list = await res.json();
+      for (const m of Array.isArray(list) ? list : []) {
+        const hid = String(m.id || "");
+        const created = String(m.createdAt || "").slice(0, 10);
+        if (!hid || !created || created < cutoff) continue;
+        const short = hid.split("/")[1] || hid;
+        if (WEIGHT_SKIP.test(short)) continue;
+        const hfUrl = "https://huggingface.co/" + hid;
+        if (byUrl.has(hfUrl)) continue;
+        const eid = "auto-hf-" + slug(hid);
+        if (byId.has(eid)) continue;
+        if (alreadyCovered(short.replace(/[-_]/g, " "), byId)) continue;
+        const name = short + " (open weights)";
+        const entry = {
+          id: eid,
+          type: "weights",
+          status: created > today ? "upcoming" : "released",
+          lab,
+          date: created,
+          name,
+          source: { title: hid, url: hfUrl },
+          reviews: [],
+          summary: autoSummary(hid, "Official open-weights listing on Hugging Face: "),
+          auto: true,
+        };
+        byId.set(eid, entry);
+        byUrl.add(hfUrl);
+        added.push(eid);
+      }
+    } catch (err) {
+      errors.push(String(err));
+    }
+  }
+}
+
+async function ingestLmarena(fetcher, prev, byId, added, errors) {
+  try {
+    const url =
+      "https://datasets-server.huggingface.co/rows?dataset=lmarena-ai/leaderboard-dataset&config=text&split=latest&offset=0&length=40";
+    const res = await fetcher(url, {
+      headers: { "user-agent": "ModelReleaseCalendar/1.0 (Incidental AI)" },
+      signal: AbortSignal.timeout(25000),
+    });
+    if (!res.ok) throw new Error("lmarena HTTP " + res.status);
+    const body = await res.json();
+    const overall = (body.rows || [])
+      .map((r) => r.row || r)
+      .filter((r) => r && r.category === "overall")
+      .sort((a, b) => (a.rank || 0) - (b.rank || 0));
+    if (!overall.length) return prev?.meta || {};
+    const date = String(overall[0].leaderboard_publish_date || "").slice(0, 10);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return prev?.meta || {};
+    const top = overall.slice(0, 5).map((r) => ({
+      rank: r.rank,
+      name: r.model_name,
+      org: r.organization,
+      rating: r.rating,
+    }));
+    const snap = { date, top };
+    const prevSnap = prev?.meta?.lmarenaOverall;
+    const first = top[0];
+    if (first && prevSnap && prevSnap.date && prevSnap.date < date) {
+      const prevTop = prevSnap.top || [];
+      const prevNames = new Set(prevTop.slice(0, 3).map((x) => x.name));
+      const prevFirst = prevTop[0] && prevTop[0].name;
+      const lab = HF_ORGS[first.org] || (["google", "anthropic", "meta", "openai", "xai", "mistral", "qwen", "deepseek"].includes(first.org) ? first.org : "other");
+      if (prevFirst && prevFirst !== first.name) {
+        const eid = "auto-lmarena-overall-1-" + date;
+        if (!byId.has(eid)) {
+          const name = first.name + " reaches #1 on LMArena";
+          const sourceUrl = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset";
+          byId.set(eid, {
+            id: eid,
+            type: "benchmark",
+            status: "released",
+            lab,
+            date,
+            name,
+            source: { title: "LMArena leaderboard dataset", url: sourceUrl },
+            reviews: [{ title: "LMArena", url: "https://lmarena.ai/" }],
+            summary: autoSummary(
+              first.name + " took #1 on the " + date + " LMArena text overall snapshot, ahead of " + (prevFirst || "the previous leader") + ".",
+              ""
+            ),
+            auto: true,
+          });
+          added.push(eid);
+        }
+      } else {
+        for (const row of top.slice(0, 3)) {
+          if (!prevNames.has(row.name) && row.rank <= 3) {
+            const eid = "auto-lmarena-top3-" + date + "-" + slug(row.name);
+            if (byId.has(eid)) continue;
+            const rowLab = HF_ORGS[row.org] || (["google", "anthropic", "meta", "openai"].includes(row.org) ? row.org : "other");
+            byId.set(eid, {
+              id: eid,
+              type: "benchmark",
+              status: "released",
+              lab: rowLab,
+              date,
+              name: row.name + " enters LMArena overall top 3",
+              source: { title: "LMArena leaderboard dataset", url: "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset" },
+              reviews: [{ title: "LMArena", url: "https://lmarena.ai/" }],
+              summary: autoSummary(
+                row.name + " entered the top 3 (#" + String(Math.round(row.rank)) + ") on the " + date + " LMArena text overall snapshot.",
+                ""
+              ),
+              auto: true,
+            });
+            added.push(eid);
+          }
+        }
+      }
+    }
+    return { ...(prev?.meta || {}), lmarenaOverall: snap };
+  } catch (err) {
+    errors.push(String(err));
+    return prev?.meta || {};
+  }
+}
+
+async function ingestApiPriceEvents(fetcher, today, byId, byUrl, added, errors) {
+  try {
+    const url = "https://apiprice.incidental.site/api/events.json?page=1&limit=40";
+    const res = await fetcher(url, {
+      headers: {
+        "user-agent": "ModelReleaseCalendar/1.0 (Incidental AI)",
+        referer: "https://apiprice.incidental.site/en/",
+      },
+      signal: AbortSignal.timeout(20000),
+    });
+    if (!res.ok) throw new Error("apiprice events HTTP " + res.status);
+    const body = await res.json();
+    for (const ev of body.events || []) {
+      if (!ev || !ev.id) continue;
+      const date = String(ev.detectedAt || "").slice(0, 10);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue;
+      const eid = "auto-price-" + slug(String(ev.id));
+      if (byId.has(eid)) continue;
+      const sourceUrl = ev.sourceUrl || "https://apiprice.incidental.site/en/";
+      if (byUrl.has(sourceUrl + "#" + ev.id)) continue;
+      const lab = ev.provider && HF_ORGS[ev.provider] ? HF_ORGS[ev.provider] : ev.provider || "other";
+      const label = ev.displayName || ev.modelId || ev.id;
+      const name = (ev.kind === "new_free_quota" ? "Quota change: " : ev.kind === "new_promotion" ? "Promotion: " : "Price change: ") + label;
+      byId.set(eid, {
+        id: eid,
+        type: "price",
+        status: date > today ? "upcoming" : "released",
+        lab: ["openai","anthropic","google","meta","xai","mistral","deepseek","qwen","moonshot","zhipu"].includes(lab) ? lab : "other",
+        date,
+        name,
+        source: { title: name, url: sourceUrl },
+        reviews: [{ title: "API price tracker", url: "https://apiprice.incidental.site/en/" }],
+        summary: autoSummary(name + (ev.pct != null ? " (" + ev.pct + "%)" : ""), "Recorded by the API price tracker: "),
+        auto: true,
+      });
+      byUrl.add(sourceUrl + "#" + ev.id);
+      added.push(eid);
+    }
+  } catch (err) {
+    errors.push(String(err));
+  }
+}
+
+
+export function mergeSnapshots(seed, live) {
+  const seedEntries = seed?.entries || [];
+  const liveEntries = live?.entries || [];
+  if (!seedEntries.length && !liveEntries.length) return live || seed || { entries: [] };
+  const byId = new Map();
+  const byUrl = new Set();
+  for (const e of seedEntries) {
+    if (!e?.id || isDenied(e)) continue;
+    byId.set(e.id, e);
+    if (e.source?.url) byUrl.add(e.source.url);
+  }
+  for (const e of liveEntries) {
+    if (!e?.id || byId.has(e.id) || isDenied(e)) continue;
+    if (e.source?.url && byUrl.has(e.source.url)) continue;
+    if (e.auto && alreadyCovered(e.name, byId)) continue;
+    byId.set(e.id, e);
+    if (e.source?.url) byUrl.add(e.source.url);
+  }
+  const base = live && liveEntries.length ? live : seed || {};
+  return {
+    ...base,
+    timezone: base.timezone || seed?.timezone || "America/New_York",
+    updatedAt: live?.updatedAt || seed?.updatedAt || base.updatedAt,
+    entries: applyDenylist([...byId.values()]),
+    meta: live?.meta || seed?.meta || base.meta,
+  };
+}
+
 export async function refreshFromFeeds(seed, prev, fetcher) {
   const byId = new Map();
   const byUrl = new Set();
@@ -173,7 +435,10 @@ export async function refreshFromFeeds(seed, prev, fetcher) {
   const errors = [];
   const added = [];
   const today = todayYMD();
+  let attempts = 0;
+  let failures = 0;
   for (const [lab, url] of FEEDS) {
+    attempts += 1;
     try {
       const res = await fetcher(url, {
         headers: { "user-agent": "ModelReleaseCalendar/1.0 (Incidental AI)" },
@@ -186,10 +451,17 @@ export async function refreshFromFeeds(seed, prev, fetcher) {
         if (entry) added.push(entry.id);
       }
     } catch (err) {
+      failures += 1;
       errors.push(String(err));
     }
   }
-  const allFailed = errors.length === FEEDS.length;
+  const beforeExtra = errors.length;
+  attempts += 3;
+  await ingestHfWeights(fetcher, today, byId, byUrl, added, errors);
+  const meta = await ingestLmarena(fetcher, prev, byId, added, errors);
+  await ingestApiPriceEvents(fetcher, today, byId, byUrl, added, errors);
+  failures += errors.length - beforeExtra;
+  const allFailed = attempts > 0 && failures === attempts && added.length === 0;
   if (allFailed) {
     return {
       data: prev?.entries?.length ? prev : seed,
@@ -205,6 +477,7 @@ export async function refreshFromFeeds(seed, prev, fetcher) {
       timezone: "America/New_York",
       curated: true,
       entries,
+      meta,
     },
     errors,
     added,

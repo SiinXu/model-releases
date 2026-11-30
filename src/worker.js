@@ -1,4 +1,4 @@
-import { buildIcs, buildRss, buildJsonFeed, refreshFromFeeds, applyDenylist, SITE, CAL_NAMES } from "./feeds.mjs";
+import { buildIcs, buildRss, buildJsonFeed, refreshFromFeeds, applyDenylist, mergeSnapshots, SITE, CAL_NAMES } from "./feeds.mjs";
 
 const LANGS = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "es", "fr", "de", "pt", "ru"];
 const SNAPSHOT_URL = "https://raw.githubusercontent.com/SiinXu/model-releases/main/data/releases.json";
@@ -254,27 +254,31 @@ async function fetchGithubSnapshot({ bypassCache } = {}) {
 }
 
 async function getData(env) {
+  const bundled = cleanSnapshot(await readBundled(env));
   const cached = await readCache();
   const persisted = cleanSnapshot(await readPersisted(env));
   const cachedData = cleanSnapshot(cached.data);
   const bestStored = newestSnapshot(persisted, cachedData);
+  let raw;
   if (persisted && stampMs(persisted) >= stampMs(cachedData)) {
     if (!cached.fresh || persisted.updatedAt !== cached.data?.updatedAt || persisted.entries?.length !== cached.data?.entries?.length) {
       await writeCache(persisted);
     }
-    return persisted;
+    raw = persisted;
+  } else if (cached.fresh && cachedData) {
+    raw = cachedData;
+  } else {
+    try {
+      const github = cleanSnapshot(await fetchGithubSnapshot({ bypassCache: false }));
+      const winner = newestSnapshot(github, bestStored);
+      if (winner) await writeCache(winner);
+      raw = winner || bundled;
+    } catch (err) {
+      console.error("github snapshot fetch failed", err);
+      raw = bestStored || bundled;
+    }
   }
-  if (cached.fresh && cachedData) return cachedData;
-  try {
-    const github = cleanSnapshot(await fetchGithubSnapshot({ bypassCache: false }));
-    const winner = newestSnapshot(github, bestStored);
-    if (winner) await writeCache(winner);
-    return winner || cleanSnapshot(await readBundled(env));
-  } catch (err) {
-    console.error("github snapshot fetch failed", err);
-    if (bestStored) return bestStored;
-    return cleanSnapshot(await readBundled(env));
-  }
+  return mergeSnapshots(bundled, raw);
 }
 
 function robotsTxt() {

@@ -14,6 +14,12 @@
     "all": "全部",
     "typeModel": "模型",
     "typeEvent": "活动",
+    "typeBenchmark": "榜单",
+    "typePrice": "价格",
+    "typeWeights": "开源权重",
+    "typeDeprecation": "下线",
+    "typeKeynote": "主题演讲",
+    "typePaper": "论文",
     "statusReleased": "已发布",
     "statusUpcoming": "即将发布",
     "statusRumor": "传闻",
@@ -92,7 +98,8 @@
       "neurips": "NeurIPS",
       "nvidia": "NVIDIA",
       "ces": "CES",
-      "mwc": "MWC"
+      "mwc": "MWC",
+      "microsoft": "微软"
     },
     "updatedJustNow": "刚刚更新",
     "updatedMinutesAgo": "{n} 分钟前更新",
@@ -120,7 +127,9 @@
     "countdownHour": "{n} 小时",
     "countdownHours": "{n} 小时",
     "countdownMinute": "{n} 分钟",
-    "countdownMinutes": "{n} 分钟"
+    "countdownMinutes": "{n} 分钟",
+    "linkUsage": "用量追踪",
+    "linkApiPrice": "API 价格追踪"
   },
   "zh-Hant": {
     "siteTitle": "模型發布日曆",
@@ -137,6 +146,12 @@
     "all": "全部",
     "typeModel": "模型",
     "typeEvent": "活動",
+    "typeBenchmark": "榜單",
+    "typePrice": "價格",
+    "typeWeights": "開源權重",
+    "typeDeprecation": "下線",
+    "typeKeynote": "主題演講",
+    "typePaper": "論文",
     "statusReleased": "已發布",
     "statusUpcoming": "即將發布",
     "statusRumor": "傳聞",
@@ -215,7 +230,8 @@
       "neurips": "NeurIPS",
       "nvidia": "NVIDIA",
       "ces": "CES",
-      "mwc": "MWC"
+      "mwc": "MWC",
+      "microsoft": "微軟"
     },
     "updatedJustNow": "剛剛更新",
     "updatedMinutesAgo": "{n} 分鐘前更新",
@@ -243,7 +259,9 @@
     "countdownHour": "{n} 小時",
     "countdownHours": "{n} 小時",
     "countdownMinute": "{n} 分鐘",
-    "countdownMinutes": "{n} 分鐘"
+    "countdownMinutes": "{n} 分鐘",
+    "linkUsage": "用量追蹤",
+    "linkApiPrice": "API 價格追蹤"
   },
   "en": {
     "siteTitle": "Model Release Calendar",
@@ -260,6 +278,12 @@
     "all": "All",
     "typeModel": "Model",
     "typeEvent": "Event",
+    "typeBenchmark": "Benchmark",
+    "typePrice": "Pricing",
+    "typeWeights": "Open weights",
+    "typeDeprecation": "Deprecation",
+    "typeKeynote": "Keynote",
+    "typePaper": "Paper",
     "statusReleased": "Released",
     "statusUpcoming": "Upcoming",
     "statusRumor": "Unverified",
@@ -338,7 +362,8 @@
       "neurips": "NeurIPS",
       "nvidia": "NVIDIA",
       "ces": "CES",
-      "mwc": "MWC"
+      "mwc": "MWC",
+      "microsoft": "Microsoft"
     },
     "updatedJustNow": "Updated just now",
     "updatedMinutesAgo": "Updated {n} minutes ago",
@@ -366,7 +391,9 @@
     "countdownHour": "{n} hour",
     "countdownHours": "{n} hours",
     "countdownMinute": "{n} minute",
-    "countdownMinutes": "{n} minutes"
+    "countdownMinutes": "{n} minutes",
+    "linkUsage": "Usage tracker",
+    "linkApiPrice": "API price tracker"
   },
   "ja": {
     "siteTitle": "モデル公開カレンダー",
@@ -383,6 +410,12 @@
     "all": "すべて",
     "typeModel": "モデル",
     "typeEvent": "イベント",
+    "typeBenchmark": "ベンチマーク",
+    "typePrice": "価格",
+    "typeWeights": "オープンウェイト",
+    "typeDeprecation": "廃止",
+    "typeKeynote": "基調講演",
+    "typePaper": "論文",
     "statusReleased": "公開済み",
     "statusUpcoming": "公開予定",
     "statusRumor": "未確認",
@@ -461,7 +494,8 @@
       "neurips": "NeurIPS",
       "nvidia": "NVIDIA",
       "ces": "CES",
-      "mwc": "MWC"
+      "mwc": "MWC",
+      "microsoft": "Microsoft"
     },
     "updatedJustNow": "たった今更新",
     "updatedMinutesAgo": "{n} 分前に更新",
@@ -489,7 +523,9 @@
     "countdownHour": "{n} 時間",
     "countdownHours": "{n} 時間",
     "countdownMinute": "{n} 分",
-    "countdownMinutes": "{n} 分"
+    "countdownMinutes": "{n} 分",
+    "linkUsage": "利用状況トラッカー",
+    "linkApiPrice": "API 価格トラッカー"
   },
   "ko": {
     "siteTitle": "모델 출시 캘린더",
@@ -506,6 +542,12 @@
     "all": "전체",
     "typeModel": "모델",
     "typeEvent": "행사",
+    "typeBenchmark": "벤치마크",
+    "typePrice": "가격",
+    "typeWeights": "오픈 웨이트",
+    "typeDeprecation": "지원 종료",
+    "typeKeynote": "기조연설",
+    "typePaper": "논문",
     "statusReleased": "출시됨",
     "statusUpcoming": "예정",
     "statusRumor": "미확인",
@@ -584,7 +626,8 @@
       "neurips": "NeurIPS",
       "nvidia": "NVIDIA",
       "ces": "CES",
-      "mwc": "MWC"
+      "mwc": "MWC",
+      "microsoft": "Microsoft"
     },
     "updatedJustNow": "방금 업데이트됨",
     "updatedMinutesAgo": "{n}분 전에 업데이트됨",
@@ -612,7 +655,9 @@
     "countdownHour": "{n}시간",
     "countdownHours": "{n}시간",
     "countdownMinute": "{n}분",
-    "countdownMinutes": "{n}분"
+    "countdownMinutes": "{n}분",
+    "linkUsage": "사용량 트래커",
+    "linkApiPrice": "API 가격 트래커"
   },
   "es": {
     "siteTitle": "Calendario de lanzamientos de modelos",
@@ -629,6 +674,12 @@
     "all": "Todos",
     "typeModel": "Modelo",
     "typeEvent": "Evento",
+    "typeBenchmark": "Ranking",
+    "typePrice": "Precio",
+    "typeWeights": "Pesos abiertos",
+    "typeDeprecation": "Retirada",
+    "typeKeynote": "Keynote",
+    "typePaper": "Artículo",
     "statusReleased": "Publicado",
     "statusUpcoming": "Próximo",
     "statusRumor": "No verificado",
@@ -707,7 +758,8 @@
       "neurips": "NeurIPS",
       "nvidia": "NVIDIA",
       "ces": "CES",
-      "mwc": "MWC"
+      "mwc": "MWC",
+      "microsoft": "Microsoft"
     },
     "updatedJustNow": "Actualizado ahora mismo",
     "updatedMinutesAgo": "Actualizado hace {n} minutos",
@@ -735,7 +787,9 @@
     "countdownHour": "{n} hora",
     "countdownHours": "{n} horas",
     "countdownMinute": "{n} minuto",
-    "countdownMinutes": "{n} minutos"
+    "countdownMinutes": "{n} minutos",
+    "linkUsage": "Seguimiento de uso",
+    "linkApiPrice": "Precios de API"
   },
   "fr": {
     "siteTitle": "Calendrier des sorties de modèles",
@@ -752,6 +806,12 @@
     "all": "Tous",
     "typeModel": "Modèle",
     "typeEvent": "Événement",
+    "typeBenchmark": "Classement",
+    "typePrice": "Tarif",
+    "typeWeights": "Poids ouverts",
+    "typeDeprecation": "Retrait",
+    "typeKeynote": "Keynote",
+    "typePaper": "Article",
     "statusReleased": "Publié",
     "statusUpcoming": "À venir",
     "statusRumor": "Non vérifié",
@@ -830,7 +890,8 @@
       "neurips": "NeurIPS",
       "nvidia": "NVIDIA",
       "ces": "CES",
-      "mwc": "MWC"
+      "mwc": "MWC",
+      "microsoft": "Microsoft"
     },
     "updatedJustNow": "Mis à jour à l’instant",
     "updatedMinutesAgo": "Mis à jour il y a {n} minutes",
@@ -858,7 +919,9 @@
     "countdownHour": "{n} heure",
     "countdownHours": "{n} heures",
     "countdownMinute": "{n} minute",
-    "countdownMinutes": "{n} minutes"
+    "countdownMinutes": "{n} minutes",
+    "linkUsage": "Suivi d’usage",
+    "linkApiPrice": "Suivi des prix d’API"
   },
   "de": {
     "siteTitle": "Modell-Veröffentlichungskalender",
@@ -875,6 +938,12 @@
     "all": "Alle",
     "typeModel": "Modell",
     "typeEvent": "Ereignis",
+    "typeBenchmark": "Rangliste",
+    "typePrice": "Preis",
+    "typeWeights": "Offene Gewichte",
+    "typeDeprecation": "Abkündigung",
+    "typeKeynote": "Keynote",
+    "typePaper": "Papier",
     "statusReleased": "Veröffentlicht",
     "statusUpcoming": "Bevorstehend",
     "statusRumor": "Unbestätigt",
@@ -953,7 +1022,8 @@
       "neurips": "NeurIPS",
       "nvidia": "NVIDIA",
       "ces": "CES",
-      "mwc": "MWC"
+      "mwc": "MWC",
+      "microsoft": "Microsoft"
     },
     "updatedJustNow": "Gerade aktualisiert",
     "updatedMinutesAgo": "Vor {n} Minuten aktualisiert",
@@ -981,7 +1051,9 @@
     "countdownHour": "{n} Stunde",
     "countdownHours": "{n} Stunden",
     "countdownMinute": "{n} Minute",
-    "countdownMinutes": "{n} Minuten"
+    "countdownMinutes": "{n} Minuten",
+    "linkUsage": "Nutzungs-Tracker",
+    "linkApiPrice": "API-Preis-Tracker"
   },
   "pt": {
     "siteTitle": "Calendário de lançamentos de modelos",
@@ -998,6 +1070,12 @@
     "all": "Todos",
     "typeModel": "Modelo",
     "typeEvent": "Evento",
+    "typeBenchmark": "Ranking",
+    "typePrice": "Preço",
+    "typeWeights": "Pesos abertos",
+    "typeDeprecation": "Descontinuação",
+    "typeKeynote": "Keynote",
+    "typePaper": "Artigo",
     "statusReleased": "Lançado",
     "statusUpcoming": "Em breve",
     "statusRumor": "Não verificado",
@@ -1076,7 +1154,8 @@
       "neurips": "NeurIPS",
       "nvidia": "NVIDIA",
       "ces": "CES",
-      "mwc": "MWC"
+      "mwc": "MWC",
+      "microsoft": "Microsoft"
     },
     "updatedJustNow": "Atualizado agora mesmo",
     "updatedMinutesAgo": "Atualizado há {n} minutos",
@@ -1104,7 +1183,9 @@
     "countdownHour": "{n} hora",
     "countdownHours": "{n} horas",
     "countdownMinute": "{n} minuto",
-    "countdownMinutes": "{n} minutos"
+    "countdownMinutes": "{n} minutos",
+    "linkUsage": "Rastreador de uso",
+    "linkApiPrice": "Preços de API"
   },
   "ru": {
     "siteTitle": "Календарь релизов моделей",
@@ -1121,6 +1202,12 @@
     "all": "Все",
     "typeModel": "Модель",
     "typeEvent": "Событие",
+    "typeBenchmark": "Рейтинг",
+    "typePrice": "Цена",
+    "typeWeights": "Открытые веса",
+    "typeDeprecation": "Снятие",
+    "typeKeynote": "Доклад",
+    "typePaper": "Статья",
     "statusReleased": "Выпущено",
     "statusUpcoming": "Скоро",
     "statusRumor": "Не подтверждено",
@@ -1199,7 +1286,8 @@
       "neurips": "NeurIPS",
       "nvidia": "NVIDIA",
       "ces": "CES",
-      "mwc": "MWC"
+      "mwc": "MWC",
+      "microsoft": "Microsoft"
     },
     "updatedJustNow": "Обновлено только что",
     "updatedMinutesAgo": "Обновлено {n} мин. назад",
@@ -1227,6 +1315,8 @@
     "countdownHour": "{n} час",
     "countdownHours": "{n} ч",
     "countdownMinute": "{n} минута",
-    "countdownMinutes": "{n} мин."
+    "countdownMinutes": "{n} мин.",
+    "linkUsage": "Трекер использования",
+    "linkApiPrice": "Трекер цен API"
   }
 }
