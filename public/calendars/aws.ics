@@ -6,8 +6,68 @@ METHOD:PUBLISH
 X-WR-CALNAME:Model Release Calendar — aws
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
+UID:reinvent-2026-technical-keynote@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:re:Invent Technical Innovations Keynote (aws)
+DESCRIPTION:AWS lists the re:Invent 2026 Technical Innovations Keynote for 
+ Thursday\, 3 December\, 8:30–10:00 AM in Las Vegas\, with Dr. Matt Wood 
+ and AWS infrastructure leaders\, on silicon-to-storage infrastructure for 
+ agentic workloads.\nSource: https://aws.amazon.com/events/reinvent/session
+ s/keynotes/
+URL:https://models.incidental.site/en/e/reinvent-2026-technical-keynote.htm
+ l
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent-2026-data-ai-keynote@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:re:Invent Data & AI Keynote (aws)
+DESCRIPTION:AWS lists the re:Invent 2026 Data & AI Keynote for Wednesday\, 
+ 2 December\, 8:30–10:00 AM in Las Vegas\, led by Dr. Swami Sivasubramani
+ an\, on getting agents into production\, databases and analytics\, and a b
+ uilding block called context.\nSource: https://aws.amazon.com/events/reinv
+ ent/sessions/keynotes/
+URL:https://models.incidental.site/en/e/reinvent-2026-data-ai-keynote.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent-2026-partner-keynote@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:re:Invent Partner Keynote (aws)
+DESCRIPTION:AWS lists the re:Invent 2026 Partner Keynote for Wednesday\, 2 
+ December\, 3:00–4:00 PM in Las Vegas\, with Dr. Ruba Borno\, Matt Garman
+ \, and partners\, on where partners should invest in the agentic era.\nSou
+ rce: https://aws.amazon.com/events/reinvent/sessions/keynotes/
+URL:https://models.incidental.site/en/e/reinvent-2026-partner-keynote.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent-2026-ceo-keynote@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:re:Invent CEO Keynote (aws)
+DESCRIPTION:AWS lists the re:Invent 2026 CEO Keynote for Tuesday\, 1 Decemb
+ er\, 8:30–10:45 AM in Las Vegas. Speakers include AWS CEO Matt Garman\, 
+ Peter DeSantis\, Barbara Karuth-Zelle\, Tony Xu\, and Sam Altman\, on new 
+ launches and the agentic era.\nSource: https://aws.amazon.com/events/reinv
+ ent/sessions/keynotes/
+URL:https://models.incidental.site/en/e/reinvent-2026-ceo-keynote.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aws-reinvent-2026@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261205
 SUMMARY:AWS re:Invent 2026 (aws)
@@ -15,6 +75,22 @@ DESCRIPTION:Amazon Web Services’ annual conference\, officially scheduled
   for 30 November to 4 December 2026 in Las Vegas.\nSource: https://aws.ama
  zon.com/events/reinvent/
 URL:https://models.incidental.site/en/e/aws-reinvent-2026.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent-2026-developer-keynote@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:re:Invent Developer Keynote (aws)
+DESCRIPTION:AWS lists the re:Invent 2026 Developer Keynote for Monday\, 30 
+ November\, 7:30 PM to 8:45 PM in Las Vegas\, with Eric Johnson\, Marc Broo
+ ker\, Martin Beeby\, and Neha Rungta\, on going from idea to a live app an
+ d building agents.\nSource: https://aws.amazon.com/events/reinvent/session
+ s/keynotes/
+URL:https://models.incidental.site/en/e/reinvent-2026-developer-keynote.htm
+ l
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

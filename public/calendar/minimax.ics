@@ -6,8 +6,34 @@ METHOD:PUBLISH
 X-WR-CALNAME:Model Release Calendar — minimax
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
+UID:hf-minimax-h3-image@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:MiniMax-H3-Image (open weights) (minimax)
+DESCRIPTION:MiniMax listed MiniMax-H3-Image on Hugging Face on 3 November 2
+ 026 as an official open-weights text-to-image model under the MiniMaxAI or
+ ganization.\nSource: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image
+URL:https://models.incidental.site/en/e/hf-minimax-h3-image.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-minimax-m3-1-flash@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:MiniMax-M3.1-Flash (open weights) (minimax)
+DESCRIPTION:MiniMax listed MiniMax-M3.1-Flash on Hugging Face on 17 October
+  2026 as an official open-weights image-text model under MiniMaxAI.\nSourc
+ e: https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash
+URL:https://models.incidental.site/en/e/hf-minimax-m3-1-flash.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:minimax-m3@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:MiniMax M3 (minimax)

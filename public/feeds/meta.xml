@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — meta</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>Muse Spark Open</title>
+      <link>https://research.meta.ai/blog/muse-spark-open</link>
+      <guid isPermaLink="false">muse-spark-open</guid>
+      <pubDate>Thu, 15 Oct 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>Meta released an open-weight multimodal mixture-of-experts model. The lab cites about 816 billion total parameters, 42 billion active, and a 1-million-token context, available on Hugging Face.</description>
+    </item>
+  </channel>
+</rss>

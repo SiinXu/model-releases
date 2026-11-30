@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — ces</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>CES 2027</title>
+      <link>https://www.ces.tech/</link>
+      <guid isPermaLink="false">ces-2027</guid>
+      <pubDate>Wed, 06 Jan 2027 12:00:00 GMT</pubDate>
+      <category>event</category>
+      <description>The Consumer Electronics Show, officially dated 6–9 January 2027 in Las Vegas. The organizer states that registration is open.</description>
+    </item>
+  </channel>
+</rss>

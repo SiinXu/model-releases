@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — mwc</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>MWC Barcelona 2027</title>
+      <link>https://www.mwcbarcelona.com/</link>
+      <guid isPermaLink="false">mwc-2027</guid>
+      <pubDate>Mon, 01 Mar 2027 12:00:00 GMT</pubDate>
+      <category>event</category>
+      <description>The GSMA’s Mobile World Congress, officially dated 1–4 March 2027 at Fira Gran Via in Barcelona.</description>
+    </item>
+  </channel>
+</rss>

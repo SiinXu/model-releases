@@ -7,7 +7,7 @@ X-WR-CALNAME:Model Release Calendar — google
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:gemini-4-neon@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Gemini 4 Neon (google)
@@ -20,8 +20,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:lmarena-gemini-4-neon-top3@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Gemini 4 Neon enters LMArena overall top 3 (google)
+DESCRIPTION:On the 18 November 2026 LMArena text overall snapshot\, Gemini 
+ 4 Neon (High) entered the top three at #2\, with Carbon still #1. Claude O
+ pus 5.5 (High) left the top three that day.\nSource: https://huggingface.c
+ o/datasets/lmarena-ai/leaderboard-dataset
+URL:https://models.incidental.site/en/e/lmarena-gemini-4-neon-top3.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gemini-4-hydrogen@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Gemini 4 Hydrogen (google)
@@ -35,7 +49,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gemini-4-carbon@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Gemini 4 Carbon (google)
@@ -49,8 +63,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:lmarena-gemini-4-carbon-overall-1@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Gemini 4 Carbon reaches #1 on LMArena (google)
+DESCRIPTION:On the 28 October 2026 snapshot of LMArena’s official text ov
+ erall leaderboard\, Gemini 4 Carbon (High) took first place\, ahead of Gem
+ ini 4 Argon (High). It remained #1 in the latest 22 November 2026 snapshot
+ .\nSource: https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+URL:https://models.incidental.site/en/e/lmarena-gemini-4-carbon-overall-1.h
+ tml
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gemini-4-argon@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Gemini 4 Argon (google)
@@ -59,6 +88,19 @@ DESCRIPTION:A Gemini 4 frontier model from Google DeepMind. It was first of
  lopers and enterprises on 13 October 2026.\nSource: https://blog.google/in
  novation-and-ai/models-and-research/gemini-models/gemini-4-argon/
 URL:https://models.incidental.site/en/e/gemini-4-argon.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-embeddinggemma-2@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:EmbeddingGemma 2 (open weights) (google)
+DESCRIPTION:Google listed embeddinggemma-2 on Hugging Face on 14 September 
+ 2026 as an official open-weights embedding model under the google organiza
+ tion.\nSource: https://huggingface.co/google/embeddinggemma-2
+URL:https://models.incidental.site/en/e/hf-embeddinggemma-2.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

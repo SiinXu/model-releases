@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Model Release Calendar — moonshot</title>
+    <link>https://models.incidental.site/</link>
+    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 05:56:54 GMT</lastBuildDate>
+    <language>en</language>
+    <item>
+      <title>Kimi-K3.1-Pro (open weights)</title>
+      <link>https://huggingface.co/moonshotai/Kimi-K3.1-Pro</link>
+      <guid isPermaLink="false">hf-kimi-k3-1-pro</guid>
+      <pubDate>Mon, 02 Nov 2026 12:00:00 GMT</pubDate>
+      <category>weights</category>
+      <description>Moonshot listed Kimi-K3.1-Pro on Hugging Face on 2 November 2026 as an official open-weights image-text model under the moonshotai organization.</description>
+    </item>
+    <item>
+      <title>Kimi K3</title>
+      <link>https://www.kimi.ai/blog/kimi-k3</link>
+      <guid isPermaLink="false">kimi-k3</guid>
+      <pubDate>Fri, 17 Jul 2026 12:00:00 GMT</pubDate>
+      <category>model</category>
+      <description>Moonshot released Kimi K3, an open frontier model. The technical blog describes about 2.8 trillion parameters, native vision, and a 1-million-token context, with weights planned by 27 July 2026. Reuters reported the launch.</description>
+    </item>
+  </channel>
+</rss>

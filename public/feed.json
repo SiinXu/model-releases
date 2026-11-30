@@ -40,6 +40,40 @@
       ]
     },
     {
+      "id": "anthropic-opus-4-5-retirement",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "title": "Claude Opus 4.5 API retirement",
+      "content_text": "On 23 November 2026 Anthropic notified developers that Claude Opus 4.5 (claude-opus-4-5-20251101 and claude-opus-4-5) will retire from the Claude API on 22 January 2027. The recommended replacement is claude-opus-5-5.",
+      "date_published": "2027-01-22",
+      "authors": [
+        {
+          "name": "anthropic"
+        }
+      ],
+      "tags": [
+        "deprecation",
+        "upcoming",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "openai-gpt4o-41-shutdown",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "title": "OpenAI GPT-4o and GPT-4.1 shutdown",
+      "content_text": "OpenAI will shut down GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20), GPT-4o mini, GPT-4.1, and GPT-4.1 mini on 14 January 2027. Notice date: 14 October 2026. The recommended replacement is gpt-6-luna.",
+      "date_published": "2027-01-14",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "deprecation",
+        "upcoming",
+        "openai"
+      ]
+    },
+    {
       "id": "ces-2027",
       "url": "https://www.ces.tech/",
       "title": "CES 2027",
@@ -54,6 +88,40 @@
         "event",
         "upcoming",
         "ces"
+      ]
+    },
+    {
+      "id": "openai-tts-shutdown",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "title": "OpenAI TTS-1 and GPT-4o mini TTS shutdown",
+      "content_text": "OpenAI lists a 6 January 2027 shutdown for tts-1, tts-1-hd, and gpt-4o-mini-tts (including dated aliases). Notice date: 1 October 2026. The recommended replacement is gpt-realtime-2.1-mini.",
+      "date_published": "2027-01-06",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "deprecation",
+        "upcoming",
+        "openai"
+      ]
+    },
+    {
+      "id": "openai-gpt5-o3-shutdown",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "title": "OpenAI GPT-5 and o3 family shutdown",
+      "content_text": "OpenAI will shut down the GPT-5 family (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro and dated aliases) and o3 / o3-pro on 11 December 2026, according to its deprecations page. Notice date: 11 June 2026. Recommended replacements are gpt-6.1-sol, gpt-6.1-terra, or gpt-6-luna, with pro reasoning via the Responses API where noted.",
+      "date_published": "2026-12-11",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "deprecation",
+        "upcoming",
+        "openai"
       ]
     },
     {
@@ -74,6 +142,91 @@
       ]
     },
     {
+      "id": "reinvent-2026-technical-keynote",
+      "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
+      "title": "re:Invent Technical Innovations Keynote",
+      "content_text": "AWS lists the re:Invent 2026 Technical Innovations Keynote for Thursday, 3 December, 8:30–10:00 AM in Las Vegas, with Dr. Matt Wood and AWS infrastructure leaders, on silicon-to-storage infrastructure for agentic workloads.",
+      "date_published": "2026-12-03",
+      "authors": [
+        {
+          "name": "aws"
+        }
+      ],
+      "tags": [
+        "keynote",
+        "upcoming",
+        "aws"
+      ]
+    },
+    {
+      "id": "reinvent-2026-data-ai-keynote",
+      "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
+      "title": "re:Invent Data & AI Keynote",
+      "content_text": "AWS lists the re:Invent 2026 Data & AI Keynote for Wednesday, 2 December, 8:30–10:00 AM in Las Vegas, led by Dr. Swami Sivasubramanian, on getting agents into production, databases and analytics, and a building block called context.",
+      "date_published": "2026-12-02",
+      "authors": [
+        {
+          "name": "aws"
+        }
+      ],
+      "tags": [
+        "keynote",
+        "upcoming",
+        "aws"
+      ]
+    },
+    {
+      "id": "reinvent-2026-partner-keynote",
+      "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
+      "title": "re:Invent Partner Keynote",
+      "content_text": "AWS lists the re:Invent 2026 Partner Keynote for Wednesday, 2 December, 3:00–4:00 PM in Las Vegas, with Dr. Ruba Borno, Matt Garman, and partners, on where partners should invest in the agentic era.",
+      "date_published": "2026-12-02",
+      "authors": [
+        {
+          "name": "aws"
+        }
+      ],
+      "tags": [
+        "keynote",
+        "upcoming",
+        "aws"
+      ]
+    },
+    {
+      "id": "openai-gpt-image-1-shutdown",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "title": "OpenAI GPT Image 1 family shutdown",
+      "content_text": "OpenAI’s deprecations page lists a 1 December 2026 shutdown for gpt-image-1-mini, gpt-image-1.5 (including gpt-image-1.5-2025-12-16), and chatgpt-image-latest. Notice date: 2 June 2026. Recommended replacements are gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
+      "date_published": "2026-12-01",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "deprecation",
+        "upcoming",
+        "openai"
+      ]
+    },
+    {
+      "id": "reinvent-2026-ceo-keynote",
+      "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
+      "title": "re:Invent CEO Keynote",
+      "content_text": "AWS lists the re:Invent 2026 CEO Keynote for Tuesday, 1 December, 8:30–10:45 AM in Las Vegas. Speakers include AWS CEO Matt Garman, Peter DeSantis, Barbara Karuth-Zelle, Tony Xu, and Sam Altman, on new launches and the agentic era.",
+      "date_published": "2026-12-01",
+      "authors": [
+        {
+          "name": "aws"
+        }
+      ],
+      "tags": [
+        "keynote",
+        "upcoming",
+        "aws"
+      ]
+    },
+    {
       "id": "aws-reinvent-2026",
       "url": "https://aws.amazon.com/events/reinvent/",
       "title": "AWS re:Invent 2026",
@@ -86,6 +239,40 @@
       ],
       "tags": [
         "event",
+        "upcoming",
+        "aws"
+      ]
+    },
+    {
+      "id": "anthropic-sonnet-4-5-retirement",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "title": "Claude Sonnet 4.5 API retirement",
+      "content_text": "Anthropic’s deprecation docs say Claude Sonnet 4.5 (claude-sonnet-4-5-20250929 / claude-sonnet-4-5) retires on the Claude API on 30 November 2026. Developers were notified on 30 September 2026. The recommended replacement is claude-sonnet-5-5.",
+      "date_published": "2026-11-30",
+      "authors": [
+        {
+          "name": "anthropic"
+        }
+      ],
+      "tags": [
+        "deprecation",
+        "upcoming",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "reinvent-2026-developer-keynote",
+      "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
+      "title": "re:Invent Developer Keynote",
+      "content_text": "AWS lists the re:Invent 2026 Developer Keynote for Monday, 30 November, 7:30 PM to 8:45 PM in Las Vegas, with Eric Johnson, Marc Brooker, Martin Beeby, and Neha Rungta, on going from idea to a live app and building agents.",
+      "date_published": "2026-11-30",
+      "authors": [
+        {
+          "name": "aws"
+        }
+      ],
+      "tags": [
+        "keynote",
         "upcoming",
         "aws"
       ]
@@ -108,6 +295,23 @@
       ]
     },
     {
+      "id": "hf-microsoft-aion-1-0",
+      "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
+      "title": "Aion-1.0-Instruct-2.3B (open weights)",
+      "content_text": "Microsoft listed Aion-1.0-Instruct-2.3B on Hugging Face on 18 November 2026 as an official open-weights text-generation model.",
+      "date_published": "2026-11-18",
+      "authors": [
+        {
+          "name": "microsoft"
+        }
+      ],
+      "tags": [
+        "weights",
+        "released",
+        "microsoft"
+      ]
+    },
+    {
       "id": "gemini-4-neon",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
       "title": "Gemini 4 Neon",
@@ -120,6 +324,23 @@
       ],
       "tags": [
         "model",
+        "released",
+        "google"
+      ]
+    },
+    {
+      "id": "lmarena-gemini-4-neon-top3",
+      "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+      "title": "Gemini 4 Neon enters LMArena overall top 3",
+      "content_text": "On the 18 November 2026 LMArena text overall snapshot, Gemini 4 Neon (High) entered the top three at #2, with Carbon still #1. Claude Opus 5.5 (High) left the top three that day.",
+      "date_published": "2026-11-18",
+      "authors": [
+        {
+          "name": "google"
+        }
+      ],
+      "tags": [
+        "benchmark",
         "released",
         "google"
       ]
@@ -139,6 +360,23 @@
         "model",
         "released",
         "openai"
+      ]
+    },
+    {
+      "id": "anthropic-claude-black-hole-physics",
+      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+      "title": "Claude solves two open problems in black hole physics",
+      "content_text": "On 17 November 2026 Anthropic published a research post describing how Claude solved two open problems in the physics of black holes, in the search for a theory of quantum gravity.",
+      "date_published": "2026-11-17",
+      "authors": [
+        {
+          "name": "anthropic"
+        }
+      ],
+      "tags": [
+        "paper",
+        "released",
+        "anthropic"
       ]
     },
     {
@@ -312,6 +550,57 @@
       ]
     },
     {
+      "id": "anthropic-vault-particles",
+      "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
+      "title": "Investigating vault particles with Claude",
+      "content_text": "On 4 November 2026 Anthropic published a research post on investigating vault particles with Claude, describing how Claude helped at each step of the work.",
+      "date_published": "2026-11-04",
+      "authors": [
+        {
+          "name": "anthropic"
+        }
+      ],
+      "tags": [
+        "paper",
+        "released",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "hf-minimax-h3-image",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
+      "title": "MiniMax-H3-Image (open weights)",
+      "content_text": "MiniMax listed MiniMax-H3-Image on Hugging Face on 3 November 2026 as an official open-weights text-to-image model under the MiniMaxAI organization.",
+      "date_published": "2026-11-03",
+      "authors": [
+        {
+          "name": "minimax"
+        }
+      ],
+      "tags": [
+        "weights",
+        "released",
+        "minimax"
+      ]
+    },
+    {
+      "id": "hf-kimi-k3-1-pro",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "title": "Kimi-K3.1-Pro (open weights)",
+      "content_text": "Moonshot listed Kimi-K3.1-Pro on Hugging Face on 2 November 2026 as an official open-weights image-text model under the moonshotai organization.",
+      "date_published": "2026-11-02",
+      "authors": [
+        {
+          "name": "moonshot"
+        }
+      ],
+      "tags": [
+        "weights",
+        "released",
+        "moonshot"
+      ]
+    },
+    {
       "id": "mistral-large-4",
       "url": "https://mistral.ai/news/mistral-large-4-oss/",
       "title": "Mistral Large 4",
@@ -326,6 +615,23 @@
         "model",
         "released",
         "mistral"
+      ]
+    },
+    {
+      "id": "lmarena-gemini-4-carbon-overall-1",
+      "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+      "title": "Gemini 4 Carbon reaches #1 on LMArena",
+      "content_text": "On the 28 October 2026 snapshot of LMArena’s official text overall leaderboard, Gemini 4 Carbon (High) took first place, ahead of Gemini 4 Argon (High). It remained #1 in the latest 22 November 2026 snapshot.",
+      "date_published": "2026-10-28",
+      "authors": [
+        {
+          "name": "google"
+        }
+      ],
+      "tags": [
+        "benchmark",
+        "released",
+        "google"
       ]
     },
     {
@@ -346,6 +652,40 @@
       ]
     },
     {
+      "id": "hf-deepseek-v4-1-flash-1017",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "title": "DeepSeek-V4.1-Flash-1017 (open weights)",
+      "content_text": "DeepSeek listed DeepSeek-V4.1-Flash-1017 on Hugging Face on 17 October 2026 as an official open-weights image-text checkpoint under deepseek-ai.",
+      "date_published": "2026-10-17",
+      "authors": [
+        {
+          "name": "deepseek"
+        }
+      ],
+      "tags": [
+        "weights",
+        "released",
+        "deepseek"
+      ]
+    },
+    {
+      "id": "hf-minimax-m3-1-flash",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+      "title": "MiniMax-M3.1-Flash (open weights)",
+      "content_text": "MiniMax listed MiniMax-M3.1-Flash on Hugging Face on 17 October 2026 as an official open-weights image-text model under MiniMaxAI.",
+      "date_published": "2026-10-17",
+      "authors": [
+        {
+          "name": "minimax"
+        }
+      ],
+      "tags": [
+        "weights",
+        "released",
+        "minimax"
+      ]
+    },
+    {
       "id": "muse-spark-open",
       "url": "https://research.meta.ai/blog/muse-spark-open",
       "title": "Muse Spark Open",
@@ -360,6 +700,23 @@
         "model",
         "released",
         "meta"
+      ]
+    },
+    {
+      "id": "hf-qwen-image-2-1-turbo",
+      "url": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo",
+      "title": "Qwen-Image-2.1-Turbo (open weights)",
+      "content_text": "Alibaba’s Qwen org listed Qwen-Image-2.1-Turbo on Hugging Face on 9 October 2026 as an official open-weights text-to-image model.",
+      "date_published": "2026-10-09",
+      "authors": [
+        {
+          "name": "qwen"
+        }
+      ],
+      "tags": [
+        "weights",
+        "released",
+        "qwen"
       ]
     },
     {
@@ -567,6 +924,40 @@
       ]
     },
     {
+      "id": "hf-embeddinggemma-2",
+      "url": "https://huggingface.co/google/embeddinggemma-2",
+      "title": "EmbeddingGemma 2 (open weights)",
+      "content_text": "Google listed embeddinggemma-2 on Hugging Face on 14 September 2026 as an official open-weights embedding model under the google organization.",
+      "date_published": "2026-09-14",
+      "authors": [
+        {
+          "name": "google"
+        }
+      ],
+      "tags": [
+        "weights",
+        "released",
+        "google"
+      ]
+    },
+    {
+      "id": "hf-qwen-image-2-1",
+      "url": "https://huggingface.co/Qwen/Qwen-Image-2.1",
+      "title": "Qwen-Image-2.1 (open weights)",
+      "content_text": "Alibaba’s Qwen org listed Qwen-Image-2.1 on Hugging Face on 14 September 2026 as an official open-weights text-to-image model.",
+      "date_published": "2026-09-14",
+      "authors": [
+        {
+          "name": "qwen"
+        }
+      ],
+      "tags": [
+        "weights",
+        "released",
+        "qwen"
+      ]
+    },
+    {
       "id": "deepseek-v4-1-flash",
       "url": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/",
       "title": "DeepSeek-V4.1-Flash",
@@ -666,6 +1057,23 @@
         "model",
         "released",
         "moonshot"
+      ]
+    },
+    {
+      "id": "gpt-live",
+      "url": "https://openai.com/index/introducing-gpt-live",
+      "title": "GPT-Live",
+      "content_text": "OpenAI introduced GPT-Live on July 8, 2026, a new generation of voice models for natural human-AI interaction, now powering ChatGPT Voice.",
+      "date_published": "2026-07-08",
+      "authors": [
+        {
+          "name": "openai"
+        }
+      ],
+      "tags": [
+        "model",
+        "released",
+        "openai"
       ]
     },
     {

@@ -27,6 +27,19 @@
     if (vars) for (const [k, v] of Object.entries(vars)) s = s.replaceAll("{" + k + "}", String(v));
     return s;
   }
+  const TYPE_KEYS = {
+    model: "typeModel",
+    event: "typeEvent",
+    benchmark: "typeBenchmark",
+    price: "typePrice",
+    weights: "typeWeights",
+    deprecation: "typeDeprecation",
+    keynote: "typeKeynote",
+    paper: "typePaper",
+  };
+  function typeLabelOf(typ) {
+    return t(TYPE_KEYS[typ] || "typeModel");
+  }
   function labName(id) {
     return (S.labs && S.labs[id]) || id;
   }
@@ -478,13 +491,13 @@
     const d = formatCardDate(e.date);
     const badge = "badge badge-" + e.status;
     const statusLabel = e.status === "released" ? t("statusReleased") : e.status === "upcoming" ? t("statusUpcoming") : t("statusRumor");
-    const typeLabel = e.type === "event" ? t("typeEvent") : t("typeModel");
+    const typeLabel = typeLabelOf(e.type);
     const summary = size === "sm" ? "" : "<p>" + escapeHtml(summaryOf(e)) + "</p>";
     const when = e.undated
       ? '<div class="when is-undated"><span class="mon">' + escapeHtml(t("noOfficialDate")) + '</span><span class="mon">' + escapeHtml(t("announcedOn", { date: d.mon })) + "</span></div>"
       : '<div class="when"><span class="num">' + escapeHtml(d.num) + '</span><span class="mon">' + escapeHtml(d.mon) + "</span></div>";
     return (
-      '<article class="tile tile-' + size + toneClass(e, size) + ' card" data-id="' + escapeAttr(e.id) + '">' +
+      '<article class="tile tile-' + size + toneClass(e, size) + ' card" data-id="' + escapeAttr(e.id) + '" data-type="' + escapeAttr(e.type || '') + '">' +
       '<a class="card-link" href="' + entryHref(e.id) + '" data-id="' + escapeAttr(e.id) + '"><span class="visually-hidden">' + escapeHtml(e.name) + "</span></a>" +
       '<div class="tile-art">' + markSvg(e.id, e.status, e.type) + "</div>" +
       '<div class="tile-body">' + when +
@@ -565,7 +578,7 @@
         html += '<div class="day-tile' + (isToday ? " is-today" : "") + '"><div class="day-num">' + day + "</div>";
         for (const item of items) {
           const spanCls = item.isSpan ? " day-item is-span" + (item.isStart ? " is-span-start" : "") : " day-item";
-          html += '<button type="button" class="' + spanCls.trim() + '" data-id="' + escapeAttr(item.e.id) + '">' + escapeHtml(item.e.name) + "</button>";
+          html += '<button type="button" class="' + spanCls.trim() + '" data-id="' + escapeAttr(item.e.id) + '" data-type="' + escapeAttr(item.e.type || '') + '">' + escapeHtml(item.e.name) + "</button>";
         }
         html += "</div>";
       } else if (inMonth) {
@@ -626,7 +639,7 @@
     const d = formatCardDate(e.date);
     const end = e.endDate ? " – " + e.endDate : "";
     const statusLabel = e.status === "released" ? t("statusReleased") : e.status === "upcoming" ? t("statusUpcoming") : t("statusRumor");
-    const typeLabel = e.type === "event" ? t("typeEvent") : t("typeModel");
+    const typeLabel = typeLabelOf(e.type);
     const loc = locationOf(e);
     let reviews = "";
     if (e.type === "model") {
@@ -827,6 +840,62 @@
     }
   }
 
+
+  const SITE_ORIGIN = "https://models.incidental.site";
+
+  function feedUrls(lab) {
+    const origin = ($("#subscribe-picker")?.getAttribute("data-origin") || SITE_ORIGIN).replace(/\/$/, "");
+    const icsPath = lab ? "/calendar/" + encodeURIComponent(lab) + ".ics" : "/calendar.ics";
+    const rssPath = lab ? "/feed/" + encodeURIComponent(lab) + ".xml" : "/feed.xml";
+    const ics = origin + icsPath + "?lang=" + encodeURIComponent(lang);
+    const rss = origin + rssPath + "?lang=" + encodeURIComponent(lang);
+    return { ics, rss, webcal: ics.replace(/^https:/, "webcal:") };
+  }
+
+  function initSubscribePicker() {
+    const root = $("#subscribe-picker");
+    if (!root) return;
+    const select = $("#sub-lab");
+    if (select) {
+      const seen = new Set([...select.options].map((o) => o.value));
+      const labs = [...new Set(entries.map((e) => e.lab).filter(Boolean))].sort();
+      for (const id of labs) {
+        if (seen.has(id)) continue;
+        const opt = document.createElement("option");
+        opt.value = id;
+        opt.textContent = labName(id);
+        select.appendChild(opt);
+      }
+    }
+    function sync() {
+      const lab = select?.value || "";
+      const urls = feedUrls(lab);
+      const webcal = $("#sub-webcal");
+      const rss = $("#sub-rss");
+      if (webcal) webcal.setAttribute("href", urls.webcal);
+      if (rss) rss.setAttribute("href", urls.rss);
+      root.setAttribute("data-ics", urls.ics);
+      root.setAttribute("data-rss", urls.rss);
+    }
+    if (!root.dataset.bound) {
+      root.dataset.bound = "1";
+      select?.addEventListener("change", sync);
+      root.addEventListener("click", async (ev) => {
+        const btn = ev.target.closest("[data-copy]");
+        if (!btn) return;
+        ev.preventDefault();
+        const kind = btn.getAttribute("data-copy");
+        const url = kind === "rss" ? root.getAttribute("data-rss") : root.getAttribute("data-ics");
+        if (!url) return;
+        try {
+          await navigator.clipboard.writeText(url);
+          btn.textContent = t("copied");
+        } catch (_) {}
+      });
+    }
+    sync();
+  }
+
   function init() {
     addVisuallyHiddenCss();
     initTheme();
@@ -838,6 +907,7 @@
     setInterval(tickUpdated, 30000);
     setInterval(function () { renderHeroLive(); }, reduceMotion ? 30000 : 1000);
     initEvents();
+    initSubscribePicker();
     const st = readState();
     if (st.e || st.lab !== "all" || st.type !== "all" || st.status !== "all" || st.view === "month") {
       render();
@@ -850,6 +920,7 @@
       if (!ok) return;
       tickUpdated();
       renderSky();
+      initSubscribePicker();
       render();
     });
   }

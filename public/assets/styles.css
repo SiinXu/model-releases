@@ -280,6 +280,35 @@ body.is-locked { overflow: hidden; }
 }
 .subscribe a:first-child::before { content: "✦"; margin-right: 0.5rem; font-size: 0.8em; }
 .subscribe a:first-child:hover { background: linear-gradient(180deg, #f8e8c6, #e0c086); }
+.subscribe-picker { flex: 1 1 100%; margin: 0; }
+.subscribe-picker summary {
+  display: inline-flex; align-items: center; gap: 0.5rem; min-height: 40px; padding: 0 1rem;
+  border-radius: 999px; cursor: pointer; list-style: none;
+  font-size: 0.84rem; font-weight: 600; color: var(--on-night-muted);
+  background: rgba(255, 240, 214, 0.05);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.subscribe-picker summary::-webkit-details-marker { display: none; }
+.subscribe-picker summary::after { content: "▾"; font-size: 0.75em; transition: transform 0.2s ease; }
+.subscribe-picker[open] summary::after { transform: rotate(180deg); }
+.subscribe-picker summary:hover { background: rgba(255, 240, 214, 0.12); color: var(--on-night); }
+.subscribe-picker .picker-body {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem;
+  margin-top: 0.5rem; padding: 0.45rem; border-radius: 22px;
+  background: rgba(30, 26, 22, 0.72); backdrop-filter: blur(12px);
+  width: fit-content; max-width: 100%;
+}
+.subscribe-picker select, .subscribe-picker .text-btn, .subscribe-picker .picker-body a {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 0 0.9rem;
+  border: 0; border-radius: 999px; font: inherit; font-size: 0.82rem; font-weight: 600;
+  color: var(--on-night); background: rgba(255, 240, 214, 0.08); text-decoration: none; cursor: pointer;
+}
+.subscribe-picker select { appearance: none; -webkit-appearance: none; padding-right: 2rem; max-width: 100%;
+  background-image: linear-gradient(45deg, transparent 50%, #e8cf9c 50%), linear-gradient(135deg, #e8cf9c 50%, transparent 50%);
+  background-position: calc(100% - 1.05rem) 50%, calc(100% - 0.75rem) 50%; background-size: 5px 5px; background-repeat: no-repeat; }
+.subscribe-picker select option { color: #17130e; background: #f3ece0; }
+.subscribe-picker select:hover, .subscribe-picker .text-btn:hover, .subscribe-picker .picker-body a:hover { background-color: rgba(255, 240, 214, 0.16); }
+.subscribe-picker #sub-webcal { background: var(--champagne); color: #19140d; }
 .updated { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.84rem; color: var(--on-night-muted); }
 .updated::before {
   content: ""; width: 8px; height: 8px; border-radius: 50%;
@@ -646,6 +675,10 @@ body.is-locked { overflow: hidden; }
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   transition: transform 0.15s ease, filter 0.15s ease;
 }
+.day-item[data-type="event"], .day-item[data-type="keynote"] { background: var(--badge-upcoming); }
+.day-item[data-type="deprecation"] { background: var(--badge-rumor); }
+.day-item[data-type="paper"], .day-item[data-type="benchmark"], .day-item[data-type="price"] { background: #e4ded4; }
+.day-item[data-type="weights"] { background: #f1e2c2; }
 .day-item:hover { filter: brightness(1.05); transform: translateY(-1px); }
 .day-item.is-span { background: var(--badge-upcoming); border-radius: 4px; }
 .day-item.is-span.is-span-start { border-radius: 10px 4px 4px 10px; }
@@ -747,6 +780,8 @@ body.is-locked { overflow: hidden; }
 .site-footer p { margin: 0 0 0.6rem; max-width: 36rem; }
 .site-footer p:first-child { grid-column: 1 / -1; font-family: var(--accent-serif); font-style: italic; font-size: 1.5rem; line-height: 1.35; color: #eadfcd; max-width: 46rem; margin-bottom: 1.2rem; }
 :lang(zh-Hans) .site-footer p:first-child, :lang(zh-Hant) .site-footer p:first-child, :lang(ja) .site-footer p:first-child, :lang(ko) .site-footer p:first-child { font-style: normal; font-family: var(--text); font-size: 1.15rem; }
+.site-footer a { display: inline-flex; align-items: center; min-height: 40px; color: var(--champagne); font-weight: 600; text-decoration: none; }
+.site-footer a:hover { text-decoration: underline; }
 .site-footer p:last-child { grid-column: 1 / -1; margin-top: 1.2rem; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--champagne); }
 
 /* ——— Responsive ——— */

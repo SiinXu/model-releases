@@ -6,8 +6,22 @@ METHOD:PUBLISH
 X-WR-CALNAME:Model Release Calendar — deepseek
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
+UID:hf-deepseek-v4-1-flash-1017@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:DeepSeek-V4.1-Flash-1017 (open weights) (deepseek)
+DESCRIPTION:DeepSeek listed DeepSeek-V4.1-Flash-1017 on Hugging Face on 17 
+ October 2026 as an official open-weights image-text checkpoint under deeps
+ eek-ai.\nSource: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-10
+ 17
+URL:https://models.incidental.site/en/e/hf-deepseek-v4-1-flash-1017.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:deepseek-v4-1-flash@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:DeepSeek-V4.1-Flash (deepseek)

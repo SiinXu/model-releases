@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
-import { buildIcs, todayYMD, CAL_NAMES } from "../src/feeds.mjs";
+import { buildIcs, buildRss, buildJsonFeed, todayYMD, CAL_NAMES, TYPE_KEYS, ENTRY_TYPES } from "../src/feeds.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 // Shared observatory art (same file runs in the browser as /assets/art.js).
@@ -59,6 +59,9 @@ function t(lang, key, vars) {
 }
 function labName(lang, id) {
   return locales[lang]?.labs?.[id] || id;
+}
+function typeLabelOf(lang, typ) {
+  return t(lang, TYPE_KEYS[typ] || "typeModel");
 }
 function summaryOf(e, lang) {
   return e.summary?.[lang] || e.summary?.en || "";
@@ -159,12 +162,29 @@ function tools(lang, depth) {
 
 function subscribeRow(lang, depth) {
   const prefix = assetPrefix(depth);
+  const labs = [...new Set(entries.map((e) => e.lab))];
+  const labOpts = [`<option value="">${esc(t(lang, "allLabsFeed"))}</option>`]
+    .concat(labs.map((id) => `<option value="${esc(id)}">${esc(labName(lang, id))}</option>`))
+    .join("");
   return `<div class="sub-row">
   <div class="subscribe">
     <a href="${prefix}calendar.ics?lang=${lang}">${esc(t(lang, "subscribeIcs"))}</a>
     <a href="${prefix}feed.xml">${esc(t(lang, "subscribeRss"))}</a>
     <a href="${prefix}feed.json">${esc(t(lang, "subscribeJson"))}</a>
   </div>
+  <details class="subscribe-picker" id="subscribe-picker" data-origin="${esc(SITE)}" data-lang="${esc(lang)}">
+    <summary>${esc(t(lang, "labFeed"))}</summary>
+    <div class="picker-body">
+      <label>
+        <span class="visually-hidden">${esc(t(lang, "filterLab"))}</span>
+        <select id="sub-lab" name="lab">${labOpts}</select>
+      </label>
+      <a id="sub-webcal" href="webcal://models.incidental.site/calendar.ics?lang=${esc(lang)}">${esc(t(lang, "subscribeWebcal"))}</a>
+      <button type="button" class="text-btn" id="sub-copy-ics" data-copy="ics">${esc(t(lang, "copyIcs"))}</button>
+      <a id="sub-rss" href="${esc(SITE)}/feed.xml?lang=${esc(lang)}">${esc(t(lang, "subscribeRss"))}</a>
+      <button type="button" class="text-btn" id="sub-copy-rss" data-copy="rss">${esc(t(lang, "copyRss"))}</button>
+    </div>
+  </details>
   <time class="updated" id="updated-at" data-iso="${esc(data.updatedAt)}">${esc(t(lang, "updatedOn"))}: ${esc(data.updatedAt)}</time>
 </div>`;
 }
@@ -183,6 +203,12 @@ function chips(lang) {
       <button type="button" class="tab" data-filter="type" data-value="all" aria-pressed="true">${esc(t(lang, "all"))}</button>
       <button type="button" class="tab" data-filter="type" data-value="model" aria-pressed="false">${esc(t(lang, "typeModel"))}</button>
       <button type="button" class="tab" data-filter="type" data-value="event" aria-pressed="false">${esc(t(lang, "typeEvent"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="benchmark" aria-pressed="false">${esc(t(lang, "typeBenchmark"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="weights" aria-pressed="false">${esc(t(lang, "typeWeights"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="deprecation" aria-pressed="false">${esc(t(lang, "typeDeprecation"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="keynote" aria-pressed="false">${esc(t(lang, "typeKeynote"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="paper" aria-pressed="false">${esc(t(lang, "typePaper"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="price" aria-pressed="false">${esc(t(lang, "typePrice"))}</button>
     </div>
   </div>
   <div class="tab-row"><span class="tab-label">${esc(t(lang, "filterStatus"))}</span>
@@ -226,12 +252,12 @@ function cardHtml(e, lang, size = "sm") {
   const mon = (locales[lang].months?.[m - 1] || m) + " " + y;
   const statusLabel =
     e.status === "released" ? t(lang, "statusReleased") : e.status === "upcoming" ? t(lang, "statusUpcoming") : t(lang, "statusRumor");
-  const typeLabel = e.type === "event" ? t(lang, "typeEvent") : t(lang, "typeModel");
+  const typeLabel = typeLabelOf(lang, e.type);
   const summary = size === "sm" ? "" : `<p>${esc(summaryOf(e, lang))}</p>`;
   const when = e.undated
     ? `<div class="when is-undated"><span class="mon">${esc(t(lang, "noOfficialDate"))}</span><span class="mon">${esc(t(lang, "announcedOn", { date: mon }))}</span></div>`
     : `<div class="when"><span class="num">${d}</span><span class="mon">${esc(mon)}</span></div>`;
-  return `<article class="tile tile-${size}${toneClass(e, size)} card" data-id="${esc(e.id)}">
+  return `<article class="tile tile-${size}${toneClass(e, size)} card" data-id="${esc(e.id)}" data-type="${esc(e.type)}">
   <a class="card-link" href="./e/${esc(e.id)}.html" data-id="${esc(e.id)}"><span class="visually-hidden">${esc(e.name)}</span></a>
   <div class="tile-art">${markSvg(e.id, e.status, e.type)}</div>
   <div class="tile-body">
@@ -349,6 +375,8 @@ function footer(lang) {
     <p>${esc(t(lang, "footerDisclaimer"))}</p>
     <p>${esc(t(lang, "footerUpdate"))}</p>
     <p>${esc(t(lang, "footerSources"))}</p>
+    <p><a href="https://usage.incidental.site/">${esc(t(lang, "linkUsage"))}</a>
+       · <a href="https://apiprice.incidental.site/">${esc(t(lang, "linkApiPrice"))}</a></p>
     <p>${esc(t(lang, "byline"))} · ${esc(t(lang, "owner"))}</p>
   </div>
 </footer>`;
@@ -512,7 +540,7 @@ function entryPage(e, lang) {
   const mon = (locales[lang].months?.[m - 1] || m) + " " + y;
   const statusLabel =
     e.status === "released" ? t(lang, "statusReleased") : e.status === "upcoming" ? t(lang, "statusUpcoming") : t(lang, "statusRumor");
-  const typeLabel = e.type === "event" ? t(lang, "typeEvent") : t(lang, "typeModel");
+  const typeLabel = typeLabelOf(lang, e.type);
   const loc = locOf(e, lang);
   let reviews = "";
   if (e.type === "model") {
@@ -564,61 +592,15 @@ ${footer(lang)}`;
   });
 }
 
-// ICS / RSS (buildIcs imported from src/feeds.mjs)
-
-function buildRss() {
-  const items = entries
-    .map((e) => {
-      return `    <item>
-      <title>${esc(e.name)}</title>
-      <link>${esc(e.source?.url || "")}</link>
-      <guid isPermaLink="false">${esc(e.id)}</guid>
-      <pubDate>${new Date(e.date + "T12:00:00Z").toUTCString()}</pubDate>
-      <description>${esc(e.summary?.en || "")}</description>
-    </item>`;
-    })
-    .join("\n");
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-  <channel>
-    <title>Model Release Calendar</title>
-    <link>https://models.incidental.site/</link>
-    <description>Confirmed AI model releases and developer conferences, with original sources.</description>
-    <lastBuildDate>${new Date(data.updatedAt).toUTCString()}</lastBuildDate>
-    <language>en</language>
-${items}
-  </channel>
-</rss>
-`;
-}
-
-function buildJsonFeed() {
-  return JSON.stringify(
-    {
-      version: "https://jsonfeed.org/version/1.1",
-      title: "Model Release Calendar",
-      home_page_url: SITE + "/",
-      feed_url: SITE + "/feed.json",
-      description: "Confirmed AI model releases and developer conferences, with original sources.",
-      items: entries.map((e) => ({
-        id: e.id,
-        url: e.source?.url,
-        title: e.name,
-        content_text: e.summary?.en || "",
-        date_published: e.date,
-        authors: [{ name: e.lab }],
-        tags: [e.type, e.status, e.lab],
-      })),
-    },
-    null,
-    2
-  );
-}
+// ICS / RSS / JSON feed builders imported from src/feeds.mjs
 
 // build
 rmrf(publicDir);
 mkdir(path.join(publicDir, "assets"));
 mkdir(path.join(publicDir, "calendars"));
+mkdir(path.join(publicDir, "calendar"));
+mkdir(path.join(publicDir, "feed"));
+mkdir(path.join(publicDir, "feeds"));
 mkdir(path.join(publicDir, "data"));
 fs.copyFileSync(path.join(root, "src/styles.css"), path.join(publicDir, "assets/styles.css"));
 fs.copyFileSync(path.join(root, "src/app.js"), path.join(publicDir, "assets/app.js"));
@@ -724,8 +706,13 @@ for (const [lab, list] of Object.entries(byLab)) {
   write(path.join(publicDir, "calendars", lab + ".ics"), buildIcs({ ...data, entries: list }, CAL_NAMES.en + " — " + lab, { lang: "en" }));
   write(path.join(publicDir, "calendar", lab + ".ics"), buildIcs({ ...data, entries: list }, CAL_NAMES.en + " — " + lab, { lang: "en" }));
 }
-write(path.join(publicDir, "feed.xml"), buildRss());
-write(path.join(publicDir, "feed.json"), buildJsonFeed());
+write(path.join(publicDir, "feed.xml"), buildRss({ ...data, entries }, SITE, { lang: "en" }));
+write(path.join(publicDir, "feed.json"), buildJsonFeed({ ...data, entries }, SITE));
+for (const [lab, list] of Object.entries(byLab)) {
+  const rss = buildRss({ ...data, entries: list }, SITE, { lang: "en", lab });
+  write(path.join(publicDir, "feed", lab + ".xml"), rss);
+  write(path.join(publicDir, "feeds", lab + ".xml"), rss);
+}
 
 const sitemapUrls = [SITE + "/"];
 for (const lang of LANGS) {

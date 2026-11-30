@@ -42,7 +42,10 @@
     });
   }
   function tone(status, type) {
-    if (type === "event") return { a: C.silver, hi: C.silverHi, b: C.champagne };
+    if (type === "event" || type === "keynote") return { a: C.silver, hi: C.silverHi, b: C.champagne };
+    if (type === "deprecation") return { a: C.rose, hi: C.roseHi, b: C.silver };
+    if (type === "paper" || type === "price") return { a: C.silver, hi: C.silverHi, b: C.rose };
+    if (type === "weights" || type === "benchmark") return { a: C.champagne, hi: C.champagneHi, b: C.silver };
     if (status === "upcoming") return { a: C.silver, hi: C.silverHi, b: C.champagne };
     if (status === "rumor") return { a: C.rose, hi: C.roseHi, b: C.ember };
     return { a: C.champagne, hi: C.champagneHi, b: C.rose };
@@ -93,6 +96,68 @@
       s += '<circle cx="' + f(px + Math.cos(mo) * pr * 2.6) + '" cy="' + f(py + Math.sin(mo) * pr * 1.4) + '" r="4" fill="' + C.champagne + '"/>';
       return s + "</svg>";
     }
+    var gx, gy, ii;
+    if (type === "keynote") {
+      // stage spotlight falling on a small lit disc
+      gx = 70 + r() * 60;
+      s += '<path d="M' + f(gx - 6) + ' -10L' + f(gx + 6) + ' -10L' + f(gx + 46) + ' 128L' + f(gx - 46) + ' 128Z" fill="url(#' + k + 'n)" opacity=".9"/>';
+      s += '<ellipse cx="' + f(gx) + '" cy="128" rx="48" ry="9" fill="' + p.hi + '" opacity=".28"/>';
+      s += '<ellipse cx="' + f(gx) + '" cy="128" rx="22" ry="4" fill="' + p.hi + '" opacity=".7"/>';
+      s += '<circle cx="' + f(gx) + '" cy="96" r="12" fill="url(#' + k + 'p)"/>';
+      return s + "</svg>";
+    }
+    if (type === "deprecation") {
+      // eclipse: dark disc with a corona, a model going dark
+      gx = 100 + (r() - 0.5) * 50; gy = 80 + (r() - 0.5) * 24;
+      s += '<circle cx="' + f(gx) + '" cy="' + f(gy) + '" r="54" fill="url(#' + k + 'g)"/>';
+      s += '<circle cx="' + f(gx) + '" cy="' + f(gy) + '" r="25" fill="none" stroke="' + p.hi + '" stroke-width="2.2" stroke-opacity=".85"/>';
+      s += '<circle cx="' + f(gx + 3) + '" cy="' + f(gy - 2) + '" r="24" fill="#120f0d"/>';
+      s += spikes(gx - 20, gy + 14, 2, p.hi, 0.7);
+      return s + "</svg>";
+    }
+    if (type === "paper") {
+      // comet: a bright head with a long tail
+      gx = 120 + r() * 40; gy = 40 + r() * 40;
+      var tl = 110 + r() * 40, ta = Math.PI * (0.82 + r() * 0.16);
+      var tx = gx + Math.cos(ta) * tl, ty = gy - Math.sin(ta) * tl * -0.55;
+      s += '<path d="M' + f(gx) + " " + f(gy - 6) + "L" + f(tx) + " " + f(ty - 16) + "L" + f(tx) + " " + f(ty + 16) + "L" + f(gx) + " " + f(gy + 6) + 'Z" fill="url(#' + k + 'n)"/>';
+      s += '<path d="M' + f(gx) + " " + f(gy - 2) + "L" + f(tx) + " " + f(ty) + "L" + f(gx) + " " + f(gy + 2) + 'Z" fill="' + p.hi + '" opacity=".55"/>';
+      s += '<circle cx="' + f(gx) + '" cy="' + f(gy) + '" r="22" fill="url(#' + k + 'g)"/><circle cx="' + f(gx) + '" cy="' + f(gy) + '" r="4" fill="#fffaf0"/>';
+      return s + "</svg>";
+    }
+    if (type === "benchmark") {
+      // light curve: stars climbing an arc, the brightest at the top
+      var steps = 6, base = 128, path = "";
+      for (ii = 0; ii < steps; ii++) {
+        var bx = 30 + ii * 28, by = base - Math.pow(ii / (steps - 1), 1.6) * 88 - r() * 6;
+        path += (ii ? "L" : "M") + f(bx) + " " + f(by);
+        if (ii < steps - 1) s += '<circle cx="' + f(bx) + '" cy="' + f(by) + '" r="' + f(1.6 + ii * 0.35) + '" fill="' + p.hi + '"/>';
+        else { s += '<circle cx="' + f(bx) + '" cy="' + f(by) + '" r="30" fill="url(#' + k + 'g)"/>' + spikes(bx, by, 4, p.hi, 0.9) + '<circle cx="' + f(bx) + '" cy="' + f(by) + '" r="4" fill="#fffaf0"/>'; }
+      }
+      s = s.replace("</defs>", "</defs>");
+      s += '<path d="' + path + '" fill="none" stroke="' + p.hi + '" stroke-opacity=".4" stroke-width="1" stroke-dasharray="3 4"/>';
+      return s + "</svg>";
+    }
+    if (type === "price") {
+      // binary pair on a shared orbit
+      gx = 100 + (r() - 0.5) * 40; gy = 80;
+      s += '<ellipse cx="' + f(gx) + '" cy="' + f(gy) + '" rx="46" ry="16" fill="none" stroke="' + p.hi + '" stroke-opacity=".45" stroke-width="1.2" transform="rotate(-14 ' + f(gx) + " " + gy + ')"/>';
+      s += '<circle cx="' + f(gx - 44) + '" cy="' + f(gy + 10) + '" r="20" fill="url(#' + k + 'g)"/><circle cx="' + f(gx - 44) + '" cy="' + f(gy + 10) + '" r="4.5" fill="#fffaf0"/>';
+      s += '<circle cx="' + f(gx + 44) + '" cy="' + f(gy - 10) + '" r="14" fill="url(#' + k + 'g)" opacity=".8"/><circle cx="' + f(gx + 44) + '" cy="' + f(gy - 10) + '" r="3" fill="' + C.champagne + '"/>';
+      return s + "</svg>";
+    }
+    if (type === "weights") {
+      // open cluster: a loose swarm of young stars
+      gx = 100 + (r() - 0.5) * 40; gy = 80 + (r() - 0.5) * 20;
+      s += '<circle cx="' + f(gx) + '" cy="' + f(gy) + '" r="60" fill="url(#' + k + 'g)" opacity=".35"/>';
+      for (ii = 0; ii < 22; ii++) {
+        var ca = r() * Math.PI * 2, cr2 = Math.pow(r(), 0.7) * 46;
+        var sx = gx + Math.cos(ca) * cr2 * 1.2, sy = gy + Math.sin(ca) * cr2 * 0.85, sr = 0.9 + r() * 2;
+        s += '<circle cx="' + f(sx) + '" cy="' + f(sy) + '" r="' + f(sr) + '" fill="' + (r() < 0.6 ? p.hi : "#fffaf0") + '"/>';
+        if (sr > 2.4) s += '<circle cx="' + f(sx) + '" cy="' + f(sy) + '" r="' + f(sr * 4) + '" fill="url(#' + k + 'g)" opacity=".6"/>';
+      }
+      return s + "</svg>";
+    }
     var n = 5 + Math.floor(r() * 3);
     var pts = [];
     var cx = 100, cy = 80;
@@ -138,14 +203,17 @@
     var r = rng(hashId("observatory"));
     var k = "sky" + (uid++);
     var labs = [];
-    (entries || []).forEach(function (e) { if (e.type !== "event" && labs.indexOf(e.lab) < 0) labs.push(e.lab); });
+    function onSky(e) { return e && (e.type === "model" || e.type === "event" || e.type === "keynote" || e.type === "weights" || !e.type); }
+    function isEventish(e) { return e.type === "event" || e.type === "keynote"; }
+    entries = (entries || []).filter(onSky);
+    entries.forEach(function (e) { if (!isEventish(e) && labs.indexOf(e.lab) < 0) labs.push(e.lab); });
     labs.sort();
     function pos(e) {
       var days = ymdToDays(e.date) - T;
       if (days < -182 || days > 182) return null;
       var a = (days / 365) * Math.PI * 2 - Math.PI / 2;
       var band;
-      if (e.type === "event") band = 104;
+      if (isEventish(e)) band = 104;
       else {
         var li = labs.indexOf(e.lab);
         band = 140 + (labs.length > 1 ? (li / (labs.length - 1)) : 0.5) * 118;
@@ -210,7 +278,7 @@
     // constellations: same-lab released models in date order
     var byLab = {};
     (entries || []).forEach(function (e) {
-      if (e.type === "event" || e.undated || e.status !== "released") return;
+      if (isEventish(e) || e.type === "weights" || e.undated || e.status !== "released") return;
       var p = pos(e);
       if (!p) return;
       (byLab[e.lab] = byLab[e.lab] || []).push({ e: e, p: p });
@@ -229,7 +297,9 @@
       var p = pos(e);
       if (!p) return;
       var x = f(p.x), y = f(p.y);
-      if (e.type === "event") {
+      if (e.type === "weights") {
+        stars += '<circle cx="' + x + '" cy="' + y + '" r="9" fill="url(#' + k + 'glow)" opacity=".45"/><circle cx="' + f(p.x - 2) + '" cy="' + f(p.y + 1) + '" r="1.2" fill="#fffaf0"/><circle cx="' + f(p.x + 2) + '" cy="' + f(p.y - 1.5) + '" r="1.2" fill="#fffaf0"/><circle cx="' + f(p.x + 1) + '" cy="' + f(p.y + 2.5) + '" r="1" fill="#fffaf0"/>';
+      } else if (isEventish(e)) {
         stars += '<circle cx="' + x + '" cy="' + y + '" r="16" fill="url(#' + k + 'sglow)" opacity=".5"/>' +
           '<circle cx="' + x + '" cy="' + y + '" r="5.5" fill="' + C.silver + '"/>' +
           '<ellipse cx="' + x + '" cy="' + y + '" rx="11" ry="3.4" fill="none" stroke="' + C.champagne + '" stroke-width="1.3" transform="rotate(-20 ' + x + " " + y + ')"/>';
