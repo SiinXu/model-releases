@@ -346,7 +346,7 @@ function pickNextConference(list, today) {
 }
 function pickNextUp(list, today) {
   return [...(list || [])]
-    .filter((e) => isNotYetStarted(e, today))
+    .filter((e) => e && e.type === "model" && e.status === "upcoming" && e.date && !e.undated && e.date >= today)
     .sort(byStartDate)[0] || null;
 }
 function formatLongDate(lang, dateStr) {

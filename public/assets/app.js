@@ -131,7 +131,9 @@
     return (list || []).filter((e) => e && e.type === "event" && isNotYetStarted(e, today)).sort(byStartDate)[0] || null;
   }
   function pickNextUp(list, today) {
-    return (list || []).filter((e) => isNotYetStarted(e, today)).sort(byStartDate)[0] || null;
+    return (list || [])
+      .filter((e) => e && e.type === "model" && e.status === "upcoming" && e.date && !e.undated && e.date >= today)
+      .sort(byStartDate)[0] || null;
   }
   function countdownLabel(e) {
     if (!e || !e.date) return "";
