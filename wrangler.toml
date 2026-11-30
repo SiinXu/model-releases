@@ -33,4 +33,4 @@ class_name = "ReleaseSnapshot"
 
 [[migrations]]
 tag = "v1"
-new_classes = ["ReleaseSnapshot"]
+new_sqlite_classes = ["ReleaseSnapshot"]
