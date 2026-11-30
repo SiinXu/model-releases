@@ -94,10 +94,10 @@
     const el = $("#hero-date");
     if (!el) return;
     const now = new Date();
-    const months = S.months || [];
-    el.innerHTML =
-      '<span class="d">' + pad(now.getDate()) + "</span>" +
-      '<span class="my">' + (months[now.getMonth()] || "") + " " + now.getFullYear() + "</span>";
+    const day = el.querySelector(".hv-day");
+    const meta = el.querySelector(".hv-meta");
+    if (day) day.textContent = pad(now.getDate());
+    if (meta) meta.textContent = pad(now.getMonth() + 1) + " / " + now.getFullYear();
   }
 
   /* State from URL */
@@ -148,6 +148,67 @@
     return loc[lang] || loc.en || "";
   }
 
+
+  function hashId(str) {
+    let h = 2166136261;
+    for (let i = 0; i < String(str).length; i++) {
+      h ^= String(str).charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+  function markSvg(id, status) {
+    const pal = {
+      released: { bg: "#171614", a: "#e10600", b: "#efe8df", c: "#2a2724", d: "#f6f5f3" },
+      upcoming: { bg: "#e10600", a: "#171614", b: "#efe8df", c: "#9b0700", d: "#fff" },
+      rumor: { bg: "#2a2724", a: "#e10600", b: "#efe8df", c: "#171614", d: "#f6f5f3" },
+    };
+    const h = hashId(id);
+    const p = pal[status] || pal.released;
+    const v = h % 6;
+    const fid = "g" + (h % 9973);
+    const rot = (h % 24) - 12;
+    let inner = "";
+    if (v === 0) inner = '<circle cx="70" cy="80" r="70" fill="' + p.a + '"/><circle cx="130" cy="50" r="42" fill="' + p.b + '"/><circle cx="40" cy="30" r="18" fill="' + p.c + '"/>';
+    else if (v === 1) {
+      const widths = [18, 32, 12, 44, 22, 14, 28];
+      let x = 0;
+      inner = widths.map(function (w, i) {
+        const fill = i % 3 === 0 ? p.a : i % 3 === 1 ? p.b : p.c;
+        const bar = '<rect x="' + x + '" y="' + ((h >> i) % 40) + '" width="' + w + '" height="' + (120 - ((h >> i) % 40)) + '" fill="' + fill + '"/>';
+        x += w + 8;
+        return bar;
+      }).join("");
+    } else if (v === 2) inner = '<rect x="-20" y="20" width="140" height="140" rx="70" fill="' + p.a + '" transform="rotate(' + rot + ' 50 90)"/><circle cx="130" cy="30" r="36" fill="' + p.b + '"/>';
+    else if (v === 3) inner = '<path d="M0 0h200L80 160H0z" fill="' + p.a + '"/><path d="M200 0v160H70z" fill="' + p.c + '"/><circle cx="100" cy="70" r="28" fill="' + p.b + '"/>';
+    else if (v === 4) inner = '<circle cx="80" cy="80" r="68" fill="none" stroke="' + p.a + '" stroke-width="16"/><circle cx="80" cy="80" r="42" fill="none" stroke="' + p.b + '" stroke-width="10"/><circle cx="80" cy="80" r="14" fill="' + p.a + '"/>';
+    else inner = '<rect x="8" y="18" width="70" height="90" rx="16" fill="' + p.a + '"/><rect x="50" y="48" width="90" height="80" rx="16" fill="' + p.b + '"/><rect x="100" y="8" width="50" height="50" rx="12" fill="' + p.c + '"/>';
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><filter id="' + fid + '"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="4"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.55"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter></defs><rect width="200" height="160" fill="' + p.bg + '"/><g filter="url(#' + fid + ')">' + inner + "</g></svg>";
+  }
+  function toneClass(e, size) {
+    if (e.status === "upcoming" && (size === "xl" || size === "lg")) return " is-dark";
+    if (e.status === "upcoming" && size === "md") return " is-red";
+    if (size === "lg" && e.status === "released") return " is-cream";
+    return "";
+  }
+  function assignSizes(items) {
+    return items.map(function (e, i) {
+      if (items.length === 1) return { e: e, size: "lg" };
+      if (i === 0) return { e: e, size: "lg" };
+      if (i === 1) return { e: e, size: "md" };
+      if (i % 7 === 0) return { e: e, size: "md" };
+      return { e: e, size: "sm" };
+    });
+  }
+  function pickFeatured(list) {
+    const upcoming = list.filter((e) => e.status === "upcoming").sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+    const released = list.filter((e) => e.status === "released").sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+    const up = upcoming.slice(0, 3);
+    const rel = released.slice(0, 4);
+    const ids = new Set(up.concat(rel).map((e) => e.id));
+    return { up: up, rel: rel, ids: ids };
+  }
+
   function renderCards(list) {
     const root = $("#timeline");
     if (!root) return;
@@ -160,37 +221,53 @@
       return;
     }
     const months = S.months || [];
+    const st = readState();
+    const filteredOn = st.lab !== "all" || st.type !== "all" || st.status !== "all";
+    const feat = filteredOn ? { up: [], rel: [], ids: new Set() } : pickFeatured(list);
+    const rest = list.filter((e) => !feat.ids.has(e.id));
     const groups = [];
-    for (const e of list) {
+    for (const e of rest) {
       const { y, m } = parseYMD(e.date);
       const key = y + "-" + pad(m);
       if (!groups.length || groups[groups.length - 1].key !== key) {
-        groups.push({ key, y, m, items: [] });
+        groups.push({ key: key, y: y, m: m, items: [] });
       }
       groups[groups.length - 1].items.push(e);
     }
-    root.innerHTML = groups.map((g) => {
-      const title = (months[g.m - 1] || g.m) + " " + g.y;
+    let html = "";
+    if (feat.up.length) {
+      html += '<section class="spotlight" id="spotlight-upcoming"><h2 class="section-kicker">' + escapeHtml(t("featuredUpcoming")) + '</h2><div class="bento">' +
+        feat.up.map((e, i) => cardHtml(e, ["xl", "lg", "md"][i] || "sm")).join("") + "</div></section>";
+    }
+    if (feat.rel.length) {
+      html += '<section class="spotlight" id="spotlight-released"><h2 class="section-kicker">' + escapeHtml(t("featuredReleased")) + '</h2><div class="bento">' +
+        feat.rel.map((e, i) => cardHtml(e, ["lg", "md", "half", "half"][i] || "sm")).join("") + "</div></section>";
+    }
+    if (groups.length) html += '<h2 class="section-kicker" id="full-cal">' + escapeHtml(t("allReleases")) + "</h2>";
+    html += groups.map((g) => {
       return (
         '<section class="month-group" aria-labelledby="m-' + g.key + '">' +
-        "<h2 class=\"month-heading\" id=\"m-" + g.key + "\">" + escapeHtml(title) +
-        "<small>" + g.items.length + "</small></h2>" +
-        '<div class="stack">' + g.items.map(cardHtml).join("") + "</div></section>"
+        '<h2 class="month-heading" id="m-' + g.key + '"><span class="month-num">' + pad(g.m) + '</span><span class="month-name">' + escapeHtml(months[g.m - 1] || String(g.m)) + '</span><span class="month-year">' + g.y + "</span></h2>" +
+        '<div class="bento">' + assignSizes(g.items).map((x) => cardHtml(x.e, x.size)).join("") + "</div></section>"
       );
     }).join("");
+    root.innerHTML = html;
   }
 
-  function cardHtml(e) {
+  function cardHtml(e, size) {
+    size = size || "sm";
     const d = formatCardDate(e.date);
     const badge = "badge badge-" + e.status;
     const statusLabel = e.status === "released" ? t("statusReleased") : e.status === "upcoming" ? t("statusUpcoming") : t("statusRumor");
     const typeLabel = e.type === "event" ? t("typeEvent") : t("typeModel");
+    const summary = size === "sm" ? "" : "<p>" + escapeHtml(summaryOf(e)) + "</p>";
     return (
-      '<article class="card" data-id="' + escapeAttr(e.id) + '">' +
+      '<article class="tile tile-' + size + toneClass(e, size) + ' card" data-id="' + escapeAttr(e.id) + '">' +
       '<a class="card-link" href="' + entryHref(e.id) + '" data-id="' + escapeAttr(e.id) + '"><span class="visually-hidden">' + escapeHtml(e.name) + "</span></a>" +
-      '<div class="card-body"><div class="when"><span class="num">' + escapeHtml(d.num) + '</span><span class="mon">' + escapeHtml(d.mon) + "</span></div>" +
-      '<div class="card-main"><div class="meta"><span>' + escapeHtml(labName(e.lab)) + "</span><span>" + escapeHtml(typeLabel) + '</span><span class="' + badge + '">' + escapeHtml(statusLabel) + "</span></div>" +
-      "<h3>" + escapeHtml(e.name) + "</h3><p>" + escapeHtml(summaryOf(e)) + "</p></div></div></article>"
+      '<div class="tile-art">' + markSvg(e.id, e.status) + "</div>" +
+      '<div class="tile-body"><div class="when"><span class="num">' + escapeHtml(d.num) + '</span><span class="mon">' + escapeHtml(d.mon) + "</span></div>" +
+      '<div class="meta"><span>' + escapeHtml(labName(e.lab)) + "</span><span>" + escapeHtml(typeLabel) + '</span><span class="' + badge + '">' + escapeHtml(statusLabel) + "</span></div>" +
+      "<h3>" + escapeHtml(e.name) + "</h3>" + summary + "</div></article>"
     );
   }
 
@@ -249,30 +326,32 @@
     html += '<button type="button" class="tool-btn" id="month-prev" aria-label="' + escapeAttr(t("monthPrev")) + '">‹</button>';
     html += "<h2>" + escapeHtml((months[m - 1] || m) + " " + y) + "</h2>";
     html += '<button type="button" class="tool-btn" id="month-next" aria-label="' + escapeAttr(t("monthNext")) + '">›</button>';
-    html += "</div><table class=\"cal\"><thead><tr>";
-    for (const w of weekdays) html += "<th>" + escapeHtml(w) + "</th>";
-    html += "</tr></thead><tbody>";
+    html += '</div><div class="month-board">';
+    for (const w of weekdays) html += '<div class="dow">' + escapeHtml(w) + "</div>";
 
     let day = 1 - start;
-    for (let r = 0; r < 6; r++) {
-      html += "<tr>";
-      for (let c = 0; c < 7; c++, day++) {
-        const inMonth = day >= 1 && day <= lastDay;
-        const isToday = inMonth && y === tY && m === tM && day === tD;
-        html += '<td class="' + (inMonth ? "" : "is-out") + (isToday ? " is-today" : "") + '">';
-        if (inMonth) {
-          html += '<div class="day-num">' + day + "</div>";
-          const items = byDay.get(day) || [];
-          for (const e of items) {
-            html += '<button type="button" class="day-item" data-id="' + escapeAttr(e.id) + '">' + escapeHtml(e.name) + "</button>";
-          }
+    for (let i = 0; i < 42; i++, day++) {
+      const inMonth = day >= 1 && day <= lastDay;
+      const isToday = inMonth && y === tY && m === tM && day === tD;
+      const items = inMonth ? (byDay.get(day) || []) : [];
+      let cls = "day-slot";
+      if (!inMonth) cls += " is-out";
+      if (isToday) cls += " is-today";
+      if (inMonth && !items.length) cls += " is-empty";
+      html += '<div class="' + cls + '">';
+      if (inMonth && items.length) {
+        html += '<div class="day-tile' + (isToday ? " is-today" : "") + '"><div class="day-num">' + day + "</div>";
+        for (const e of items) {
+          html += '<button type="button" class="day-item" data-id="' + escapeAttr(e.id) + '">' + escapeHtml(e.name) + "</button>";
         }
-        html += "</td>";
+        html += "</div>";
+      } else if (inMonth) {
+        html += '<div class="day-num">' + day + "</div>";
       }
-      html += "</tr>";
-      if (day > lastDay && r >= 3) break;
+      html += "</div>";
+      if (day > lastDay && i >= 27) break;
     }
-    html += "</tbody></table>";
+    html += "</div>";
     root.innerHTML = html;
     $("#month-prev")?.addEventListener("click", () => {
       const n = shiftMonth(y, m, -1);

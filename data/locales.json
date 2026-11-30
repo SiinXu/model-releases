@@ -97,7 +97,13 @@
     "updatedJustNow": "刚刚更新",
     "updatedMinutesAgo": "{n} 分钟前更新",
     "updatedHoursAgo": "{n} 小时前更新",
-    "updatedDaysAgo": "{n} 天前更新"
+    "updatedDaysAgo": "{n} 天前更新",
+    "featuredUpcoming": "即将到来",
+    "featuredReleased": "刚刚发布",
+    "allReleases": "完整日历",
+    "statReleased": "{n} 项已发布",
+    "statUpcoming": "{n} 项即将到来",
+    "statLabs": "{n} 家实验室"
   },
   "zh-Hant": {
     "siteTitle": "模型發布日曆",
@@ -197,7 +203,13 @@
     "updatedJustNow": "剛剛更新",
     "updatedMinutesAgo": "{n} 分鐘前更新",
     "updatedHoursAgo": "{n} 小時前更新",
-    "updatedDaysAgo": "{n} 天前更新"
+    "updatedDaysAgo": "{n} 天前更新",
+    "featuredUpcoming": "即將到來",
+    "featuredReleased": "剛剛發布",
+    "allReleases": "完整日曆",
+    "statReleased": "{n} 項已發布",
+    "statUpcoming": "{n} 項即將到來",
+    "statLabs": "{n} 家實驗室"
   },
   "en": {
     "siteTitle": "Model Release Calendar",
@@ -297,7 +309,13 @@
     "updatedJustNow": "Updated just now",
     "updatedMinutesAgo": "Updated {n} minutes ago",
     "updatedHoursAgo": "Updated {n} hours ago",
-    "updatedDaysAgo": "Updated {n} days ago"
+    "updatedDaysAgo": "Updated {n} days ago",
+    "featuredUpcoming": "On the horizon",
+    "featuredReleased": "Just released",
+    "allReleases": "The full calendar",
+    "statReleased": "{n} released",
+    "statUpcoming": "{n} upcoming",
+    "statLabs": "{n} labs"
   },
   "ja": {
     "siteTitle": "モデル公開カレンダー",
@@ -397,7 +415,13 @@
     "updatedJustNow": "たった今更新",
     "updatedMinutesAgo": "{n} 分前に更新",
     "updatedHoursAgo": "{n} 時間前に更新",
-    "updatedDaysAgo": "{n} 日前に更新"
+    "updatedDaysAgo": "{n} 日前に更新",
+    "featuredUpcoming": "これから",
+    "featuredReleased": "公開されたばかり",
+    "allReleases": "全カレンダー",
+    "statReleased": "{n} 件公開済み",
+    "statUpcoming": "{n} 件の予定",
+    "statLabs": "{n} の研究室"
   },
   "ko": {
     "siteTitle": "모델 출시 캘린더",
@@ -497,7 +521,13 @@
     "updatedJustNow": "방금 업데이트됨",
     "updatedMinutesAgo": "{n}분 전에 업데이트됨",
     "updatedHoursAgo": "{n}시간 전에 업데이트됨",
-    "updatedDaysAgo": "{n}일 전에 업데이트됨"
+    "updatedDaysAgo": "{n}일 전에 업데이트됨",
+    "featuredUpcoming": "곧 다가올 일정",
+    "featuredReleased": "방금 출시됨",
+    "allReleases": "전체 캘린더",
+    "statReleased": "출시 {n}건",
+    "statUpcoming": "예정 {n}건",
+    "statLabs": "연구소 {n}곳"
   },
   "es": {
     "siteTitle": "Calendario de lanzamientos de modelos",
@@ -597,7 +627,13 @@
     "updatedJustNow": "Actualizado ahora mismo",
     "updatedMinutesAgo": "Actualizado hace {n} minutos",
     "updatedHoursAgo": "Actualizado hace {n} horas",
-    "updatedDaysAgo": "Actualizado hace {n} días"
+    "updatedDaysAgo": "Actualizado hace {n} días",
+    "featuredUpcoming": "En el horizonte",
+    "featuredReleased": "Recién publicados",
+    "allReleases": "El calendario completo",
+    "statReleased": "{n} publicados",
+    "statUpcoming": "{n} próximos",
+    "statLabs": "{n} laboratorios"
   },
   "fr": {
     "siteTitle": "Calendrier des sorties de modèles",
@@ -697,7 +733,13 @@
     "updatedJustNow": "Mis à jour à l’instant",
     "updatedMinutesAgo": "Mis à jour il y a {n} minutes",
     "updatedHoursAgo": "Mis à jour il y a {n} heures",
-    "updatedDaysAgo": "Mis à jour il y a {n} jours"
+    "updatedDaysAgo": "Mis à jour il y a {n} jours",
+    "featuredUpcoming": "À l’horizon",
+    "featuredReleased": "Tout juste sortis",
+    "allReleases": "Le calendrier complet",
+    "statReleased": "{n} sorties",
+    "statUpcoming": "{n} à venir",
+    "statLabs": "{n} laboratoires"
   },
   "de": {
     "siteTitle": "Modell-Veröffentlichungskalender",
@@ -797,7 +839,13 @@
     "updatedJustNow": "Gerade aktualisiert",
     "updatedMinutesAgo": "Vor {n} Minuten aktualisiert",
     "updatedHoursAgo": "Vor {n} Stunden aktualisiert",
-    "updatedDaysAgo": "Vor {n} Tagen aktualisiert"
+    "updatedDaysAgo": "Vor {n} Tagen aktualisiert",
+    "featuredUpcoming": "Am Horizont",
+    "featuredReleased": "Gerade erschienen",
+    "allReleases": "Der gesamte Kalender",
+    "statReleased": "{n} veröffentlicht",
+    "statUpcoming": "{n} geplant",
+    "statLabs": "{n} Labore"
   },
   "pt": {
     "siteTitle": "Calendário de lançamentos de modelos",
@@ -897,7 +945,13 @@
     "updatedJustNow": "Atualizado agora mesmo",
     "updatedMinutesAgo": "Atualizado há {n} minutos",
     "updatedHoursAgo": "Atualizado há {n} horas",
-    "updatedDaysAgo": "Atualizado há {n} dias"
+    "updatedDaysAgo": "Atualizado há {n} dias",
+    "featuredUpcoming": "No horizonte",
+    "featuredReleased": "Acabaram de sair",
+    "allReleases": "O calendário completo",
+    "statReleased": "{n} lançados",
+    "statUpcoming": "{n} em breve",
+    "statLabs": "{n} laboratórios"
   },
   "ru": {
     "siteTitle": "Календарь релизов моделей",
@@ -997,6 +1051,12 @@
     "updatedJustNow": "Обновлено только что",
     "updatedMinutesAgo": "Обновлено {n} мин. назад",
     "updatedHoursAgo": "Обновлено {n} ч. назад",
-    "updatedDaysAgo": "Обновлено {n} дн. назад"
+    "updatedDaysAgo": "Обновлено {n} дн. назад",
+    "featuredUpcoming": "На горизонте",
+    "featuredReleased": "Только что вышли",
+    "allReleases": "Полный календарь",
+    "statReleased": "{n} выпущено",
+    "statUpcoming": "{n} ожидается",
+    "statLabs": "{n} лабораторий"
   }
 }

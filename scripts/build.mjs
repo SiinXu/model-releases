@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { markSvg, heroVisualHtml } from "../src/art.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const publicDir = path.join(root, "public");
@@ -73,20 +74,8 @@ const entries = [...(data.entries || [])].sort((a, b) =>
 
 // fonts
 function fontLinks(lang) {
-  const ibm =
-    '<link rel="preconnect" href="https://fonts.googleapis.com">\n' +
-    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
-    '<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">';
-  const cjk = {
-    "zh-Hans": "Noto+Sans+SC:wght@400;600;700",
-    "zh-Hant": "Noto+Sans+TC:wght@400;600;700",
-    ja: "Noto+Sans+JP:wght@400;600;700",
-    ko: "Noto+Sans+KR:wght@400;600;700",
-  };
-  if (cjk[lang]) {
-    return ibm + '\n<link href="https://fonts.googleapis.com/css2?family=' + cjk[lang] + '&display=swap" rel="stylesheet">';
-  }
-  return ibm;
+  // Self-hosted Inter Tight only. CJK falls back to system faces; non-CJK pages never load CJK fonts.
+  return "";
 }
 
 function assetPrefix(depth) {
@@ -151,67 +140,146 @@ function subscribeRow(lang, depth) {
 
 function chips(lang) {
   const labs = [...new Set(entries.map((e) => e.lab))];
-  const labChips = [`<button type="button" class="chip" data-filter="lab" data-value="all" aria-pressed="true">${esc(t(lang, "all"))}</button>`]
-    .concat(labs.map((id) => `<button type="button" class="chip" data-filter="lab" data-value="${esc(id)}" aria-pressed="false">${esc(labName(lang, id))}</button>`))
+  const labTabs = [`<button type="button" class="tab" data-filter="lab" data-value="all" aria-pressed="true">${esc(t(lang, "all"))}</button>`]
+    .concat(labs.map((id) => `<button type="button" class="tab" data-filter="lab" data-value="${esc(id)}" aria-pressed="false">${esc(labName(lang, id))}</button>`))
     .join("");
   return `<div class="controls">
-  <div class="control-row"><span class="control-label">${esc(t(lang, "filterLab"))}</span>${labChips}</div>
-  <div class="control-row"><span class="control-label">${esc(t(lang, "filterType"))}</span>
-    <button type="button" class="chip" data-filter="type" data-value="all" aria-pressed="true">${esc(t(lang, "all"))}</button>
-    <button type="button" class="chip" data-filter="type" data-value="model" aria-pressed="false">${esc(t(lang, "typeModel"))}</button>
-    <button type="button" class="chip" data-filter="type" data-value="event" aria-pressed="false">${esc(t(lang, "typeEvent"))}</button>
-    <span class="view-toggle">
-      <button type="button" class="chip" data-filter="view" data-value="timeline" aria-pressed="true">${esc(t(lang, "viewTimeline"))}</button>
-      <button type="button" class="chip" data-filter="view" data-value="month" aria-pressed="false">${esc(t(lang, "viewMonth"))}</button>
-    </span>
+  <div class="tab-row"><span class="tab-label">${esc(t(lang, "filterLab"))}</span>
+    <div class="tab-scroller" role="tablist" aria-label="${esc(t(lang, "filterLab"))}">${labTabs}</div>
   </div>
-  <div class="control-row"><span class="control-label">${esc(t(lang, "filterStatus"))}</span>
-    <button type="button" class="chip" data-filter="status" data-value="all" aria-pressed="true">${esc(t(lang, "all"))}</button>
-    <button type="button" class="chip" data-filter="status" data-value="released" aria-pressed="false">${esc(t(lang, "statusReleased"))}</button>
-    <button type="button" class="chip" data-filter="status" data-value="upcoming" aria-pressed="false">${esc(t(lang, "statusUpcoming"))}</button>
-    <button type="button" class="chip" data-filter="status" data-value="rumor" aria-pressed="false">${esc(t(lang, "statusRumor"))}</button>
+  <div class="tab-row"><span class="tab-label">${esc(t(lang, "filterType"))}</span>
+    <div class="tab-scroller">
+      <button type="button" class="tab" data-filter="type" data-value="all" aria-pressed="true">${esc(t(lang, "all"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="model" aria-pressed="false">${esc(t(lang, "typeModel"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="event" aria-pressed="false">${esc(t(lang, "typeEvent"))}</button>
+    </div>
   </div>
-  <p class="count-line" id="count-line">${esc(t(lang, "entriesCount", { n: entries.length }))}</p>
+  <div class="tab-row"><span class="tab-label">${esc(t(lang, "filterStatus"))}</span>
+    <div class="tab-scroller">
+      <button type="button" class="tab" data-filter="status" data-value="all" aria-pressed="true">${esc(t(lang, "all"))}</button>
+      <button type="button" class="tab" data-filter="status" data-value="released" aria-pressed="false">${esc(t(lang, "statusReleased"))}</button>
+      <button type="button" class="tab" data-filter="status" data-value="upcoming" aria-pressed="false">${esc(t(lang, "statusUpcoming"))}</button>
+      <button type="button" class="tab" data-filter="status" data-value="rumor" aria-pressed="false">${esc(t(lang, "statusRumor"))}</button>
+    </div>
+  </div>
+  <div class="count-bar">
+    <p class="count-line" id="count-line">${esc(t(lang, "entriesCount", { n: entries.length }))}</p>
+    <div class="tab-scroller" aria-label="${esc(t(lang, "viewTimeline"))}">
+      <button type="button" class="tab" data-filter="view" data-value="timeline" aria-pressed="true">${esc(t(lang, "viewTimeline"))}</button>
+      <button type="button" class="tab" data-filter="view" data-value="month" aria-pressed="false">${esc(t(lang, "viewMonth"))}</button>
+    </div>
+  </div>
 </div>`;
 }
 
-function cardHtml(e, lang) {
+
+function toneClass(e, size) {
+  if (e.status === "upcoming" && (size === "xl" || size === "lg")) return " is-dark";
+  if (e.status === "upcoming" && size === "md") return " is-red";
+  if (size === "lg" && e.status === "released") return " is-cream";
+  return "";
+}
+
+function assignSizes(items) {
+  return items.map((e, i) => {
+    if (items.length === 1) return { e, size: "lg" };
+    if (i === 0) return { e, size: "lg" };
+    if (i === 1) return { e, size: "md" };
+    if (i % 7 === 0) return { e, size: "md" };
+    return { e, size: "sm" };
+  });
+}
+
+function cardHtml(e, lang, size = "sm") {
   const { y, m, d } = parseYMD(e.date);
   const mon = (locales[lang].months?.[m - 1] || m) + " " + y;
   const statusLabel =
     e.status === "released" ? t(lang, "statusReleased") : e.status === "upcoming" ? t(lang, "statusUpcoming") : t(lang, "statusRumor");
   const typeLabel = e.type === "event" ? t(lang, "typeEvent") : t(lang, "typeModel");
-  return `<article class="card" data-id="${esc(e.id)}">
+  const summary = size === "sm" ? "" : `<p>${esc(summaryOf(e, lang))}</p>`;
+  return `<article class="tile tile-${size}${toneClass(e, size)} card" data-id="${esc(e.id)}">
   <a class="card-link" href="./e/${esc(e.id)}.html" data-id="${esc(e.id)}"><span class="visually-hidden">${esc(e.name)}</span></a>
-  <div class="card-body">
+  <div class="tile-art">${markSvg(e.id, e.status)}</div>
+  <div class="tile-body">
     <div class="when"><span class="num">${d}</span><span class="mon">${esc(mon)}</span></div>
-    <div class="card-main">
-      <div class="meta"><span>${esc(labName(lang, e.lab))}</span><span>${esc(typeLabel)}</span><span class="badge badge-${esc(e.status)}">${esc(statusLabel)}</span></div>
-      <h3>${esc(e.name)}</h3>
-      <p>${esc(summaryOf(e, lang))}</p>
-    </div>
+    <div class="meta"><span>${esc(labName(lang, e.lab))}</span><span>${esc(typeLabel)}</span><span class="badge badge-${esc(e.status)}">${esc(statusLabel)}</span></div>
+    <h3>${esc(e.name)}</h3>
+    ${summary}
   </div>
 </article>`;
 }
 
+function pickFeatured() {
+  const upcoming = entries.filter((e) => e.status === "upcoming").sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+  const released = entries.filter((e) => e.status === "released").sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  const up = upcoming.slice(0, 3);
+  const rel = released.slice(0, 4);
+  const ids = new Set([...up, ...rel].map((e) => e.id));
+  return { up, rel, ids };
+}
+
+function featuredHtml(lang) {
+  const { up, rel } = pickFeatured();
+  const upSizes = ["xl", "lg", "md"];
+  const relSizes = ["lg", "md", "half", "half"];
+  const upTiles = up.map((e, i) => cardHtml(e, lang, upSizes[i] || "sm")).join("");
+  const relTiles = rel.map((e, i) => cardHtml(e, lang, relSizes[i] || "sm")).join("");
+  return `<section class="spotlight" id="spotlight-upcoming">
+    <h2 class="section-kicker">${esc(t(lang, "featuredUpcoming"))}</h2>
+    <div class="bento">${upTiles}</div>
+  </section>
+  <section class="spotlight" id="spotlight-released">
+    <h2 class="section-kicker">${esc(t(lang, "featuredReleased"))}</h2>
+    <div class="bento">${relTiles}</div>
+  </section>`;
+}
+
+function statsHtml(lang) {
+  const released = entries.filter((e) => e.status === "released").length;
+  const upcoming = entries.filter((e) => e.status === "upcoming").length;
+  const labs = new Set(entries.map((e) => e.lab)).size;
+  const item = (n, label) => `<div class="stat"><b>${n}</b><span>${esc(label)}</span></div>`;
+  // labels already include the number via {n}, so show the number once as the figure
+  // and a short caption without duplicating awkwardly: use the translated caption as-is under the figure,
+  // but strip a leading "{n} " if present by passing n and letting the caption be the full phrase.
+  // Visual: big numeral + caption that also has n is redundant. Use caption only as unit words.
+  const capReleased = t(lang, "statReleased", { n: released }).replace(String(released), "").trim();
+  const capUpcoming = t(lang, "statUpcoming", { n: upcoming }).replace(String(upcoming), "").trim();
+  const capLabs = t(lang, "statLabs", { n: labs }).replace(String(labs), "").trim();
+  const capAll = t(lang, "entriesCount", { n: entries.length }).replace(String(entries.length), "").trim();
+  return `<section class="stats" aria-label="${esc(t(lang, "entriesCount", { n: entries.length }))}">
+    <div class="wrap stats-row">
+      ${item(entries.length, capAll || t(lang, "entriesCount", { n: entries.length }))}
+      ${item(released, capReleased)}
+      ${item(upcoming, capUpcoming)}
+      ${item(labs, capLabs)}
+    </div>
+  </section>`;
+}
+
 function timelineHtml(lang) {
   const months = locales[lang].months || [];
+  const { ids } = pickFeatured();
+  const rest = entries.filter((e) => !ids.has(e.id));
   const groups = [];
-  for (const e of entries) {
+  for (const e of rest) {
     const { y, m } = parseYMD(e.date);
     const key = y + "-" + pad(m);
     if (!groups.length || groups[groups.length - 1].key !== key) groups.push({ key, y, m, items: [] });
     groups[groups.length - 1].items.push(e);
   }
-  return groups
+  const featured = featuredHtml(lang);
+  const allHead = `<h2 class="section-kicker" id="full-cal">${esc(t(lang, "allReleases"))}</h2>`;
+  const body = groups
     .map((g) => {
-      const title = (months[g.m - 1] || g.m) + " " + g.y;
+      const tiles = assignSizes(g.items).map(({ e, size }) => cardHtml(e, lang, size)).join("");
       return `<section class="month-group" aria-labelledby="m-${g.key}">
-        <h2 class="month-heading" id="m-${g.key}">${esc(title)}<small>${g.items.length}</small></h2>
-        <div class="stack">${g.items.map((e) => cardHtml(e, lang)).join("")}</div>
+        <h2 class="month-heading" id="m-${g.key}"><span class="month-num">${pad(g.m)}</span><span class="month-name">${esc(months[g.m - 1] || g.m)}</span><span class="month-year">${g.y}</span></h2>
+        <div class="bento">${tiles}</div>
       </section>`;
     })
     .join("");
+  return featured + allHead + body;
 }
 
 function footer(lang) {
@@ -227,8 +295,7 @@ function footer(lang) {
 }
 
 function modalChrome(lang) {
-  return `<div class="mask" id="mask" hidden></div>
-<dialog-none></dialog-none>
+  return `<div class="mask" id="mask"></div>
 <div class="dialog" id="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title" aria-hidden="true">
   <div class="dialog-bar">
     <span class="eyebrow">${esc(t(lang, "siteTitle"))}</span>
@@ -239,24 +306,29 @@ function modalChrome(lang) {
 </div>`;
 }
 
+
 function indexPage(lang) {
   const now = new Date();
-  const months = locales[lang].months || [];
+  const my = pad(now.getMonth() + 1) + " / " + now.getFullYear();
   const body = `<a class="skip" href="#content">${esc(t(lang, "skipToContent"))}</a>
-<header class="masthead">
-  <div class="wrap mast-grid">
-    <div class="hero-date" id="hero-date"><span class="d">${pad(now.getDate())}</span><span class="my">${esc(months[now.getMonth()] + " " + now.getFullYear())}</span></div>
-    <div>
+<header class="mast">
+  <div class="wrap topbar">
+    <a class="wordmark" href="./">${esc(t(lang, "byline"))}</a>
+    ${tools(lang, 1)}
+  </div>
+  <div class="wrap hero">
+    <div class="hero-copy">
       <p class="eyebrow">${esc(t(lang, "byline"))} · ${esc(t(lang, "owner"))}</p>
       <a class="brand" href="./"><h1 class="site-title">${esc(t(lang, "siteTitle"))}</h1></a>
       <p class="tagline">${esc(t(lang, "siteTagline"))}</p>
-      ${tools(lang, 1)}
+      ${subscribeRow(lang, 1)}
     </div>
+    ${heroVisualHtml(now.getDate(), my)}
   </div>
-  <div class="wrap">${subscribeRow(lang, 1)}</div>
 </header>
-<div class="wrap">${chips(lang)}</div>
+${statsHtml(lang)}
 <main id="content">
+  <div class="wrap">${chips(lang)}</div>
   <div class="wrap">
     <h2 class="visually-hidden">${esc(t(lang, "calendarHeading"))}</h2>
     <div id="timeline">${timelineHtml(lang)}</div>
@@ -298,15 +370,20 @@ function entryPage(e, lang) {
   if (e.status === "rumor") note = `<p class="note">${esc(t(lang, "rumorNote"))}</p>`;
   else if (e.status === "upcoming") note = `<p class="note upcoming">${esc(t(lang, "upcomingNote"))}</p>`;
   const body = `<a class="skip" href="#content">${esc(t(lang, "skipToContent"))}</a>
-<header class="masthead"><div class="wrap">
+<header class="mast"><div class="wrap topbar">
   <a class="back-link" href="../">${esc(t(lang, "backToCalendar"))}</a>
   ${tools(lang, 2)}
 </div></header>
 <main id="content" class="entry-page"><div class="wrap">
-  <p class="entry-hero-date">${pad(d)}</p>
-  <p class="eyebrow">${esc(mon)} · ${esc(labName(lang, e.lab))}</p>
-  <h1>${esc(e.name)}</h1>
-  <div class="meta"><span>${esc(typeLabel)}</span><span class="badge badge-${esc(e.status)}">${esc(statusLabel)}</span></div>
+  <div class="entry-hero">
+    <div class="entry-art">${markSvg(e.id, e.status)}</div>
+    <div>
+      <p class="entry-hero-date">${pad(d)}</p>
+      <p class="eyebrow">${esc(mon)} · ${esc(labName(lang, e.lab))}</p>
+      <h1>${esc(e.name)}</h1>
+      <div class="meta"><span>${esc(typeLabel)}</span><span class="badge badge-${esc(e.status)}">${esc(statusLabel)}</span></div>
+    </div>
+  </div>
   <p class="lead">${esc(summaryOf(e, lang))}</p>
   ${note}
   <dl class="kv">
@@ -434,12 +511,18 @@ mkdir(path.join(publicDir, "calendars"));
 mkdir(path.join(publicDir, "data"));
 fs.copyFileSync(path.join(root, "src/styles.css"), path.join(publicDir, "assets/styles.css"));
 fs.copyFileSync(path.join(root, "src/app.js"), path.join(publicDir, "assets/app.js"));
+const fontSrc = path.join(root, "src/fonts");
+const fontDst = path.join(publicDir, "fonts");
+mkdir(fontDst);
+for (const f of fs.readdirSync(fontSrc)) {
+  if (f.endsWith(".woff2")) fs.copyFileSync(path.join(fontSrc, f), path.join(fontDst, f));
+}
 write(path.join(publicDir, "data/releases.json"), JSON.stringify(data, null, 2));
 write(path.join(root, "data/releases.json"), JSON.stringify(data, null, 2));
 
 write(
   path.join(publicDir, "favicon.svg"),
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="#fff" width="32" height="32"/><text x="16" y="24" text-anchor="middle" font-size="20" font-family="Helvetica,Arial,sans-serif" font-weight="700" fill="#e10600">29</text></svg>`
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="#e10600" width="32" height="32" rx="8"/><circle cx="16" cy="16" r="10" fill="#171614"/><circle cx="16" cy="16" r="5" fill="#efe8df"/></svg>`
 );
 
 for (const lang of LANGS) {

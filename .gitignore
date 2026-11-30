@@ -8,3 +8,5 @@ node_modules/
 __pycache__/
 scripts/__pycache__/
 data/_parts/
+
+.wrangler-home/
