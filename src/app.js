@@ -855,6 +855,148 @@
   }
 
 
+
+  const APIPRICE_LANG = { "zh-Hans": "zh-CN", "zh-Hant": "zh-TW", en: "en", ja: "ja", ko: "ko", es: "es", fr: "fr", de: "de" };
+  const APIPRICE_PROVIDERS = new Set(["openai", "anthropic", "google", "xai", "mistral", "deepseek", "qwen", "moonshot", "zhipu"]);
+  function siblingTrackerLang() {
+    return APIPRICE_LANG[lang] || "en";
+  }
+  function usageHref() {
+    return "https://usage.incidental.site/?lang=" + siblingTrackerLang();
+  }
+  function apipriceHref(lab) {
+    const l = siblingTrackerLang();
+    if (lab && APIPRICE_PROVIDERS.has(lab)) return "https://apiprice.incidental.site/" + l + "/providers/" + lab + "/";
+    return "https://apiprice.incidental.site/" + l + "/";
+  }
+  function readCompareIds() {
+    const raw = new URL(location.href).searchParams.get("ids") || "";
+    return raw.split(",").map((s) => s.trim()).filter(Boolean).slice(0, 4);
+  }
+  function writeCompareIds(ids, { push } = {}) {
+    const url = new URL(location.href);
+    if (ids.length) url.searchParams.set("ids", ids.join(","));
+    else url.searchParams.delete("ids");
+    history[push ? "pushState" : "replaceState"]({ ids }, "", url);
+  }
+  function formatCompareDate(dateStr) {
+    if (!dateStr) return t("noOfficialDate");
+    const { y, m, d } = parseYMD(dateStr);
+    const mon = (S.months && S.months[m - 1]) || m;
+    return mon + " " + String(d).padStart(2, "0") + ", " + y;
+  }
+  function specRows(models) {
+    const labels = [];
+    const seen = new Set();
+    for (const e of models) {
+      for (const s of e.specs || []) {
+        const label = s.label || s.key;
+        if (!label || seen.has(label)) continue;
+        seen.add(label);
+        labels.push(label);
+      }
+    }
+    return labels;
+  }
+  function renderCompare() {
+    const root = document.getElementById("compare-table");
+    const form = document.getElementById("compare-form");
+    if (!root || !form) return;
+    const ids = [...form.querySelectorAll('input[name="ids"]:checked')].map((i) => i.value).slice(0, 4);
+    form.querySelectorAll('input[name="ids"]').forEach((inp) => {
+      if (!inp.checked && ids.length >= 4) inp.disabled = true;
+      else inp.disabled = false;
+    });
+    if (ids.length < 2) {
+      root.innerHTML = '<p class="compare-empty">' + escapeHtml(t("compareEmpty")) + "</p>";
+      return;
+    }
+    const models = ids.map((id) => entries.find((e) => e.id === id)).filter(Boolean);
+    const extra = specRows(models);
+    const cols = models.map((e) => {
+      const statusLabel = e.status === "released" ? t("statusReleased") : e.status === "upcoming" ? t("statusUpcoming") : t("statusRumor");
+      const source = e.source?.url
+        ? '<a href="' + escapeHtml(e.source.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(e.source.title || e.source.url) + "</a>"
+        : "";
+      let reviews = "";
+      if (e.reviews && e.reviews.length) {
+        reviews = e.reviews
+          .map((r) => '<a href="' + escapeHtml(r.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(r.title) + "</a>")
+          .join("<br>");
+      }
+      const specsHtml = extra
+        .map((label) => {
+          const s = (e.specs || []).find((x) => (x.label || x.key) === label);
+          if (!s) return "<dt>" + escapeHtml(label) + "</dt><dd>—</dd>";
+          const val = s.url
+            ? '<a href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(String(s.value ?? "")) + "</a>"
+            : escapeHtml(String(s.value ?? ""));
+          return "<dt>" + escapeHtml(label) + "</dt><dd>" + val + "</dd>";
+        })
+        .join("");
+      const noSpecs = extra.length ? "" : "<dt>" + escapeHtml(t("compareNoSpecs")) + "</dt><dd></dd>";
+      return (
+        '<article class="compare-col" data-type="' +
+        escapeHtml(e.type || "model") +
+        '"><h2><a href="/' +
+        escapeHtml(lang) +
+        "/e/" +
+        escapeHtml(e.id) +
+        '">' +
+        escapeHtml(e.name) +
+        "</a></h2><dl class=\"kv\">" +
+        "<dt>" + escapeHtml(t("filterLab")) + "</dt><dd>" + escapeHtml(labName(e.lab)) + "</dd>" +
+        "<dt>" + escapeHtml(t("announcedOn")) + "</dt><dd>" + escapeHtml(formatCompareDate(e.date)) + "</dd>" +
+        "<dt>" + escapeHtml(t("filterStatus")) + "</dt><dd>" + escapeHtml(statusLabel) + "</dd>" +
+        "<dt>" + escapeHtml(t("filterType")) + "</dt><dd>" + escapeHtml(typeLabelOf(e.type)) + "</dd>" +
+        "<dt>" + escapeHtml(t("officialSource")) + "</dt><dd>" + source + "</dd>" +
+        (reviews ? "<dt>" + escapeHtml(t("reviews")) + "</dt><dd>" + reviews + "</dd>" : "") +
+        "<dt>" + escapeHtml(t("linkUsage")) + "</dt><dd><a href=\"" + escapeHtml(usageHref()) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + escapeHtml(t("linkUsage")) + "</a></dd>" +
+        "<dt>" + escapeHtml(t("linkApiPrice")) + "</dt><dd><a href=\"" + escapeHtml(apipriceHref(e.lab)) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + escapeHtml(t("linkApiPrice")) + "</a></dd>" +
+        specsHtml +
+        noSpecs +
+        "</dl></article>"
+      );
+    });
+    root.innerHTML = '<div class="compare-cols">' + cols.join("") + "</div>";
+  }
+  function initCompare() {
+    const form = document.getElementById("compare-form");
+    if (!form) return;
+    const chosen = readCompareIds();
+    form.querySelectorAll('input[name="ids"]').forEach((inp) => {
+      inp.checked = chosen.includes(inp.value);
+    });
+    form.addEventListener("change", () => {
+      let ids = [...form.querySelectorAll('input[name="ids"]:checked')].map((i) => i.value);
+      if (ids.length > 4) {
+        ids = ids.slice(0, 4);
+        form.querySelectorAll('input[name="ids"]').forEach((inp) => {
+          inp.checked = ids.includes(inp.value);
+        });
+      }
+      writeCompareIds(ids);
+      renderCompare();
+    });
+    document.getElementById("compare-share")?.addEventListener("click", async (ev) => {
+      ev.preventDefault();
+      const ids = [...form.querySelectorAll('input[name="ids"]:checked')].map((i) => i.value);
+      writeCompareIds(ids);
+      try {
+        await navigator.clipboard.writeText(location.href);
+        ev.currentTarget.textContent = t("copied");
+      } catch (_) {}
+    });
+    window.addEventListener("popstate", () => {
+      const ids = readCompareIds();
+      form.querySelectorAll('input[name="ids"]').forEach((inp) => {
+        inp.checked = ids.includes(inp.value);
+      });
+      renderCompare();
+    });
+    renderCompare();
+  }
+
   const SITE_ORIGIN = "https://models.incidental.site";
 
   function feedUrls(lab) {
@@ -921,19 +1063,24 @@
     setInterval(function () { renderHeroLive(); }, reduceMotion ? 30000 : 1000);
     initEvents();
     initSubscribePicker();
+    initCompare();
+    const isCalendar = !!document.getElementById("timeline");
     const st = readState();
-    if (st.e || st.lab !== "all" || st.type !== "all" || st.status !== "all" || st.view === "month") {
-      render();
-    } else {
-      const count = $("#count-line");
-      if (count) count.textContent = t("entriesCount", { n: filtered().length });
+    if (isCalendar) {
+      if (st.e || st.lab !== "all" || st.type !== "all" || st.status !== "all" || st.view === "month") {
+        render();
+      } else {
+        const count = $("#count-line");
+        if (count) count.textContent = t("entriesCount", { n: filtered().length });
+      }
+      if (st.e) openModal(st.e, { push: false });
     }
-    if (st.e) openModal(st.e, { push: false });
     hydrateFromApi().then(function (ok) {
       if (!ok) return;
       tickUpdated();
       initSubscribePicker();
-      render();
+      if (isCalendar) render();
+      initCompare();
     });
   }
 

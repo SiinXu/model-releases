@@ -132,11 +132,11 @@ ${body}
 `;
 }
 
-function langSwitcher(lang, depth, query = "") {
+function langSwitcher(lang, depth, query = "", leaf = "") {
   const prefix = assetPrefix(depth);
   const q = query || "";
   const items = LANGS.map((id) => {
-    const href = prefix + id + "/" + q;
+    const href = prefix + id + "/" + (leaf || "") + q;
     const cur = id === lang ? ' aria-current="true"' : "";
     return `<a href="${href}"${cur} lang="${id}" hreflang="${id}">${esc(AUTONYM[id])}</a>`;
   }).join("");
@@ -146,10 +146,10 @@ function langSwitcher(lang, depth, query = "") {
 </div>`;
 }
 
-function tools(lang, depth) {
+function tools(lang, depth, query = "", leaf = "") {
   const prefix = assetPrefix(depth);
   return `<div class="tool-row">
-  ${langSwitcher(lang, depth)}
+  ${langSwitcher(lang, depth, query, leaf)}
   <button type="button" class="tool-btn" id="theme-btn">${esc(t(lang, "themeDark"))}</button>
 </div>`;
 }
@@ -368,8 +368,11 @@ function footer(lang) {
     <p>${esc(t(lang, "footerDisclaimer"))}</p>
     <p>${esc(t(lang, "footerUpdate"))}</p>
     <p>${esc(t(lang, "footerSources"))}</p>
-    <p><a href="https://usage.incidental.site/">${esc(t(lang, "linkUsage"))}</a>
-       · <a href="https://apiprice.incidental.site/">${esc(t(lang, "linkApiPrice"))}</a></p>
+    <p class="site-nav">
+      <a href="/${lang}/compare/">${esc(t(lang, "navCompare"))}</a>
+       · <a href="https://usage.incidental.site/">${esc(t(lang, "linkUsage"))}</a>
+       · <a href="https://apiprice.incidental.site/">${esc(t(lang, "linkApiPrice"))}</a>
+    </p>
     <p>${esc(t(lang, "byline"))} · ${esc(t(lang, "owner"))}</p>
   </div>
 </footer>`;
@@ -457,6 +460,67 @@ function conferenceTileHtml(lang, e, today) {
     <p class="hv-kicker">${esc(t(lang, "nextConference"))}</p>
     <p class="hv-conf-name">${esc(e.name)}</p>
     <p class="hv-when">${esc(when)}</p>`;
+}
+
+
+const APIPRICE_LANG = { "zh-Hans": "zh-CN", "zh-Hant": "zh-TW", en: "en", ja: "ja", ko: "ko", es: "es", fr: "fr", de: "de" };
+const APIPRICE_PROVIDERS = new Set(["openai", "anthropic", "google", "xai", "mistral", "deepseek", "qwen", "moonshot", "zhipu"]);
+function siblingTrackerLang(lang) {
+  return APIPRICE_LANG[lang] || "en";
+}
+function usageHref(lang) {
+  return "https://usage.incidental.site/?lang=" + siblingTrackerLang(lang);
+}
+function apipriceHref(lang, lab) {
+  const l = siblingTrackerLang(lang);
+  if (lab && APIPRICE_PROVIDERS.has(lab)) return "https://apiprice.incidental.site/" + l + "/providers/" + lab + "/";
+  return "https://apiprice.incidental.site/" + l + "/";
+}
+
+function subpageChrome(lang, leaf) {
+  return `<a class="skip" href="#content">${esc(t(lang, "skipToContent"))}</a>
+<header class="mast"><div class="wrap topbar">
+  <a class="back-link" href="/${lang}/">${esc(t(lang, "backToCalendar"))}</a>
+  ${tools(lang, 2, "", leaf)}
+</div></header>`;
+}
+
+function comparePage(lang) {
+  const models = entries
+    .filter((e) => e && e.type === "model")
+    .slice()
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.name.localeCompare(b.name)));
+  const opts = models
+    .map(
+      (e) =>
+        `<label class="compare-opt"><input type="checkbox" name="ids" value="${esc(e.id)}"> <span>${esc(e.name)}</span> <span class="compare-lab">${esc(labName(lang, e.lab))}</span></label>`
+    )
+    .join("");
+  const body = `${subpageChrome(lang, "compare/")}
+<main id="content" class="entry-page" data-page="compare">
+  <div class="wrap">
+    <h1>${esc(t(lang, "compareTitle"))}</h1>
+    <p class="lead">${esc(t(lang, "compareBlurb"))}</p>
+    <form id="compare-form" class="compare-form">
+      <p class="compare-select-label">${esc(t(lang, "compareSelect"))}</p>
+      <div class="compare-opts">${opts}</div>
+      <p class="compare-actions"><button type="button" class="text-btn" id="compare-share">${esc(t(lang, "compareShare"))}</button></p>
+    </form>
+    <div id="compare-table"></div>
+  </div>
+</main>
+${footer(lang)}
+${modalChrome(lang)}
+<script>window.__LANG__=${JSON.stringify(lang)};window.__STRINGS__=${JSON.stringify(locales[lang])};window.__DATA__=${JSON.stringify({ updatedAt: data.updatedAt, entries })};</script>
+<script src="../../assets/app.js" defer></script>`;
+  return shell({
+    lang,
+    depth: 2,
+    title: t(lang, "compareTitle") + " · " + t(lang, "siteTitle"),
+    description: t(lang, "compareBlurb"),
+    body,
+    path: "/" + lang + "/compare/",
+  });
 }
 
 function indexPage(lang) {
@@ -629,6 +693,7 @@ write(
 
 for (const lang of LANGS) {
   write(path.join(publicDir, lang, "index.html"), indexPage(lang));
+  write(path.join(publicDir, lang, "compare", "index.html"), comparePage(lang));
   for (const e of entries) {
     write(path.join(publicDir, lang, "e", e.id + ".html"), entryPage(e, lang));
   }
@@ -689,6 +754,7 @@ for (const [lab, list] of Object.entries(byLab)) {
 const sitemapUrls = [SITE + "/"];
 for (const lang of LANGS) {
   sitemapUrls.push(SITE + "/" + lang + "/");
+  sitemapUrls.push(SITE + "/" + lang + "/compare/");
   for (const e of entries) sitemapUrls.push(SITE + "/" + lang + "/e/" + e.id + ".html");
 }
 write(

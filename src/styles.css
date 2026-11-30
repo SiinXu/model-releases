@@ -938,6 +938,41 @@ html[data-theme="dark"] .tab[aria-pressed="true"] {
 .kv dd { margin: 0.25rem 0 0; }
 .kv a { text-decoration: underline; text-underline-offset: 0.16em; }
 
+.compare-form { margin: 1.4rem 0 2rem; }
+.compare-select-label { font-weight: 600; margin: 0 0 0.6rem; }
+.compare-opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1.1rem;
+}
+.compare-opt {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  font-size: 0.92rem;
+}
+.compare-opt input { margin: 0; }
+.compare-lab { color: var(--muted); font-size: 0.82rem; }
+.compare-actions { margin: 0.9rem 0 0; }
+.compare-empty { color: var(--muted); }
+.compare-cols {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2.2rem;
+  align-items: flex-start;
+}
+.compare-col { flex: 1 1 14rem; min-width: 12rem; max-width: 22rem; }
+.compare-col h2 {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.6rem;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  margin: 0 0 0.4rem;
+}
+.compare-col h2 a { text-decoration: none; color: inherit; }
+.compare-col .kv { max-width: none; }
+
 /* Footer */
 .site-footer {
   margin-top: auto;

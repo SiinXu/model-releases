@@ -132,7 +132,14 @@
     "linkApiPrice": "API 价格追踪",
     "copyIcs": "复制日历链接",
     "copyRss": "复制 RSS 链接",
-    "subscribeWebcal": "在日历中打开"
+    "subscribeWebcal": "在日历中打开",
+    "navCompare": "模型对比",
+    "compareTitle": "模型对比",
+    "compareBlurb": "下列字段均来自本日历已收录的记录。数值规格只在有引用来源时显示，不以推测补全。用量与 API 价格请查看链接中的追踪站。",
+    "compareSelect": "选择 2 到 4 个模型",
+    "compareShare": "复制对比链接",
+    "compareEmpty": "请至少选择两个模型再对比。",
+    "compareNoSpecs": "暂无带引用的数值规格。"
   },
   "zh-Hant": {
     "siteTitle": "模型發布日曆",
@@ -267,7 +274,14 @@
     "linkApiPrice": "API 價格追蹤",
     "copyIcs": "複製日曆連結",
     "copyRss": "複製 RSS 連結",
-    "subscribeWebcal": "在日曆中打開"
+    "subscribeWebcal": "在日曆中打開",
+    "navCompare": "模型對比",
+    "compareTitle": "模型對比",
+    "compareBlurb": "下列欄位均來自本日曆已收錄的紀錄。數值規格只在有引用來源時顯示，不以推測補全。用量與 API 價格請查看連結中的追蹤站。",
+    "compareSelect": "選取 2 到 4 個模型",
+    "compareShare": "複製對比連結",
+    "compareEmpty": "請至少選取兩個模型再對比。",
+    "compareNoSpecs": "尚無帶引用的數值規格。"
   },
   "en": {
     "siteTitle": "Model Release Calendar",
@@ -402,7 +416,14 @@
     "linkApiPrice": "API price tracker",
     "copyIcs": "Copy calendar URL",
     "copyRss": "Copy RSS URL",
-    "subscribeWebcal": "Open in calendar"
+    "subscribeWebcal": "Open in calendar",
+    "navCompare": "Compare models",
+    "compareTitle": "Compare models",
+    "compareBlurb": "These fields come from records already on this calendar. Numeric specs are shown only when a cited source is on file; nothing is inferred. Follow the links for live usage and API prices.",
+    "compareSelect": "Choose two to four models",
+    "compareShare": "Copy comparison link",
+    "compareEmpty": "Select at least two models to compare.",
+    "compareNoSpecs": "No cited numeric specs on file."
   },
   "ja": {
     "siteTitle": "モデル公開カレンダー",
@@ -537,7 +558,14 @@
     "linkApiPrice": "API 価格トラッカー",
     "copyIcs": "カレンダーURLをコピー",
     "copyRss": "RSS URL をコピー",
-    "subscribeWebcal": "カレンダーで開く"
+    "subscribeWebcal": "カレンダーで開く",
+    "navCompare": "モデル比較",
+    "compareTitle": "モデル比較",
+    "compareBlurb": "以下の項目はこのカレンダーに収録済みの記録だけを使います。数値スペックは出典がある場合に限り表示し、推測では補いません。利用状況と API 価格はリンク先のトラッカーを参照してください。",
+    "compareSelect": "2 から 4 のモデルを選ぶ",
+    "compareShare": "比較リンクをコピー",
+    "compareEmpty": "比較するにはモデルを 2 つ以上選んでください。",
+    "compareNoSpecs": "出典付きの数値スペックはありません。"
   },
   "ko": {
     "siteTitle": "모델 출시 캘린더",
@@ -672,7 +700,14 @@
     "linkApiPrice": "API 가격 트래커",
     "copyIcs": "캘린더 URL 복사",
     "copyRss": "RSS URL 복사",
-    "subscribeWebcal": "캘린더에서 열기"
+    "subscribeWebcal": "캘린더에서 열기",
+    "navCompare": "모델 비교",
+    "compareTitle": "모델 비교",
+    "compareBlurb": "아래 항목은 이 캘린더에 이미 실린 기록만 사용합니다. 수치 사양은 인용된 출처가 있을 때만 표시하며, 추측으로 채우지 않습니다. 사용량과 API 가격은 링크된 트래커에서 확인하세요.",
+    "compareSelect": "모델 2~4개를 선택하세요",
+    "compareShare": "비교 링크 복사",
+    "compareEmpty": "비교하려면 모델을 두 개 이상 선택하세요.",
+    "compareNoSpecs": "인용된 수치 사양이 없습니다."
   },
   "es": {
     "siteTitle": "Calendario de lanzamientos de modelos",
@@ -807,7 +842,14 @@
     "linkApiPrice": "Precios de API",
     "copyIcs": "Copiar URL del calendario",
     "copyRss": "Copiar URL del RSS",
-    "subscribeWebcal": "Abrir en el calendario"
+    "subscribeWebcal": "Abrir en el calendario",
+    "navCompare": "Comparar modelos",
+    "compareTitle": "Comparar modelos",
+    "compareBlurb": "Estos campos proceden solo de fichas ya incluidas en este calendario. Las especificaciones numéricas aparecen únicamente con una fuente citada; no se infiere nada. Consulte los rastreadores enlazados para el uso y los precios de API.",
+    "compareSelect": "Elija de dos a cuatro modelos",
+    "compareShare": "Copiar enlace de comparación",
+    "compareEmpty": "Seleccione al menos dos modelos para comparar.",
+    "compareNoSpecs": "No hay especificaciones numéricas con fuente."
   },
   "fr": {
     "siteTitle": "Calendrier des sorties de modèles",
@@ -942,7 +984,14 @@
     "linkApiPrice": "Suivi des prix d’API",
     "copyIcs": "Copier l’URL du calendrier",
     "copyRss": "Copier l’URL RSS",
-    "subscribeWebcal": "Ouvrir dans le calendrier"
+    "subscribeWebcal": "Ouvrir dans le calendrier",
+    "navCompare": "Comparer les modèles",
+    "compareTitle": "Comparer les modèles",
+    "compareBlurb": "Ces champs proviennent uniquement des fiches déjà présentes dans ce calendrier. Les spécifications chiffrées n’apparaissent que lorsqu’une source citée est enregistrée ; rien n’est déduit. Consultez les suiveurs liés pour l’usage et les prix d’API.",
+    "compareSelect": "Choisissez de deux à quatre modèles",
+    "compareShare": "Copier le lien de comparaison",
+    "compareEmpty": "Sélectionnez au moins deux modèles à comparer.",
+    "compareNoSpecs": "Aucune spécification chiffrée citée n’est enregistrée."
   },
   "de": {
     "siteTitle": "Modell-Veröffentlichungskalender",
@@ -1077,7 +1126,14 @@
     "linkApiPrice": "API-Preis-Tracker",
     "copyIcs": "Kalender-URL kopieren",
     "copyRss": "RSS-URL kopieren",
-    "subscribeWebcal": "Im Kalender öffnen"
+    "subscribeWebcal": "Im Kalender öffnen",
+    "navCompare": "Modelle vergleichen",
+    "compareTitle": "Modelle vergleichen",
+    "compareBlurb": "Diese Felder stammen nur aus bereits im Kalender erfassten Einträgen. Numerische Angaben erscheinen nur mit zitierter Quelle; nichts wird ergänzt. Nutzung und API-Preise finden Sie in den verlinkten Trackern.",
+    "compareSelect": "Zwei bis vier Modelle wählen",
+    "compareShare": "Vergleichslink kopieren",
+    "compareEmpty": "Wählen Sie mindestens zwei Modelle zum Vergleich.",
+    "compareNoSpecs": "Keine zitierten numerischen Angaben vorhanden."
   },
   "pt": {
     "siteTitle": "Calendário de lançamentos de modelos",
@@ -1212,7 +1268,14 @@
     "linkApiPrice": "Preços de API",
     "copyIcs": "Copiar URL do calendário",
     "copyRss": "Copiar URL do RSS",
-    "subscribeWebcal": "Abrir no calendário"
+    "subscribeWebcal": "Abrir no calendário",
+    "navCompare": "Comparar modelos",
+    "compareTitle": "Comparar modelos",
+    "compareBlurb": "Estes campos vêm apenas dos registos já presentes neste calendário. Especificações numéricas só aparecem com uma fonte citada; nada é inferido. Veja os rastreadores ligados para uso e preços de API.",
+    "compareSelect": "Escolha de dois a quatro modelos",
+    "compareShare": "Copiar ligação da comparação",
+    "compareEmpty": "Selecione pelo menos dois modelos para comparar.",
+    "compareNoSpecs": "Não há especificações numéricas com fonte."
   },
   "ru": {
     "siteTitle": "Календарь релизов моделей",
@@ -1347,6 +1410,13 @@
     "linkApiPrice": "Трекер цен API",
     "copyIcs": "Копировать URL календаря",
     "copyRss": "Копировать URL RSS",
-    "subscribeWebcal": "Открыть в календаре"
+    "subscribeWebcal": "Открыть в календаре",
+    "navCompare": "Сравнить модели",
+    "compareTitle": "Сравнить модели",
+    "compareBlurb": "Эти поля взяты только из записей, уже внесённых в календарь. Числовые характеристики показываются лишь при наличии цитируемого источника, без домыслов. Актуальные данные об использовании и ценах API — в связанных трекерах.",
+    "compareSelect": "Выберите от двух до четырёх моделей",
+    "compareShare": "Копировать ссылку сравнения",
+    "compareEmpty": "Выберите хотя бы две модели для сравнения.",
+    "compareNoSpecs": "Цитируемых числовых характеристик нет."
   }
 }
