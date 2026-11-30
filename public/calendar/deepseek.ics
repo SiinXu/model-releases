@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — deepseek
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:deepseek-v4-1-flash@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:DeepSeek-V4.1-Flash (deepseek)
+DESCRIPTION:DeepSeek released V4.1-Flash\, described by the lab as a faster
+ \, more efficient multimodal model\, available through the DeepSeek API. R
+ euters also reported the launch on the same day.\nSource: https://www.deep
+ seek.com/en/news/deepseek-v4-1-flash/
+URL:https://models.incidental.site/en/e/deepseek-v4-1-flash.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

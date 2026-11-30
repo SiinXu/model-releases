@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — zhipu
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:glm-5-4@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:GLM-5.4 (zhipu)
+DESCRIPTION:Zhipu released GLM-5.4\, a flagship model built on a Loop Trans
+ former architecture\, aimed at broader coding tasks. The lab says an API i
+ s coming soon and that weights will be opened after safety hardening.\nSou
+ rce: https://z.ai/blog/glm-5.4
+URL:https://models.incidental.site/en/e/glm-5-4.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

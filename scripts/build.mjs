@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { markSvg, heroVisualHtml } from "../src/art.mjs";
+import { buildIcs, todayYMD, CAL_NAMES } from "../src/feeds.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const publicDir = path.join(root, "public");
@@ -154,7 +155,7 @@ function subscribeRow(lang, depth) {
   const prefix = assetPrefix(depth);
   return `<div class="sub-row">
   <div class="subscribe">
-    <a href="${prefix}calendar.ics">${esc(t(lang, "subscribeIcs"))}</a>
+    <a href="${prefix}calendar.ics?lang=${lang}">${esc(t(lang, "subscribeIcs"))}</a>
     <a href="${prefix}feed.xml">${esc(t(lang, "subscribeRss"))}</a>
     <a href="${prefix}feed.json">${esc(t(lang, "subscribeJson"))}</a>
   </div>
@@ -199,7 +200,7 @@ function chips(lang) {
 
 function toneClass(e, size) {
   if (e.status === "upcoming" && (size === "xl" || size === "lg")) return " is-dark";
-  if (e.status === "upcoming" && size === "md") return " is-red";
+  if (e.status === "upcoming" && size === "md") return " is-cream";
   if (size === "lg" && e.status === "released") return " is-cream";
   return "";
 }
@@ -288,29 +289,50 @@ function statsHtml(lang) {
   </section>`;
 }
 
+function groupMonthsCentered(rest, today) {
+  const map = new Map();
+  for (const e of rest) {
+    const { y, m } = parseYMD(e.date);
+    const key = y + "-" + pad(m);
+    if (!map.has(key)) map.set(key, { key, y, m, items: [] });
+    map.get(key).items.push(e);
+  }
+  const thisKey = String(today).slice(0, 7);
+  const future = [];
+  const past = [];
+  for (const g of map.values()) {
+    if (g.key >= thisKey) future.push(g);
+    else past.push(g);
+  }
+  future.sort((a, b) => (a.key < b.key ? -1 : 1));
+  past.sort((a, b) => (a.key < b.key ? 1 : -1));
+  const asc = (a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name.localeCompare(b.name));
+  const desc = (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.name.localeCompare(b.name));
+  for (const g of future) g.items.sort(asc);
+  for (const g of past) g.items.sort(desc);
+  return { future, past };
+}
+
+function monthGroupHtml(g, lang, months) {
+  const tiles = assignSizes(g.items).map(({ e, size }) => cardHtml(e, lang, size)).join("");
+  return `<section class="month-group" aria-labelledby="m-${g.key}">
+        <h2 class="month-heading" id="m-${g.key}"><span class="month-num">${pad(g.m)}</span><span class="month-name">${esc(months[g.m - 1] || g.m)}</span><span class="month-year">${g.y}</span></h2>
+        <div class="bento">${tiles}</div>
+      </section>`;
+}
+
 function timelineHtml(lang) {
   const months = locales[lang].months || [];
   const { ids } = pickFeatured();
   const rest = entries.filter((e) => !ids.has(e.id));
-  const groups = [];
-  for (const e of rest) {
-    const { y, m } = parseYMD(e.date);
-    const key = y + "-" + pad(m);
-    if (!groups.length || groups[groups.length - 1].key !== key) groups.push({ key, y, m, items: [] });
-    groups[groups.length - 1].items.push(e);
-  }
+  const { future, past } = groupMonthsCentered(rest, todayYMD());
   const featured = featuredHtml(lang);
-  const allHead = `<h2 class="section-kicker" id="full-cal">${esc(t(lang, "allReleases"))}</h2>`;
-  const body = groups
-    .map((g) => {
-      const tiles = assignSizes(g.items).map(({ e, size }) => cardHtml(e, lang, size)).join("");
-      return `<section class="month-group" aria-labelledby="m-${g.key}">
-        <h2 class="month-heading" id="m-${g.key}"><span class="month-num">${pad(g.m)}</span><span class="month-name">${esc(months[g.m - 1] || g.m)}</span><span class="month-year">${g.y}</span></h2>
-        <div class="bento">${tiles}</div>
-      </section>`;
-    })
-    .join("");
-  return featured + allHead + body;
+  const allHead = future.length || past.length ? `<h2 class="section-kicker" id="full-cal">${esc(t(lang, "allReleases"))}</h2>` : "";
+  const body = future.map((g) => monthGroupHtml(g, lang, months)).join("");
+  const earlier = past.length
+    ? `<h2 class="section-kicker" id="earlier-cal">${esc(t(lang, "earlierReleases"))}</h2>` + past.map((g) => monthGroupHtml(g, lang, months)).join("")
+    : "";
+  return featured + allHead + body + earlier;
 }
 
 function footer(lang) {
@@ -338,10 +360,7 @@ function modalChrome(lang) {
 }
 
 
-function ymdToday() {
-  const now = new Date();
-  return now.getFullYear() + "-" + pad(now.getMonth() + 1) + "-" + pad(now.getDate());
-}
+const ymdToday = todayYMD;
 function pickLatestRelease(list) {
   return [...(list || [])]
     .filter((e) => e && e.status === "released" && e.type === "model" && e.date && !e.undated)
@@ -518,56 +537,7 @@ ${footer(lang)}`;
   });
 }
 
-// ICS / RSS
-function icsEscape(s) {
-  return String(s ?? "").replace(/\\/g, "\\\\").replace(/\n/g, "\\n").replace(/,/g, "\\,").replace(/;/g, "\\;");
-}
-function icsFold(line) {
-  const out = [];
-  let s = line;
-  while (s.length > 73) {
-    out.push(s.slice(0, 73));
-    s = " " + s.slice(73);
-  }
-  out.push(s);
-  return out.join("\r\n");
-}
-function ymdIcs(s) {
-  return s.replaceAll("-", "");
-}
-function buildIcs(list, name, calId) {
-  const stamp = data.updatedAt.replace(/[-:]/g, "").replace(/\.\d+/, "").replace("Z", "") + (data.updatedAt.endsWith("Z") ? "Z" : "");
-  const dtstamp = /^\d{8}T\d{6}/.test(stamp) ? stamp.slice(0, 15) + "Z" : new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
-  const lines = [
-    "BEGIN:VCALENDAR",
-    "VERSION:2.0",
-    "PRODID:-//Incidental AI//Model Release Calendar//EN",
-    "CALSCALE:GREGORIAN",
-    "METHOD:PUBLISH",
-    "X-WR-CALNAME:" + icsEscape(name),
-    "X-WR-TIMEZONE:America/New_York",
-  ];
-  for (const e of list) {
-    const end = e.endDate
-      ? ymdIcs(
-          new Date(new Date(e.endDate + "T00:00:00Z").getTime() + 86400000).toISOString().slice(0, 10)
-        )
-      : ymdIcs(
-          new Date(new Date(e.date + "T00:00:00Z").getTime() + 86400000).toISOString().slice(0, 10)
-        );
-    lines.push("BEGIN:VEVENT");
-    lines.push("UID:" + e.id + "@model-releases");
-    lines.push("DTSTAMP:" + dtstamp);
-    lines.push("DTSTART;VALUE=DATE:" + ymdIcs(e.date));
-    lines.push("DTEND;VALUE=DATE:" + end);
-    lines.push("SUMMARY:" + icsEscape(e.name + " (" + (e.lab || "") + ")"));
-    lines.push("DESCRIPTION:" + icsEscape((e.summary?.en || "") + "\nSource: " + (e.source?.url || "")));
-    lines.push("URL:" + SITE + "/en/e/" + e.id + ".html");
-    lines.push("END:VEVENT");
-  }
-  lines.push("END:VCALENDAR");
-  return lines.map(icsFold).join("\r\n") + "\r\n";
-}
+// ICS / RSS (buildIcs imported from src/feeds.mjs)
 
 function buildRss() {
   const items = entries
@@ -672,7 +642,7 @@ write(path.join(root, "data/releases.json"), JSON.stringify(data, null, 2));
 
 write(
   path.join(publicDir, "favicon.svg"),
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="#e10600" width="32" height="32" rx="8"/><circle cx="16" cy="16" r="10" fill="#171614"/><circle cx="16" cy="16" r="5" fill="#efe8df"/></svg>`
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="#171614" width="32" height="32" rx="8"/><circle cx="16" cy="16" r="10" fill="#efe8df"/><circle cx="16" cy="16" r="3" fill="#e10600"/></svg>`
 );
 
 for (const lang of LANGS) {
@@ -714,13 +684,17 @@ write(
   })
 );
 
-write(path.join(publicDir, "calendar.ics"), buildIcs(entries, "Model Release Calendar"));
+write(path.join(publicDir, "calendar.ics"), buildIcs({ ...data, entries }, CAL_NAMES.en, { lang: "en" }));
+for (const lang of LANGS) {
+  write(path.join(publicDir, lang, "calendar.ics"), buildIcs({ ...data, entries }, CAL_NAMES[lang], { lang }));
+}
 const byLab = {};
 for (const e of entries) {
   (byLab[e.lab] ||= []).push(e);
 }
 for (const [lab, list] of Object.entries(byLab)) {
-  write(path.join(publicDir, "calendars", lab + ".ics"), buildIcs(list, "Model Release Calendar — " + lab));
+  write(path.join(publicDir, "calendars", lab + ".ics"), buildIcs({ ...data, entries: list }, CAL_NAMES.en + " — " + lab, { lang: "en" }));
+  write(path.join(publicDir, "calendar", lab + ".ics"), buildIcs({ ...data, entries: list }, CAL_NAMES.en + " — " + lab, { lang: "en" }));
 }
 write(path.join(publicDir, "feed.xml"), buildRss());
 write(path.join(publicDir, "feed.json"), buildJsonFeed());

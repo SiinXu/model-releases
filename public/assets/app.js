@@ -346,9 +346,9 @@
   }
   function markSvg(id, status) {
     const pal = {
-      released: { bg: "#171614", a: "#e10600", b: "#efe8df", c: "#2a2724", d: "#f6f5f3" },
-      upcoming: { bg: "#e10600", a: "#171614", b: "#efe8df", c: "#9b0700", d: "#fff" },
-      rumor: { bg: "#2a2724", a: "#e10600", b: "#efe8df", c: "#171614", d: "#f6f5f3" },
+      released: { bg: "#1a1917", a: "#4a4742", b: "#efe8df", c: "#2c2a27", d: "#f6f5f3" },
+      upcoming: { bg: "#e7e1d7", a: "#171614", b: "#f6f5f3", c: "#8a857c", d: "#2a2724" },
+      rumor: { bg: "#2a2724", a: "#efe8df", b: "#171614", c: "#6d6962", d: "#f3f1ee" },
     };
     const h = hashId(id);
     const p = pal[status] || pal.released;
@@ -374,7 +374,7 @@
   }
   function toneClass(e, size) {
     if (e.status === "upcoming" && (size === "xl" || size === "lg")) return " is-dark";
-    if (e.status === "upcoming" && size === "md") return " is-red";
+    if (e.status === "upcoming" && size === "md") return " is-cream";
     if (size === "lg" && e.status === "released") return " is-cream";
     return "";
   }
@@ -403,6 +403,56 @@
     return { up: up, rel: rel, ids: ids };
   }
 
+  function ymdAddDays(s, days) {
+    const p = parseYMD(s);
+    const dt = new Date(Date.UTC(p.y, p.m - 1, p.d + days));
+    return dt.getUTCFullYear() + "-" + pad(dt.getUTCMonth() + 1) + "-" + pad(dt.getUTCDate());
+  }
+  function eachYmdInclusive(start, end) {
+    const out = [];
+    if (!start || end < start) return out;
+    let cur = start;
+    while (cur <= end) {
+      out.push(cur);
+      cur = ymdAddDays(cur, 1);
+      if (out.length > 400) break;
+    }
+    return out;
+  }
+  function monthKeyOf(e) {
+    const p = parseYMD(e.date);
+    return { key: p.y + "-" + pad(p.m), y: p.y, m: p.m };
+  }
+  function groupMonthsCentered(rest, today) {
+    const map = new Map();
+    for (const e of rest) {
+      const g = monthKeyOf(e);
+      if (!map.has(g.key)) map.set(g.key, { key: g.key, y: g.y, m: g.m, items: [] });
+      map.get(g.key).items.push(e);
+    }
+    const thisKey = String(today || todayYMD()).slice(0, 7);
+    const future = [];
+    const past = [];
+    for (const g of map.values()) {
+      if (g.key >= thisKey) future.push(g);
+      else past.push(g);
+    }
+    future.sort((a, b) => (a.key < b.key ? -1 : 1));
+    past.sort((a, b) => (a.key < b.key ? 1 : -1));
+    const byDateAsc = (a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name.localeCompare(b.name));
+    const byDateDesc = (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.name.localeCompare(b.name));
+    for (const g of future) g.items.sort(byDateAsc);
+    for (const g of past) g.items.sort(byDateDesc);
+    return { future: future, past: past };
+  }
+  function monthGroupHtml(g, months) {
+    return (
+      '<section class="month-group" aria-labelledby="m-' + g.key + '">' +
+      '<h2 class="month-heading" id="m-' + g.key + '"><span class="month-num">' + pad(g.m) + '</span><span class="month-name">' + escapeHtml(months[g.m - 1] || String(g.m)) + '</span><span class="month-year">' + g.y + "</span></h2>" +
+      '<div class="bento">' + assignSizes(g.items).map((x) => cardHtml(x.e, x.size)).join("") + "</div></section>"
+    );
+  }
+
   function renderCards(list) {
     const root = $("#timeline");
     if (!root) return;
@@ -419,15 +469,7 @@
     const filteredOn = st.lab !== "all" || st.type !== "all" || st.status !== "all";
     const feat = filteredOn ? { up: [], rel: [], ids: new Set() } : pickFeatured(list);
     const rest = list.filter((e) => !feat.ids.has(e.id));
-    const groups = [];
-    for (const e of rest) {
-      const { y, m } = parseYMD(e.date);
-      const key = y + "-" + pad(m);
-      if (!groups.length || groups[groups.length - 1].key !== key) {
-        groups.push({ key: key, y: y, m: m, items: [] });
-      }
-      groups[groups.length - 1].items.push(e);
-    }
+    const { future, past } = groupMonthsCentered(rest, todayYMD());
     let html = "";
     if (feat.up.length) {
       html += '<section class="spotlight" id="spotlight-upcoming"><h2 class="section-kicker">' + escapeHtml(t("featuredUpcoming")) + '</h2><div class="bento">' +
@@ -437,14 +479,12 @@
       html += '<section class="spotlight" id="spotlight-released"><h2 class="section-kicker">' + escapeHtml(t("featuredReleased")) + '</h2><div class="bento">' +
         feat.rel.map((e, i) => cardHtml(e, ["lg", "md", "half", "half"][i] || "sm")).join("") + "</div></section>";
     }
-    if (groups.length) html += '<h2 class="section-kicker" id="full-cal">' + escapeHtml(t("allReleases")) + "</h2>";
-    html += groups.map((g) => {
-      return (
-        '<section class="month-group" aria-labelledby="m-' + g.key + '">' +
-        '<h2 class="month-heading" id="m-' + g.key + '"><span class="month-num">' + pad(g.m) + '</span><span class="month-name">' + escapeHtml(months[g.m - 1] || String(g.m)) + '</span><span class="month-year">' + g.y + "</span></h2>" +
-        '<div class="bento">' + assignSizes(g.items).map((x) => cardHtml(x.e, x.size)).join("") + "</div></section>"
-      );
-    }).join("");
+    if (future.length || past.length) html += '<h2 class="section-kicker" id="full-cal">' + escapeHtml(t("allReleases")) + "</h2>";
+    html += future.map((g) => monthGroupHtml(g, months)).join("");
+    if (past.length) {
+      html += '<h2 class="section-kicker" id="earlier-cal">' + escapeHtml(t("earlierReleases")) + "</h2>";
+      html += past.map((g) => monthGroupHtml(g, months)).join("");
+    }
     root.innerHTML = html;
   }
 
@@ -479,13 +519,9 @@
       const [y, m] = st.month.split("-").map(Number);
       return { y, m };
     }
-    const first = list[0] || entries[0];
-    if (first) {
-      const p = parseYMD(first.date);
-      return { y: p.y, m: p.m };
-    }
-    const n = new Date();
-    return { y: n.getFullYear(), m: n.getMonth() + 1 };
+    const today = todayYMD();
+    const [y, m] = today.split("-").map(Number);
+    return { y: y, m: m };
   }
   function shiftMonth(y, m, delta) {
     const d = new Date(y, m - 1 + delta, 1);
@@ -501,21 +537,24 @@
     const { y, m } = currentMonth(list, st);
     const months = S.months || [];
     const weekdays = S.weekdays || ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+    // Weekday of Y-M-01 is timezone-independent for a civil date.
     const first = new Date(y, m - 1, 1);
     const lastDay = new Date(y, m, 0).getDate();
     // Monday-start
     let start = first.getDay() - 1;
     if (start < 0) start = 6;
-    const today = new Date();
-    const tY = today.getFullYear(), tM = today.getMonth() + 1, tD = today.getDate();
+    const today = todayYMD();
 
     const byDay = new Map();
     for (const e of list) {
-      const p = parseYMD(e.date);
-      if (p.y === y && p.m === m) {
-        const k = p.d;
-        if (!byDay.has(k)) byDay.set(k, []);
-        byDay.get(k).push(e);
+      if (!e || !e.date || e.undated) continue;
+      const spanEnd = e.endDate && e.endDate >= e.date ? e.endDate : e.date;
+      for (const ymd of eachYmdInclusive(e.date, spanEnd)) {
+        const p = parseYMD(ymd);
+        if (p.y === y && p.m === m) {
+          if (!byDay.has(p.d)) byDay.set(p.d, []);
+          byDay.get(p.d).push({ e: e, isStart: ymd === e.date, isSpan: e.date !== spanEnd });
+        }
       }
     }
 
@@ -529,7 +568,8 @@
     let day = 1 - start;
     for (let i = 0; i < 42; i++, day++) {
       const inMonth = day >= 1 && day <= lastDay;
-      const isToday = inMonth && y === tY && m === tM && day === tD;
+      const ymd = inMonth ? y + "-" + pad(m) + "-" + pad(day) : "";
+      const isToday = inMonth && ymd === today;
       const items = inMonth ? (byDay.get(day) || []) : [];
       let cls = "day-slot";
       if (!inMonth) cls += " is-out";
@@ -538,15 +578,17 @@
       html += '<div class="' + cls + '">';
       if (inMonth && items.length) {
         html += '<div class="day-tile' + (isToday ? " is-today" : "") + '"><div class="day-num">' + day + "</div>";
-        for (const e of items) {
-          html += '<button type="button" class="day-item" data-id="' + escapeAttr(e.id) + '">' + escapeHtml(e.name) + "</button>";
+        for (const item of items) {
+          const spanCls = item.isSpan ? " day-item is-span" + (item.isStart ? " is-span-start" : "") : " day-item";
+          html += '<button type="button" class="' + spanCls.trim() + '" data-id="' + escapeAttr(item.e.id) + '">' + escapeHtml(item.e.name) + "</button>";
         }
         html += "</div>";
       } else if (inMonth) {
         html += '<div class="day-num">' + day + "</div>";
       }
       html += "</div>";
-      if (day > lastDay && i >= 27) break;
+      // Complete the last week so the board stays rectangular.
+      if (day > lastDay && i % 7 === 6) break;
     }
     html += "</div>";
     root.innerHTML = html;

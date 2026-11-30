@@ -108,24 +108,6 @@ export function esc(s) {
     .replace(/"/g, "&quot;");
 }
 
-function icsEscape(s) {
-  return String(s ?? "")
-    .replace(/\\/g, "\\\\")
-    .replace(/\n/g, "\\n")
-    .replace(/,/g, "\\,")
-    .replace(/;/g, "\\;");
-}
-function icsFold(line) {
-  const out = [];
-  let s = line;
-  while (s.length > 73) {
-    out.push(s.slice(0, 73));
-    s = " " + s.slice(73);
-  }
-  out.push(s);
-  return out.join("\r\n");
-}
-
 function alreadyCovered(title, byId) {
   const n = title.toLowerCase();
   for (const e of byId.values()) {
@@ -190,7 +172,7 @@ export async function refreshFromFeeds(seed, prev, fetcher) {
   }
   const errors = [];
   const added = [];
-  const today = new Date().toISOString().slice(0, 10);
+  const today = todayYMD();
   for (const [lab, url] of FEEDS) {
     try {
       const res = await fetcher(url, {
@@ -230,40 +212,129 @@ export async function refreshFromFeeds(seed, prev, fetcher) {
   };
 }
 
-export function buildIcs(data, name = "Model Release Calendar") {
-  const list = data.entries || [];
-  const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
-  const dtstamp = stamp.slice(0, 15) + "Z";
+export const LANGS = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "es", "fr", "de", "pt", "ru"];
+
+export const CAL_NAMES = {
+  "zh-Hans": "模型发布日历",
+  "zh-Hant": "模型發布日曆",
+  en: "Model Release Calendar",
+  ja: "モデル公開カレンダー",
+  ko: "모델 출시 캘린더",
+  es: "Calendario de lanzamientos de modelos",
+  fr: "Calendrier des sorties de modèles",
+  de: "Modell-Veröffentlichungskalender",
+  pt: "Calendário de lançamentos de modelos",
+  ru: "Календарь релизов моделей",
+};
+
+export function todayYMD(timeZone = "America/New_York") {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).formatToParts(new Date());
+  const get = (typ) => (parts.find((p) => p.type === typ) || {}).value;
+  return get("year") + "-" + get("month") + "-" + get("day");
+}
+
+function icsEscape(s) {
+  return String(s ?? "")
+    .replace(/\\/g, "\\\\")
+    .replace(/\r\n/g, "\n")
+    .replace(/\n/g, "\\n")
+    .replace(/,/g, "\\,")
+    .replace(/;/g, "\\;");
+}
+
+/** RFC 5545 line folding: 75 octets, continuation lines start with a single space. */
+export function icsFold(line) {
+  const encoder = new TextEncoder();
+  const decoder = new TextDecoder();
+  const bytes = encoder.encode(line);
+  if (bytes.length <= 75) return line;
+  const parts = [];
+  let i = 0;
+  let budget = 75;
+  while (i < bytes.length) {
+    let end = Math.min(i + budget, bytes.length);
+    while (end > i && end < bytes.length && (bytes[end] & 0xc0) === 0x80) end--;
+    if (end === i) end = Math.min(i + budget, bytes.length);
+    parts.push(decoder.decode(bytes.slice(i, end)));
+    i = end;
+    budget = 74;
+  }
+  return parts[0] + parts.slice(1).map((s) => "\r\n " + s).join("");
+}
+
+function ymdCompact(s) {
+  return String(s || "").replaceAll("-", "");
+}
+
+/** Exclusive DATE end: day after an inclusive civil date, using UTC date arithmetic. */
+export function ymdPlusOne(s) {
+  const [y, m, d] = String(s).split("-").map(Number);
+  if (!y || !m || !d) return "";
+  const dt = new Date(Date.UTC(y, m - 1, d + 1));
+  const yy = dt.getUTCFullYear();
+  const mm = String(dt.getUTCMonth() + 1).padStart(2, "0");
+  const dd = String(dt.getUTCDate()).padStart(2, "0");
+  return String(yy) + mm + dd;
+}
+
+function icsStamp(iso) {
+  const raw = String(iso || new Date().toISOString()).replace(/[-:]/g, "").replace(/\.\d+/, "");
+  if (/^\d{8}T\d{6}/.test(raw)) return raw.slice(0, 15) + "Z";
+  return new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "").slice(0, 15) + "Z";
+}
+
+function summaryOf(e, lang) {
+  const s = e?.summary || {};
+  return s[lang] || s.en || "";
+}
+
+/**
+ * All-day ICS for Google/Apple:
+ * DTSTART;VALUE=DATE, DTEND exclusive, stable UID, CRLF, octet folding,
+ * X-WR-CALNAME in the requested language. Undated entries are omitted.
+ */
+export function buildIcs(data, name, opts = {}) {
+  const lang = LANGS.includes(opts.lang) ? opts.lang : "en";
+  const calName = name || CAL_NAMES[lang] || CAL_NAMES.en;
+  const list = (data.entries || []).filter(
+    (e) => e && e.date && !e.undated && /^\d{4}-\d{2}-\d{2}$/.test(e.date)
+  );
+  const dtstamp = icsStamp(data.updatedAt);
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
     "PRODID:-//Incidental AI//Model Release Calendar//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
-    "X-WR-CALNAME:" + icsEscape(name),
+    "X-WR-CALNAME:" + icsEscape(calName),
     "X-WR-TIMEZONE:America/New_York",
   ];
   for (const e of list) {
-    const end = e.endDate
-      ? ymdPlusOne(e.endDate)
-      : ymdPlusOne(e.date);
+    const inclusiveEnd = e.endDate && /^\d{4}-\d{2}-\d{2}$/.test(e.endDate) && e.endDate >= e.date
+      ? e.endDate
+      : e.date;
+    const end = ymdPlusOne(inclusiveEnd);
+    if (!end) continue;
+    const desc = summaryOf(e, lang) + (e.source?.url ? "\nSource: " + e.source.url : "");
     lines.push("BEGIN:VEVENT");
     lines.push("UID:" + e.id + "@model-releases");
     lines.push("DTSTAMP:" + dtstamp);
-    lines.push("DTSTART;VALUE=DATE:" + String(e.date).replaceAll("-", ""));
+    lines.push("DTSTART;VALUE=DATE:" + ymdCompact(e.date));
     lines.push("DTEND;VALUE=DATE:" + end);
     lines.push("SUMMARY:" + icsEscape(e.name + " (" + (e.lab || "") + ")"));
-    lines.push("DESCRIPTION:" + icsEscape((e.summary?.en || "") + "\nSource: " + (e.source?.url || "")));
-    lines.push("URL:" + SITE + "/en/e/" + e.id + ".html");
+    lines.push("DESCRIPTION:" + icsEscape(desc));
+    lines.push("URL:" + SITE + "/" + lang + "/e/" + e.id + ".html");
+    lines.push("STATUS:" + (e.status === "rumor" ? "TENTATIVE" : "CONFIRMED"));
+    lines.push("TRANSP:TRANSPARENT");
     lines.push("END:VEVENT");
   }
   lines.push("END:VCALENDAR");
   return lines.map(icsFold).join("\r\n") + "\r\n";
-}
-
-function ymdPlusOne(s) {
-  const t = new Date(s + "T00:00:00Z").getTime() + 86400000;
-  return new Date(t).toISOString().slice(0, 10).replaceAll("-", "");
 }
 
 export function buildRss(data, origin = SITE) {

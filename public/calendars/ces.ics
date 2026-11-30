@@ -12,8 +12,10 @@ DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:CES 2027 (ces)
 DESCRIPTION:The Consumer Electronics Show\, officially dated 6–9 January 
- 2027 in Las Vegas. The organizer states that registration is open.\nSour
- ce: https://www.ces.tech/
+ 2027 in Las Vegas. The organizer states that registration is open.\nSource
+ : https://www.ces.tech/
 URL:https://models.incidental.site/en/e/ces-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

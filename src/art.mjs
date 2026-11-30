@@ -10,9 +10,9 @@ export function hashId(s) {
 }
 
 const PAL = {
-  released: { bg: "#171614", a: "#e10600", b: "#efe8df", c: "#2a2724", d: "#f6f5f3" },
-  upcoming: { bg: "#e10600", a: "#171614", b: "#efe8df", c: "#9b0700", d: "#fff" },
-  rumor: { bg: "#2a2724", a: "#e10600", b: "#efe8df", c: "#171614", d: "#f6f5f3" },
+  released: { bg: "#1a1917", a: "#4a4742", b: "#efe8df", c: "#2c2a27", d: "#f6f5f3" },
+  upcoming: { bg: "#e7e1d7", a: "#171614", b: "#f6f5f3", c: "#8a857c", d: "#2a2724" },
+  rumor: { bg: "#2a2724", a: "#efe8df", b: "#171614", c: "#6d6962", d: "#f3f1ee" },
 };
 
 function grainFilter(id) {
@@ -76,17 +76,17 @@ export function heroDiscSvg() {
     <defs>
       ${grainFilter("hd")}
       <radialGradient id="sun" cx="46%" cy="42%" r="54%">
-        <stop offset="0%" stop-color="#ff4a3a"/>
-        <stop offset="55%" stop-color="#e10600"/>
-        <stop offset="100%" stop-color="#8a0400"/>
+        <stop offset="0%" stop-color="#f6f5f3"/>
+        <stop offset="55%" stop-color="#d8d0c6"/>
+        <stop offset="100%" stop-color="#b7b0a6"/>
       </radialGradient>
     </defs>
-    <rect width="360" height="560" fill="#e10600"/>
+    <rect width="360" height="560" fill="#efe8df"/>
     <g filter="url(#hd)">
       <circle class="glow" cx="180" cy="280" r="168" fill="url(#sun)"/>
-      <circle cx="180" cy="280" r="168" fill="none" stroke="#9b0700" stroke-width="22" opacity="0.35"/>
-      <circle cx="70" cy="120" r="44" fill="#171614" opacity="0.35"/>
-      <circle cx="280" cy="430" r="70" fill="#efe8df" opacity="0.9"/>
+      <circle cx="180" cy="280" r="168" fill="none" stroke="#171614" stroke-width="8" opacity="0.12"/>
+      <circle cx="70" cy="120" r="44" fill="#171614" opacity="0.28"/>
+      <circle cx="280" cy="430" r="70" fill="#f6f5f3" opacity="0.95"/>
       <circle cx="300" cy="150" r="16" fill="#171614"/>
     </g>
   </svg>`;
@@ -97,9 +97,9 @@ export function heroOrbitsSvg() {
     <defs>${grainFilter("ho")}</defs>
     <rect width="320" height="180" fill="#242220"/>
     <g class="orbit" filter="url(#ho)">
-      <circle cx="160" cy="90" r="28" fill="#e10600"/>
+      <circle cx="160" cy="90" r="28" fill="#efe8df"/>
       <circle cx="160" cy="90" r="52" fill="none" stroke="#efe8df" stroke-width="10" stroke-dasharray="80 40"/>
-      <circle cx="160" cy="90" r="76" fill="none" stroke="#e10600" stroke-width="12" stroke-dasharray="120 70" stroke-linecap="round"/>
+      <circle cx="160" cy="90" r="76" fill="none" stroke="#8a857c" stroke-width="12" stroke-dasharray="120 70" stroke-linecap="round"/>
       <circle cx="160" cy="90" r="100" fill="none" stroke="#f6f5f3" stroke-width="6" stroke-dasharray="20 28" opacity="0.7"/>
     </g>
   </svg>`;
@@ -111,10 +111,10 @@ export function heroBarsSvg() {
     <rect width="520" height="160" fill="#efe8df"/>
     <g filter="url(#hb)">
       <rect x="0" y="28" width="520" height="18" fill="#171614"/>
-      <rect x="0" y="62" width="340" height="22" fill="#e10600"/>
+      <rect x="0" y="62" width="340" height="22" fill="#8a857c"/>
       <rect x="0" y="100" width="200" height="14" fill="#171614" opacity="0.55"/>
       <rect x="360" y="58" width="80" height="30" rx="6" fill="#171614"/>
-      <circle cx="480" cy="74" r="16" fill="#e10600"/>
+      <circle cx="480" cy="74" r="16" fill="#171614"/>
     </g>
   </svg>`;
 }
@@ -124,9 +124,9 @@ export function heroSealSvg() {
     <defs>${grainFilter("hs")}</defs>
     <rect width="200" height="160" fill="#171614"/>
     <g filter="url(#hs)">
-      <circle cx="100" cy="80" r="52" fill="#e10600"/>
+      <circle cx="100" cy="80" r="52" fill="#efe8df"/>
       <circle cx="100" cy="80" r="38" fill="none" stroke="#171614" stroke-width="6"/>
-      <circle cx="100" cy="80" r="22" fill="#efe8df"/>
+      <circle cx="100" cy="80" r="22" fill="#2a2724"/>
     </g>
   </svg>`;
 }

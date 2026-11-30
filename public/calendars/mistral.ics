@@ -11,11 +11,13 @@ DTSTAMP:20261129T223000Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Mistral Large 4 (mistral)
-DESCRIPTION:Mistral released open weights for Large 4. The lab describes 
- it as a roughly 1-trillion-parameter\, natively multimodal open-weight m
- odel\, available on Hugging Face for self-hosting.\nSource: https://mist
- ral.ai/news/mistral-large-4-oss/
+DESCRIPTION:Mistral released open weights for Large 4. The lab describes it
+  as a roughly 1-trillion-parameter\, natively multimodal open-weight model
+ \, available on Hugging Face for self-hosting.\nSource: https://mistral.ai
+ /news/mistral-large-4-oss/
 URL:https://models.incidental.site/en/e/mistral-large-4.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mistral-large-4-preview@model-releases
@@ -23,9 +25,11 @@ DTSTAMP:20261129T223000Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:Mistral Large 4 Preview (mistral)
-DESCRIPTION:Mistral unveiled Large 4\, also called Le Chonk\, a natively 
- multimodal model\, first offered as a public preview on the API.\nSource
- : https://mistral.ai/news/mistral-large-4/
+DESCRIPTION:Mistral unveiled Large 4\, also called Le Chonk\, a natively mu
+ ltimodal model\, first offered as a public preview on the API.\nSource: ht
+ tps://mistral.ai/news/mistral-large-4/
 URL:https://models.incidental.site/en/e/mistral-large-4-preview.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

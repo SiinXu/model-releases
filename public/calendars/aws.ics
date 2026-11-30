@@ -12,8 +12,10 @@ DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261205
 SUMMARY:AWS re:Invent 2026 (aws)
 DESCRIPTION:Amazon Web Services’ annual conference\, officially scheduled
-  for 30 November to 4 December 2026 in Las Vegas.\nSource: https://aws.a
- mazon.com/events/reinvent/
+  for 30 November to 4 December 2026 in Las Vegas.\nSource: https://aws.ama
+ zon.com/events/reinvent/
 URL:https://models.incidental.site/en/e/aws-reinvent-2026.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

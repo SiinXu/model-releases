@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — qwen
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:qwen4-max@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Qwen4-Max (qwen)
+DESCRIPTION:Alibaba unveiled Qwen4-Max\, a flagship multimodal model. The c
+ ompany describes native vision\, a 1-million-token context\, and availabil
+ ity through QwenCloud.\nSource: https://www.alibabagroup.com/en-US/documen
+ t-2060139246777270272
+URL:https://models.incidental.site/en/e/qwen4-max.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

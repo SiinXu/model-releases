@@ -6,40 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Model Release Calendar — xai
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:grok-4-8@model-releases
-DTSTAMP:20261129T223000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Grok 4.8 (xai)
-DESCRIPTION:On November 10\, 2026\, Elon Musk wrote that Grok 4.8 had fin
- ished pre-training\, was in reinforcement learning\, and would begin a l
- imited rollout to Bot users later that week. xAI has not published a dat
- e for a general or API release.\nSource: https://x.com/elonmusk/status/2
- 120088070443655190
-URL:https://models.incidental.site/en/e/grok-4-8.html
-END:VEVENT
-BEGIN:VEVENT
-UID:grok-5@model-releases
-DTSTAMP:20261129T223000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Grok 5 (xai)
-DESCRIPTION:TeslaNorth reported that\, in a November 10\, 2026 reply\, El
- on Musk said Grok 5 “should exceed Opus 5.5 and maybe that happens in 2 
- or 3 months.” That is an estimate\, not an official release date from xA
- I. Treat the original report as the source of truth.\nSource: https://te
- slanorth.com/2026/11/10/grok-4-8-coming-this-week-rebuild/
-URL:https://models.incidental.site/en/e/grok-5.html
-END:VEVENT
-BEGIN:VEVENT
 UID:grok-4-7@model-releases
 DTSTAMP:20261129T223000Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:Grok 4.7 (xai)
 DESCRIPTION:xAI’s frontier model\, presented for coding\, agentic tasks\,
-  and knowledge work\, with a 500\,000-token context window according to 
- the lab.\nSource: https://x.ai/news/grok-4-7
+  and knowledge work\, with a 500\,000-token context window according to th
+ e lab.\nSource: https://x.ai/news/grok-4-7
 URL:https://models.incidental.site/en/e/grok-4-7.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

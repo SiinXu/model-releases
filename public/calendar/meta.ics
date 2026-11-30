@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — meta
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:muse-spark-open@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Muse Spark Open (meta)
+DESCRIPTION:Meta released an open-weight multimodal mixture-of-experts mode
+ l. The lab cites about 816 billion total parameters\, 42 billion active\, 
+ and a 1-million-token context\, available on Hugging Face.\nSource: https:
+ //research.meta.ai/blog/muse-spark-open
+URL:https://models.incidental.site/en/e/muse-spark-open.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

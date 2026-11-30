@@ -1,0 +1,492 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calendario de lanzamientos de modelos
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:nvidia-gtc-2027@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270319
+SUMMARY:NVIDIA GTC 2027 (nvidia)
+DESCRIPTION:La GPU Technology Conference de NVIDIA. El sitio oficial indica
+  la reunión de 2027 en San José del 14 al 18 de marzo.\nSource: https://
+ www.nvidia.com/gtc/
+URL:https://models.incidental.site/es/e/nvidia-gtc-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwc-2027@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC Barcelona 2027 (mwc)
+DESCRIPTION:El Mobile World Congress de la GSMA\, con fechas oficiales del 
+ 1 al 4 de marzo de 2027 en Fira Gran Via\, Barcelona.\nSource: https://www
+ .mwcbarcelona.com/
+URL:https://models.incidental.site/es/e/mwc-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ces-2027@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027 (ces)
+DESCRIPTION:El Consumer Electronics Show\, con fechas oficiales del 6 al 9 
+ de enero de 2027 en Las Vegas. El organizador indica que el registro ya es
+ tá abierto.\nSource: https://www.ces.tech/
+URL:https://models.incidental.site/es/e/ces-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:neurips-2026@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261213
+SUMMARY:NeurIPS 2026 (neurips)
+DESCRIPTION:La 40.ª conferencia sobre sistemas de procesamiento de la info
+ rmación neuronal. La reunión principal oficial es en Sídney\, del 6 al 
+ 12 de diciembre de 2026\, con sedes satélite en Atlanta y París.\nSource
+ : https://neurips.cc/Conferences/2026
+URL:https://models.incidental.site/es/e/neurips-2026.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-reinvent-2026@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261205
+SUMMARY:AWS re:Invent 2026 (aws)
+DESCRIPTION:La conferencia anual de Amazon Web Services\, con fechas oficia
+ les del 30 de noviembre al 4 de diciembre de 2026 en Las Vegas.\nSource: h
+ ttps://aws.amazon.com/events/reinvent/
+URL:https://models.incidental.site/es/e/aws-reinvent-2026.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:glm-5-4@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:GLM-5.4 (zhipu)
+DESCRIPTION:Zhipu publicó GLM-5.4\, un modelo insignia basado en una arqui
+ tectura Loop Transformer\, orientado a tareas de programación más amplia
+ s. El laboratorio indica que la API llegará pronto y que los pesos se abr
+ irán tras reforzar la seguridad.\nSource: https://z.ai/blog/glm-5.4
+URL:https://models.incidental.site/es/e/glm-5-4.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-neon@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Gemini 4 Neon (google)
+DESCRIPTION:Un modelo de frontera Gemini 4 más rápido y económico para i
+ ngeniería de software compleja\, trabajo de conocimiento y flujos cientí
+ ficos\, en el nivel de pago de la API de Gemini.\nSource: https://blog.goo
+ gle/innovation-and-ai/models-and-research/gemini-models/introducing-gemini
+ -4-neon/
+URL:https://models.incidental.site/es/e/gemini-4-neon.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:astra-law-6-2@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Astra for Law 6.2 (openai)
+DESCRIPTION:OpenAI actualizó su modelo jurídico\, Astra for Law\, a la ve
+ rsión 6.2 junto con la familia GPT-6.2.\nSource: https://openai.com/index
+ /astra-law-6-2
+URL:https://models.incidental.site/es/e/astra-law-6-2.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-2-astra@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GPT-6.2 Astra (openai)
+DESCRIPTION:El último modelo insignia de OpenAI para los proyectos profesi
+ onales más exigentes. La empresa afirma que marca nuevos resultados en va
+ rias evaluaciones de trabajo de largo alcance a un coste menor.\nSource: h
+ ttps://openai.com/index/introducing-gpt-6-2-astra-sol
+URL:https://models.incidental.site/es/e/gpt-6-2-astra.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-2-sol@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GPT-6.2 Sol (openai)
+DESCRIPTION:Publicado junto con GPT-6.2 Astra\, es el modelo de trabajo dia
+ rio. OpenAI afirma que es más capaz y eficiente en tokens en flujos de ag
+ entes de varios pasos y en la escritura.\nSource: https://openai.com/index
+ /introducing-gpt-6-2-astra-sol
+URL:https://models.incidental.site/es/e/gpt-6-2-sol.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:qwen4-max@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Qwen4-Max (qwen)
+DESCRIPTION:Alibaba presentó Qwen4-Max\, un modelo multimodal insignia. La
+  empresa describe visión nativa\, un contexto de un millón de tokens y d
+ isponibilidad a través de QwenCloud.\nSource: https://www.alibabagroup.co
+ m/en-US/document-2060139246777270272
+URL:https://models.incidental.site/es/e/qwen4-max.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-hydrogen@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Gemini 4 Hydrogen (google)
+DESCRIPTION:Un modelo Gemini 4 más rápido y económico para la programaci
+ ón cotidiana y los flujos agénticos\, con un contexto de un millón de t
+ okens\, y disponible en más niveles de producto.\nSource: https://blog.go
+ ogle/innovation-and-ai/models-and-research/gemini-models/introducing-gemin
+ i-4-hydrogen/
+URL:https://models.incidental.site/es/e/gemini-4-hydrogen.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-carbon@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Gemini 4 Carbon (google)
+DESCRIPTION:Google lo presenta como su modelo más potente en ese momento\,
+  orientado al trabajo agéntico de largo alcance\, la ingeniería de softw
+ are compleja y el razonamiento científico\, en la API de pago y en los pl
+ anes Ultra.\nSource: https://blog.google/innovation-and-ai/models-and-rese
+ arch/gemini-models/gemini-4-carbon-now-available/
+URL:https://models.incidental.site/es/e/gemini-4-carbon.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-fable-5-2@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Claude Fable 5.2 (anthropic)
+DESCRIPTION:Una nueva mejora de Fable. Anthropic informa avances en program
+ ación\, razonamiento y visión\, una salida más rápida y un modo rápid
+ o opcional\, para el trabajo técnico más abierto.\nSource: https://www.a
+ nthropic.com/claude-fable-and-mythos-5-2
+URL:https://models.incidental.site/es/e/claude-fable-5-2.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-mythos-5-2@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Claude Mythos 5.2 (anthropic)
+DESCRIPTION:El mismo modelo subyacente que Fable 5.2\, con menos salvaguard
+ as de ciberseguridad y biología\, limitado a organizaciones de los progra
+ mas de verificación en ciencias de la vida y ciberseguridad de Anthropic.
+ \nSource: https://www.anthropic.com/claude-fable-and-mythos-5-2
+URL:https://models.incidental.site/es/e/claude-mythos-5-2.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-cyber@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:GPT-6 Cyber (openai)
+DESCRIPTION:OpenAI publicó GPT-6 Cyber para agentes de ciberseguridad alin
+ eados\, destinado a casos de uso de seguridad previamente evaluados.\nSour
+ ce: https://openai.com/index/introducing-gpt-6-cyber
+URL:https://models.incidental.site/es/e/gpt-6-cyber.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral-large-4@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Mistral Large 4 (mistral)
+DESCRIPTION:Mistral publicó los pesos abiertos de Large 4. El laboratorio 
+ lo describe como un modelo nativamente multimodal de unos 1 billón de par
+ ámetros\, disponible en Hugging Face para alojarlo uno mismo.\nSource: ht
+ tps://mistral.ai/news/mistral-large-4-oss/
+URL:https://models.incidental.site/es/e/mistral-large-4.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-1-terra@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:GPT-6.1 Terra (openai)
+DESCRIPTION:Un modelo GPT-6 más rápido y económico para el razonamiento 
+ visual\, el uso preciso del ordenador y una escritura natural\, disponible
+  en ChatGPT Work\, Codex y la API.\nSource: https://openai.com/index/intro
+ ducing-gpt-6-1-terra
+URL:https://models.incidental.site/es/e/gpt-6-1-terra.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:muse-spark-open@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Muse Spark Open (meta)
+DESCRIPTION:Meta publicó un modelo multimodal de mezcla de expertos con pe
+ sos abiertos. El laboratorio cita unos 816 000 millones de parámetros en 
+ total\, 42 000 millones activos y un contexto de un millón de tokens\, en
+  Hugging Face.\nSource: https://research.meta.ai/blog/muse-spark-open
+URL:https://models.incidental.site/es/e/muse-spark-open.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-haiku-5-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Claude Haiku 5.5 (anthropic)
+DESCRIPTION:El modelo pequeño más rápido y económico de Anthropic hasta
+  la fecha\, pensado para trabajo de alto volumen y baja latencia\, como re
+ súmenes\, subagentes y uso del navegador.\nSource: https://www.anthropic.
+ com/claude-haiku-5-5
+URL:https://models.incidental.site/es/e/claude-haiku-5-5.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral-large-4-preview@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Mistral Large 4 Preview (mistral)
+DESCRIPTION:Mistral presentó Large 4\, también llamado Le Chonk\, un mode
+ lo nativamente multimodal\, primero como vista previa pública en la API.\
+ nSource: https://mistral.ai/news/mistral-large-4/
+URL:https://models.incidental.site/es/e/mistral-large-4-preview.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-argon@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Gemini 4 Argon (google)
+DESCRIPTION:Un modelo de frontera de Gemini 4 de Google DeepMind. Primero s
+ e ofreció a defensores de ciberseguridad de confianza y\, el 13 de octubr
+ e de 2026\, se amplió a más desarrolladores y empresas.\nSource: https:/
+ /blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-
+ argon/
+URL:https://models.incidental.site/es/e/gemini-4-argon.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-1-sol@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:GPT-6.1 Sol (openai)
+DESCRIPTION:OpenAI actualizó la línea Sol con GPT-6.1 Sol\, buscando una 
+ calidad cercana a la del modelo insignia a menor coste.\nSource: https://o
+ penai.com/index/introducing-gpt-6-1-sol
+URL:https://models.incidental.site/es/e/gpt-6-1-sol.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-sonnet-5-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Claude Sonnet 5.5 (anthropic)
+DESCRIPTION:El modelo intermedio de Claude 5.5 para tareas cotidianas bien 
+ delimitadas\, corrección de errores y documentos pulidos. Anthropic afirm
+ a que es más rápido y barato por tarea que Sonnet 5.\nSource: https://ww
+ w.anthropic.com/claude-sonnet-5-5
+URL:https://models.incidental.site/es/e/claude-sonnet-5-5.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-opus-5-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Claude Opus 5.5 (anthropic)
+DESCRIPTION:El primer modelo de la familia Claude 5.5. Anthropic lo present
+ a como el motor diario más capaz\, y afirma que se acerca a Fable 5.1 en 
+ la mayoría del trabajo a un coste menor.\nSource: https://www.anthropic.c
+ om/claude-opus-5-5
+URL:https://models.incidental.site/es/e/claude-opus-5-5.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-luna@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:GPT-6 Luna (openai)
+DESCRIPTION:Publicado junto con Sol\, Luna es el modelo eficiente y más ec
+ onómico de GPT-6 para tareas de alto volumen y alcance definido.\nSource:
+  https://openai.com/index/introducing-gpt-6-sol-and-luna
+URL:https://models.incidental.site/es/e/gpt-6-luna.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-sol@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:GPT-6 Sol (openai)
+DESCRIPTION:OpenAI amplió la familia GPT-6 con GPT-6 Sol\, un modelo equil
+ ibrado para el trabajo complejo del día a día.\nSource: https://openai.c
+ om/index/introducing-gpt-6-sol-and-luna
+URL:https://models.incidental.site/es/e/gpt-6-sol.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grok-4-7@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:Grok 4.7 (xai)
+DESCRIPTION:El modelo de frontera de xAI\, presentado para programación\, 
+ tareas agénticas y trabajo de conocimiento\, con una ventana de contexto 
+ de 500 000 tokens según el laboratorio.\nSource: https://x.ai/news/grok-4
+ -7
+URL:https://models.incidental.site/es/e/grok-4-7.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:astra-for-law@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:Astra for Law (openai)
+DESCRIPTION:OpenAI publicó una versión especializada de Astra para el tra
+ bajo jurídico\, incluida la investigación y la redacción legal.\nSource
+ : https://openai.com/index/astra-for-law
+URL:https://models.incidental.site/es/e/astra-for-law.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepseek-v4-1-flash@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:DeepSeek-V4.1-Flash (deepseek)
+DESCRIPTION:DeepSeek publicó V4.1-Flash\, descrito por el laboratorio como
+  un modelo multimodal más rápido y eficiente\, disponible en la API de D
+ eepSeek. Reuters también informó del lanzamiento el mismo día.\nSource:
+  https://www.deepseek.com/en/news/deepseek-v4-1-flash/
+URL:https://models.incidental.site/es/e/deepseek-v4-1-flash.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-astra@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:GPT-6 Astra (openai)
+DESCRIPTION:OpenAI presentó el modelo insignia de la familia GPT-6\, orien
+ tado al razonamiento\, la programación y el uso del ordenador\, y lo desp
+ legó en la API\, ChatGPT\, Azure y AWS.\nSource: https://openai.com/index
+ /gpt-6-astra
+URL:https://models.incidental.site/es/e/gpt-6-astra.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-fable-5-1@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Claude Fable 5.1 (anthropic)
+DESCRIPTION:Anthropic actualizó la línea Fable para el trabajo técnico m
+ ás exigente y la puso a disposición de forma amplia. El mismo anuncio pr
+ esentó Mythos 5.1\, con menos salvaguardas.\nSource: https://www.anthropi
+ c.com/claude-fable-and-mythos-5-1
+URL:https://models.incidental.site/es/e/claude-fable-5-1.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-mythos-5-1@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Claude Mythos 5.1 (anthropic)
+DESCRIPTION:El mismo modelo subyacente que Fable 5.1\, con menos salvaguard
+ as de ciberseguridad y biología\, y disponible solo para organizaciones v
+ erificadas.\nSource: https://www.anthropic.com/claude-fable-and-mythos-5-1
+URL:https://models.incidental.site/es/e/claude-mythos-5-1.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kimi-k3@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:Kimi K3 (moonshot)
+DESCRIPTION:Moonshot publicó Kimi K3\, un modelo de frontera abierto. El b
+ log técnico describe unos 2\,8 billones de parámetros\, visión nativa y
+  un contexto de un millón de tokens\, con pesos previstos para el 27 de j
+ ulio de 2026. Reuters informó del lanzamiento.\nSource: https://www.kimi.
+ ai/blog/kimi-k3
+URL:https://models.incidental.site/es/e/kimi-k3.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:minimax-m3@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:MiniMax M3 (minimax)
+DESCRIPTION:MiniMax publicó el modelo M3 con pesos abiertos. El laboratori
+ o destaca la programación y las capacidades agénticas\, un contexto de u
+ n millón de tokens\, entrada nativa de imagen y vídeo\, y la capacidad d
+ e manejar un ordenador de escritorio.\nSource: https://www.minimax.io/blog
+ /minimax-m3
+URL:https://models.incidental.site/es/e/minimax-m3.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

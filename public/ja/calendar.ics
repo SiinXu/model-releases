@@ -1,0 +1,502 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:モデル公開カレンダー
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:nvidia-gtc-2027@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270319
+SUMMARY:NVIDIA GTC 2027 (nvidia)
+DESCRIPTION:NVIDIA の GPU Technology Conference です。公式サイト
+ では 2027 年のサンノゼ開催を 3 月 14 日から 18 日として
+ います。\nSource: https://www.nvidia.com/gtc/
+URL:https://models.incidental.site/ja/e/nvidia-gtc-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwc-2027@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC Barcelona 2027 (mwc)
+DESCRIPTION:GSMA 主催の Mobile World Congress です。公式日程は 2
+ 027 年 3 月 1 日から 4 日、バルセロナの Fira Gran Via です
+ 。\nSource: https://www.mwcbarcelona.com/
+URL:https://models.incidental.site/ja/e/mwc-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ces-2027@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027 (ces)
+DESCRIPTION:Consumer Electronics Show です。公式日程は 2027 年 1 
+ 月 6 日から 9 日、ラスベガス開催で、主催者は登録開
+ 始を案内しています。\nSource: https://www.ces.tech/
+URL:https://models.incidental.site/ja/e/ces-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:neurips-2026@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261213
+SUMMARY:NeurIPS 2026 (neurips)
+DESCRIPTION:第 40 回 Neural Information Processing Systems 会議です
+ 。公式の主会場はシドニーで、2026 年 12 月 6 日から 12 
+ 日、アトランタとパリにサテライトがあります。\nSource
+ : https://neurips.cc/Conferences/2026
+URL:https://models.incidental.site/ja/e/neurips-2026.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-reinvent-2026@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261205
+SUMMARY:AWS re:Invent 2026 (aws)
+DESCRIPTION:Amazon Web Services の年次会議で、公式日程は 2026 
+ 年 11 月 30 日から 12 月 4 日、ラスベガス開催です。\nSou
+ rce: https://aws.amazon.com/events/reinvent/
+URL:https://models.incidental.site/ja/e/aws-reinvent-2026.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:glm-5-4@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:GLM-5.4 (zhipu)
+DESCRIPTION:Zhipu が Loop Transformer アーキテクチャに基づく旗
+ 艦モデル GLM-5.4 を公開しました。より広いコーディン
+ グ作業向けで、API は近日提供、ウェイトは安全対策の
+ 後に公開予定とされています。\nSource: https://z.ai/blog/glm-
+ 5.4
+URL:https://models.incidental.site/ja/e/glm-5-4.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-neon@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Gemini 4 Neon (google)
+DESCRIPTION:複雑なソフトウェア工学、知識労働、科学的な
+ 作業向けの、より速く低コストな Gemini 4 最先端モデル
+ で、有料の Gemini API 階層で提供されます。\nSource: https:/
+ /blog.google/innovation-and-ai/models-and-research/gemini-models/introduci
+ ng-gemini-4-neon/
+URL:https://models.incidental.site/ja/e/gemini-4-neon.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:astra-law-6-2@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Astra for Law 6.2 (openai)
+DESCRIPTION:法律向けの Astra が 6.2 に更新され、GPT-6.2 系列
+ と同時に投入されました。\nSource: https://openai.com/index/ast
+ ra-law-6-2
+URL:https://models.incidental.site/ja/e/astra-law-6-2.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-2-astra@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GPT-6.2 Astra (openai)
+DESCRIPTION:OpenAI の最新旗艦モデルで、最も難しい専門プ
+ ロジェクト向けです。同社は、複数の長時間作業評価
+ で、より低いコストで新たな水準に達したとしていま
+ す。\nSource: https://openai.com/index/introducing-gpt-6-2-astra-sol
+URL:https://models.incidental.site/ja/e/gpt-6-2-astra.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-2-sol@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GPT-6.2 Sol (openai)
+DESCRIPTION:GPT-6.2 Astra と同日公開の日常向け主力モデルで
+ す。OpenAI は、多段階のエージェント作業と文章作成で
+ より賢く、トークン効率も高いとしています。\nSource: h
+ ttps://openai.com/index/introducing-gpt-6-2-astra-sol
+URL:https://models.incidental.site/ja/e/gpt-6-2-sol.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:qwen4-max@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Qwen4-Max (qwen)
+DESCRIPTION:Alibaba が旗艦のマルチモーダルモデル Qwen4-Max 
+ を発表しました。同社はネイティブな視覚機能、100 万
+ トークンのコンテキスト、QwenCloud 経由の提供を挙げて
+ います。\nSource: https://www.alibabagroup.com/en-US/document-20601392
+ 46777270272
+URL:https://models.incidental.site/ja/e/qwen4-max.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-hydrogen@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Gemini 4 Hydrogen (google)
+DESCRIPTION:日常のコーディングとエージェント作業向けの
+ 、より速く低コストな Gemini 4 モデルです。100 万トーク
+ ンのコンテキストを備え、より広い製品階層で提供さ
+ れます。\nSource: https://blog.google/innovation-and-ai/models-and-res
+ earch/gemini-models/introducing-gemini-4-hydrogen/
+URL:https://models.incidental.site/ja/e/gemini-4-hydrogen.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-carbon@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Gemini 4 Carbon (google)
+DESCRIPTION:Google は、当時最も強力なモデルだと位置づけ
+ 、長時間のエージェント作業、複雑なソフトウェア工
+ 学、科学的推論向けとし、有料 API と Ultra プランで提
+ 供しました。\nSource: https://blog.google/innovation-and-ai/models-a
+ nd-research/gemini-models/gemini-4-carbon-now-available/
+URL:https://models.incidental.site/ja/e/gemini-4-carbon.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-fable-5-2@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Claude Fable 5.2 (anthropic)
+DESCRIPTION:Fable の再更新です。Anthropic はコーディング、
+ 推論、視覚理解の向上、より速い出力、任意の高速モ
+ ードを挙げ、最も自由度の高い技術作業向けとしてい
+ ます。\nSource: https://www.anthropic.com/claude-fable-and-mythos-5-2
+URL:https://models.incidental.site/ja/e/claude-fable-5-2.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-mythos-5-2@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Claude Mythos 5.2 (anthropic)
+DESCRIPTION:Fable 5.2 と同じ基盤モデルで、サイバーセキュ
+ リティと生物学の制限を緩めています。Anthropic の生命
+ 科学およびサイバー検証プログラムに参加する組織に
+ 限られます。\nSource: https://www.anthropic.com/claude-fable-and-myt
+ hos-5-2
+URL:https://models.incidental.site/ja/e/claude-mythos-5-2.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-cyber@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:GPT-6 Cyber (openai)
+DESCRIPTION:OpenAI は、審査を経たセキュリティ用途向けに
+ 、整合性を重視したサイバーセキュリティエージェン
+ ト用モデル GPT-6 Cyber を公開しました。\nSource: https://open
+ ai.com/index/introducing-gpt-6-cyber
+URL:https://models.incidental.site/ja/e/gpt-6-cyber.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral-large-4@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Mistral Large 4 (mistral)
+DESCRIPTION:Mistral が Large 4 のオープンウェイトを公開しま
+ した。同社は約 1 兆パラメータのネイティブ・マルチ
+ モーダルなオープンウェイトモデルとし、Hugging Face で
+ 自己ホストできます。\nSource: https://mistral.ai/news/mistral-la
+ rge-4-oss/
+URL:https://models.incidental.site/ja/e/mistral-large-4.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-1-terra@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:GPT-6.1 Terra (openai)
+DESCRIPTION:視覚的な推論、正確なコンピュータ操作、自然
+ な文章向けの、より速く低コストな GPT-6 モデルで、Chat
+ GPT Work、Codex、API で利用できます。\nSource: https://openai.co
+ m/index/introducing-gpt-6-1-terra
+URL:https://models.incidental.site/ja/e/gpt-6-1-terra.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:muse-spark-open@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Muse Spark Open (meta)
+DESCRIPTION:Meta がオープンウェイトのマルチモーダル MoE 
+ モデルを公開しました。総パラメータ約 8160 億、アク
+ ティブ 420 億、100 万トークンのコンテキストとされ、Hu
+ gging Face で入手できます。\nSource: https://research.meta.ai/blog
+ /muse-spark-open
+URL:https://models.incidental.site/ja/e/muse-spark-open.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-haiku-5-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Claude Haiku 5.5 (anthropic)
+DESCRIPTION:Anthropic にとってこれまでで最速・最安の小型
+ モデルで、要約、サブエージェント、ブラウザ操作な
+ ど、件数が多く遅延に敏感な作業向けです。\nSource: http
+ s://www.anthropic.com/claude-haiku-5-5
+URL:https://models.incidental.site/ja/e/claude-haiku-5-5.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral-large-4-preview@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Mistral Large 4 Preview (mistral)
+DESCRIPTION:Mistral が、ネイティブなマルチモーダルモデル 
+ Large 4（通称 Le Chonk）を発表し、まず API の公開プレビ
+ ューとして提供しました。\nSource: https://mistral.ai/news/mist
+ ral-large-4/
+URL:https://models.incidental.site/ja/e/mistral-large-4-preview.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-argon@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Gemini 4 Argon (google)
+DESCRIPTION:Google DeepMind の Gemini 4 最先端モデルです。当初
+ は信頼できるサイバー防御者向けで、2026 年 10 月 13 日
+ により広い開発者と企業向けに提供が広がりました。\n
+ Source: https://blog.google/innovation-and-ai/models-and-research/gemini-m
+ odels/gemini-4-argon/
+URL:https://models.incidental.site/ja/e/gemini-4-argon.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-1-sol@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:GPT-6.1 Sol (openai)
+DESCRIPTION:OpenAI は Sol 系列を更新し、旗艦に近い品質をよ
+ り低いコストで目指す GPT-6.1 Sol を公開しました。\nSourc
+ e: https://openai.com/index/introducing-gpt-6-1-sol
+URL:https://models.incidental.site/ja/e/gpt-6-1-sol.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-sonnet-5-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Claude Sonnet 5.5 (anthropic)
+DESCRIPTION:範囲の明確な日常作業、バグ修正、文書や資料
+ 向けの Claude 5.5 中位モデルです。Anthropic は、Sonnet 5 よ
+ り速く、作業あたりのコストも低いとしています。\nSou
+ rce: https://www.anthropic.com/claude-sonnet-5-5
+URL:https://models.incidental.site/ja/e/claude-sonnet-5-5.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-opus-5-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Claude Opus 5.5 (anthropic)
+DESCRIPTION:Claude 5.5 家族の最初のモデルです。Anthropic は日
+ 常の主力として位置づけ、ほとんどの作業で Fable 5.1 に
+ 近い性能をより低いコストで発揮するとしています。\n
+ Source: https://www.anthropic.com/claude-opus-5-5
+URL:https://models.incidental.site/ja/e/claude-opus-5-5.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-luna@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:GPT-6 Luna (openai)
+DESCRIPTION:Sol と同じ日に公開された効率重視のモデルで
+ 、件数の多い範囲の明確な作業向けに低価格で提供さ
+ れます。\nSource: https://openai.com/index/introducing-gpt-6-sol-and-l
+ una
+URL:https://models.incidental.site/ja/e/gpt-6-luna.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-sol@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:GPT-6 Sol (openai)
+DESCRIPTION:OpenAI は GPT-6 家族を拡充し、日常の複雑な作業
+ 向けに能力とコストのバランスを取った GPT-6 Sol を投入
+ しました。\nSource: https://openai.com/index/introducing-gpt-6-sol-an
+ d-luna
+URL:https://models.incidental.site/ja/e/gpt-6-sol.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grok-4-7@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:Grok 4.7 (xai)
+DESCRIPTION:xAI の最先端モデルで、コーディング、エージ
+ ェント作業、知識労働向けとされ、同社発表では 50 万
+ トークンのコンテキスト窓を備えます。\nSource: https://x.
+ ai/news/grok-4-7
+URL:https://models.incidental.site/ja/e/grok-4-7.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:astra-for-law@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:Astra for Law (openai)
+DESCRIPTION:OpenAI が法律業務向けの Astra 専用モデルを公開
+ し、法律調査や文書作成などに使えるようにしました
+ 。\nSource: https://openai.com/index/astra-for-law
+URL:https://models.incidental.site/ja/e/astra-for-law.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepseek-v4-1-flash@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:DeepSeek-V4.1-Flash (deepseek)
+DESCRIPTION:DeepSeek が V4.1-Flash を公開しました。同社はより
+ 速く効率的なマルチモーダルモデルとし、DeepSeek API で
+ 提供しています。ロイターも同日に報じています。\nSou
+ rce: https://www.deepseek.com/en/news/deepseek-v4-1-flash/
+URL:https://models.incidental.site/ja/e/deepseek-v4-1-flash.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-astra@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:GPT-6 Astra (openai)
+DESCRIPTION:OpenAI が GPT-6 系列の旗艦モデルを発表しました
+ 。推論、コーディング、コンピュータ操作を対象とし
+ 、API、ChatGPT、Azure、AWS で提供されます。\nSource: https://o
+ penai.com/index/gpt-6-astra
+URL:https://models.incidental.site/ja/e/gpt-6-astra.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-fable-5-1@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Claude Fable 5.1 (anthropic)
+DESCRIPTION:Anthropic は、最も要求の高い技術作業向けに Fabl
+ e 系列を更新し、広く提供を開始しました。同日、安全
+ 対策を一部緩めた Mythos 5.1 も紹介されています。\nSource
+ : https://www.anthropic.com/claude-fable-and-mythos-5-1
+URL:https://models.incidental.site/ja/e/claude-fable-5-1.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-mythos-5-1@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Claude Mythos 5.1 (anthropic)
+DESCRIPTION:Fable 5.1 と同じ基盤モデルですが、サイバーセ
+ キュリティと生物学の制限を緩めており、審査を経た
+ 組織に限って提供されます。\nSource: https://www.anthropic.com
+ /claude-fable-and-mythos-5-1
+URL:https://models.incidental.site/ja/e/claude-mythos-5-1.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kimi-k3@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:Kimi K3 (moonshot)
+DESCRIPTION:Moonshot がオープンな最先端モデル Kimi K3 を公開
+ しました。技術ブログでは約 2.8 兆パラメータ、ネイテ
+ ィブ視覚、100 万トークンのコンテキスト、2026 年 7 月 2
+ 7 日までのウェイト公開が述べられています。ロイター
+ も報じています。\nSource: https://www.kimi.ai/blog/kimi-k3
+URL:https://models.incidental.site/ja/e/kimi-k3.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:minimax-m3@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:MiniMax M3 (minimax)
+DESCRIPTION:MiniMax がオープンウェイトの M3 を公開しました
+ 。同社はコーディングとエージェント能力、100 万トー
+ クンのコンテキスト、画像と動画のネイティブ入力、
+ デスクトップ操作を特徴として挙げています。\nSource: h
+ ttps://www.minimax.io/blog/minimax-m3
+URL:https://models.incidental.site/ja/e/minimax-m3.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,473 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:模型发布日历
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:nvidia-gtc-2027@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270319
+SUMMARY:NVIDIA GTC 2027 (nvidia)
+DESCRIPTION:NVIDIA 的 GPU 技术大会，官方页面将 2027 年圣何塞
+ 会议标为 3 月 14 日至 18 日。\nSource: https://www.nvidia.com/gtc
+ /
+URL:https://models.incidental.site/zh-Hans/e/nvidia-gtc-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwc-2027@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC Barcelona 2027 (mwc)
+DESCRIPTION:GSMA 主办的世界移动通信大会，官方日期为 2027 
+ 年 3 月 1 日至 4 日，地点在巴塞罗那 Fira Gran Via。\nSource:
+  https://www.mwcbarcelona.com/
+URL:https://models.incidental.site/zh-Hans/e/mwc-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ces-2027@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027 (ces)
+DESCRIPTION:消费电子展，官方日期为 2027 年 1 月 6 日至 9 日
+ ，在拉斯维加斯举行，主办方已开放注册。\nSource: https:/
+ /www.ces.tech/
+URL:https://models.incidental.site/zh-Hans/e/ces-2027.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:neurips-2026@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261213
+SUMMARY:NeurIPS 2026 (neurips)
+DESCRIPTION:第四十届神经信息处理系统大会，官方主会场在
+ 悉尼，时间为 2026 年 12 月 6 日至 12 日，并在亚特兰大与
+ 巴黎设分会场。\nSource: https://neurips.cc/Conferences/2026
+URL:https://models.incidental.site/zh-Hans/e/neurips-2026.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-reinvent-2026@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261205
+SUMMARY:AWS re:Invent 2026 (aws)
+DESCRIPTION:亚马逊云科技的年度大会，官方日程为 2026 年 11
+  月 30 日至 12 月 4 日，在拉斯维加斯举行。\nSource: https:/
+ /aws.amazon.com/events/reinvent/
+URL:https://models.incidental.site/zh-Hans/e/aws-reinvent-2026.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:glm-5-4@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:GLM-5.4 (zhipu)
+DESCRIPTION:智谱发布基于 Loop Transformer 架构的旗舰模型 GLM-5
+ .4，官方强调面向更广义的编程任务，并称 API 即将推出
+ 、权重将在安全加固后开源。\nSource: https://z.ai/blog/glm-5.4
+URL:https://models.incidental.site/zh-Hans/e/glm-5-4.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-neon@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Gemini 4 Neon (google)
+DESCRIPTION:更快、成本更低的 Gemini 4 前沿型号，面向复杂
+ 软件工程、知识工作与科学流程，在付费 API 档位提供。
+ \nSource: https://blog.google/innovation-and-ai/models-and-research/gemini
+ -models/introducing-gemini-4-neon/
+URL:https://models.incidental.site/zh-Hans/e/gemini-4-neon.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:astra-law-6-2@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Astra for Law 6.2 (openai)
+DESCRIPTION:面向法律工作的 Astra 更新至 6.2，与 GPT-6.2 同期
+ 推出。\nSource: https://openai.com/index/astra-law-6-2
+URL:https://models.incidental.site/zh-Hans/e/astra-law-6-2.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-2-astra@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GPT-6.2 Astra (openai)
+DESCRIPTION:OpenAI 的新一代旗舰，面向最困难的专业项目，
+ 官方称在多项长程工作评测上以更低成本刷新成绩。\nSou
+ rce: https://openai.com/index/introducing-gpt-6-2-astra-sol
+URL:https://models.incidental.site/zh-Hans/e/gpt-6-2-astra.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-2-sol@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GPT-6.2 Sol (openai)
+DESCRIPTION:与 GPT-6.2 Astra 同日发布的日常主力模型，官方强
+ 调在多智能体工作流与写作上更聪明、更省 token。\nSource
+ : https://openai.com/index/introducing-gpt-6-2-astra-sol
+URL:https://models.incidental.site/zh-Hans/e/gpt-6-2-sol.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:qwen4-max@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Qwen4-Max (qwen)
+DESCRIPTION:阿里公布通义千问旗舰多模态模型 Qwen4-Max，官
+ 方介绍原生视觉、100 万 token 上下文，并经由 QwenCloud 提
+ 供。\nSource: https://www.alibabagroup.com/en-US/document-20601392467772
+ 70272
+URL:https://models.incidental.site/zh-Hans/e/qwen4-max.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-hydrogen@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Gemini 4 Hydrogen (google)
+DESCRIPTION:面向日常编程与智能体工作流的更快、更经济的
+  Gemini 4 型号，拥有 100 万 token 上下文，并向更多产品档
+ 位开放。\nSource: https://blog.google/innovation-and-ai/models-and-res
+ earch/gemini-models/introducing-gemini-4-hydrogen/
+URL:https://models.incidental.site/zh-Hans/e/gemini-4-hydrogen.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-carbon@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Gemini 4 Carbon (google)
+DESCRIPTION:Google 称这是其当时最强的模型，面向长程智能
+ 体工作、复杂软件工程与科学推理，并在付费 API 与 Ultra
+  订阅中推出。\nSource: https://blog.google/innovation-and-ai/models-
+ and-research/gemini-models/gemini-4-carbon-now-available/
+URL:https://models.incidental.site/zh-Hans/e/gemini-4-carbon.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-fable-5-2@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Claude Fable 5.2 (anthropic)
+DESCRIPTION:Fable 系列再更新，官方称在编程、推理与视觉上
+ 有提升，输出更快，并可选更快的模式；面向最开放、
+ 最困难的技术工作。\nSource: https://www.anthropic.com/claude-fabl
+ e-and-mythos-5-2
+URL:https://models.incidental.site/zh-Hans/e/claude-fable-5-2.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-mythos-5-2@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Claude Mythos 5.2 (anthropic)
+DESCRIPTION:与 Fable 5.2 同一底层模型，减少网络安全与生物
+ 学护栏，仅向通过生命科学或网络安全验证计划的组织
+ 开放。\nSource: https://www.anthropic.com/claude-fable-and-mythos-5-2
+URL:https://models.incidental.site/zh-Hans/e/claude-mythos-5-2.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-cyber@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:GPT-6 Cyber (openai)
+DESCRIPTION:OpenAI 面向经过审核的安全应用场景，推出用于
+ 对齐网络安全智能体的 GPT-6 Cyber。\nSource: https://openai.com/
+ index/introducing-gpt-6-cyber
+URL:https://models.incidental.site/zh-Hans/e/gpt-6-cyber.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral-large-4@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Mistral Large 4 (mistral)
+DESCRIPTION:Mistral 开放 Large 4 的权重，官方称其为约 1 万亿
+ 参数的原生多模态开放权重模型，可在 Hugging Face 自行部
+ 署。\nSource: https://mistral.ai/news/mistral-large-4-oss/
+URL:https://models.incidental.site/zh-Hans/e/mistral-large-4.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-1-terra@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:GPT-6.1 Terra (openai)
+DESCRIPTION:面向视觉推理、精确计算机使用与自然文笔的更
+ 快、更经济的 GPT-6 型号，可在 ChatGPT Work、Codex 与 API 中
+ 使用。\nSource: https://openai.com/index/introducing-gpt-6-1-terra
+URL:https://models.incidental.site/zh-Hans/e/gpt-6-1-terra.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:muse-spark-open@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Muse Spark Open (meta)
+DESCRIPTION:Meta 发布开放权重的多模态混合专家模型，官方
+ 给出约 8160 亿总参数、420 亿激活参数，以及 100 万 token 
+ 上下文，可在 Hugging Face 获取。\nSource: https://research.meta.a
+ i/blog/muse-spark-open
+URL:https://models.incidental.site/zh-Hans/e/muse-spark-open.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-haiku-5-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Claude Haiku 5.5 (anthropic)
+DESCRIPTION:Anthropic 迄今最快、最便宜的小模型，面向高并
+ 发、低延迟任务，如摘要、子智能体与浏览器操作。\nSou
+ rce: https://www.anthropic.com/claude-haiku-5-5
+URL:https://models.incidental.site/zh-Hans/e/claude-haiku-5-5.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral-large-4-preview@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Mistral Large 4 Preview (mistral)
+DESCRIPTION:Mistral 公布原生多模态的 Large 4（又称 Le Chonk）
+ ，并先以公开预览的形式在 API 中提供。\nSource: https://mis
+ tral.ai/news/mistral-large-4/
+URL:https://models.incidental.site/zh-Hans/e/mistral-large-4-preview.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-4-argon@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Gemini 4 Argon (google)
+DESCRIPTION:Google DeepMind 的 Gemini 4 前沿型号，先向受信任的
+ 网络安全防护方开放，随后于 10 月 13 日向更广泛的开发
+ 者与企业推出。\nSource: https://blog.google/innovation-and-ai/model
+ s-and-research/gemini-models/gemini-4-argon/
+URL:https://models.incidental.site/zh-Hans/e/gemini-4-argon.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-1-sol@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:GPT-6.1 Sol (openai)
+DESCRIPTION:OpenAI 更新 Sol 线，发布 GPT-6.1 Sol，在接近旗舰质
+ 量的同时保持较低使用成本。\nSource: https://openai.com/index/
+ introducing-gpt-6-1-sol
+URL:https://models.incidental.site/zh-Hans/e/gpt-6-1-sol.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-sonnet-5-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Claude Sonnet 5.5 (anthropic)
+DESCRIPTION:Claude 5.5 家族的中档型号，面向范围明确的日常
+ 任务、修错与文档演示文稿，官方称速度更快、单位任
+ 务成本更低。\nSource: https://www.anthropic.com/claude-sonnet-5-5
+URL:https://models.incidental.site/zh-Hans/e/claude-sonnet-5-5.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-opus-5-5@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Claude Opus 5.5 (anthropic)
+DESCRIPTION:Claude 5.5 家族的首个模型，官方定位为日常最强
+ 主力，并称在多数工作上接近 Fable 5.1，同时成本更低。\
+ nSource: https://www.anthropic.com/claude-opus-5-5
+URL:https://models.incidental.site/zh-Hans/e/claude-opus-5-5.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-luna@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:GPT-6 Luna (openai)
+DESCRIPTION:与 Sol 同日发布的高效率模型，面向量大、范围
+ 明确的任务，价格更低。\nSource: https://openai.com/index/introd
+ ucing-gpt-6-sol-and-luna
+URL:https://models.incidental.site/zh-Hans/e/gpt-6-luna.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-sol@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:GPT-6 Sol (openai)
+DESCRIPTION:OpenAI 扩展 GPT-6 家族，推出面向日常复杂工作的 
+ GPT-6 Sol，在能力与成本之间取得平衡。\nSource: https://opena
+ i.com/index/introducing-gpt-6-sol-and-luna
+URL:https://models.incidental.site/zh-Hans/e/gpt-6-sol.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grok-4-7@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:Grok 4.7 (xai)
+DESCRIPTION:xAI 的前沿型号，官方面向编程、智能体任务与
+ 知识工作，并给出 50 万 token 的上下文窗口。\nSource: https
+ ://x.ai/news/grok-4-7
+URL:https://models.incidental.site/zh-Hans/e/grok-4-7.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:astra-for-law@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:Astra for Law (openai)
+DESCRIPTION:OpenAI 推出面向法律工作的 Astra 专用版本，用于
+ 法律研究与起草等专业场景。\nSource: https://openai.com/index/
+ astra-for-law
+URL:https://models.incidental.site/zh-Hans/e/astra-for-law.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepseek-v4-1-flash@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:DeepSeek-V4.1-Flash (deepseek)
+DESCRIPTION:DeepSeek 发布 V4.1-Flash，官方介绍为更快、更高效
+ 的多模态模型，并在 DeepSeek API 中提供。路透社亦于同日
+ 作了报道。\nSource: https://www.deepseek.com/en/news/deepseek-v4-1-fl
+ ash/
+URL:https://models.incidental.site/zh-Hans/e/deepseek-v4-1-flash.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpt-6-astra@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:GPT-6 Astra (openai)
+DESCRIPTION:OpenAI 发布其 GPT-6 系列旗舰模型，面向推理、编
+ 程与计算机使用，并通过 API、ChatGPT 以及 Azure 与 AWS 提
+ 供。\nSource: https://openai.com/index/gpt-6-astra
+URL:https://models.incidental.site/zh-Hans/e/gpt-6-astra.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-fable-5-1@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Claude Fable 5.1 (anthropic)
+DESCRIPTION:Anthropic 升级 Fable 系列，面向最具挑战的技术工
+ 作，并向普通用户开放；同日还介绍了安全护栏更少的 M
+ ythos 5.1。\nSource: https://www.anthropic.com/claude-fable-and-mythos-5-
+ 1
+URL:https://models.incidental.site/zh-Hans/e/claude-fable-5-1.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claude-mythos-5-1@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Claude Mythos 5.1 (anthropic)
+DESCRIPTION:与 Fable 5.1 同一底层模型，但减少了网络安全与
+ 生物学方面的限制，仅向通过验证的组织开放。\nSource: h
+ ttps://www.anthropic.com/claude-fable-and-mythos-5-1
+URL:https://models.incidental.site/zh-Hans/e/claude-mythos-5-1.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kimi-k3@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:Kimi K3 (moonshot)
+DESCRIPTION:月之暗面发布开放的前沿模型 Kimi K3，技术博客
+ 介绍约 2.8 万亿参数、原生视觉与 100 万 token 上下文，权
+ 重计划在 2026 年 7 月 27 日前放出。路透社对发布作了报
+ 道。\nSource: https://www.kimi.ai/blog/kimi-k3
+URL:https://models.incidental.site/zh-Hans/e/kimi-k3.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:minimax-m3@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:MiniMax M3 (minimax)
+DESCRIPTION:MiniMax 发布开放权重的 M3，官方强调编程与智能
+ 体能力、100 万 token 上下文，以及原生的图像与视频输入
+ ，并称可操作桌面计算机。\nSource: https://www.minimax.io/blog/
+ minimax-m3
+URL:https://models.incidental.site/zh-Hans/e/minimax-m3.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — minimax
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:minimax-m3@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:MiniMax M3 (minimax)
+DESCRIPTION:MiniMax released the open-weight M3 model. The lab highlights c
+ oding and agentic skill\, a 1-million-token context\, native image and vid
+ eo input\, and the ability to operate a desktop computer.\nSource: https:/
+ /www.minimax.io/blog/minimax-m3
+URL:https://models.incidental.site/en/e/minimax-m3.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

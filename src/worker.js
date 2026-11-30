@@ -1,4 +1,4 @@
-import { buildIcs, buildRss, buildJsonFeed, refreshFromFeeds, applyDenylist, SITE } from "./feeds.mjs";
+import { buildIcs, buildRss, buildJsonFeed, refreshFromFeeds, applyDenylist, SITE, CAL_NAMES } from "./feeds.mjs";
 
 const LANGS = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "es", "fr", "de", "pt", "ru"];
 const SNAPSHOT_URL = "https://raw.githubusercontent.com/SiinXu/model-releases/main/data/releases.json";
@@ -435,27 +435,25 @@ export default {
       return Response.redirect(new URL(`/${lang}/`, url.origin), 302);
     }
 
-    if (url.pathname === "/calendar.ics" || url.pathname.startsWith("/calendars/")) {
+    if (
+      url.pathname === "/calendar.ics" ||
+      url.pathname.startsWith("/calendars/") ||
+      url.pathname.startsWith("/calendar/")
+    ) {
+      const qLang = url.searchParams.get("lang");
+      const lang = LANGS.includes(qLang) ? qLang : pickLang(request);
       const data = await getData(env);
       let list = data.entries || [];
-      let name = "Model Release Calendar";
-      const m = url.pathname.match(/^\/calendars\/([a-z0-9-]+)\.ics$/);
-      if (m) {
-        list = list.filter((e) => e.lab === m[1]);
-        name = "Model Release Calendar — " + m[1];
+      let name = CAL_NAMES[lang] || CAL_NAMES.en;
+      const labM = url.pathname.match(/^\/calendars?\/([a-z0-9-]+)\.ics$/);
+      if (labM) {
+        list = list.filter((e) => e.lab === labM[1]);
+        name = name + " — " + labM[1];
       } else if (url.pathname !== "/calendar.ics") {
-        // fall through to assets
-      } else {
-        const body = buildIcs({ ...data, entries: list }, name);
-        return new Response(body, {
-          headers: {
-            "Content-Type": "text/calendar; charset=utf-8",
-            "Cache-Control": "public, max-age=300",
-          },
-        });
+        // unknown /calendar/* path, fall through
       }
-      if (m) {
-        const body = buildIcs({ ...data, entries: list }, name);
+      if (url.pathname === "/calendar.ics" || labM) {
+        const body = buildIcs({ ...data, entries: list }, name, { lang });
         return new Response(body, {
           headers: {
             "Content-Type": "text/calendar; charset=utf-8",

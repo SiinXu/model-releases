@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — moonshot
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:kimi-k3@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:Kimi K3 (moonshot)
+DESCRIPTION:Moonshot released Kimi K3\, an open frontier model. The technic
+ al blog describes about 2.8 trillion parameters\, native vision\, and a 1-
+ million-token context\, with weights planned by 27 July 2026. Reuters repo
+ rted the launch.\nSource: https://www.kimi.ai/blog/kimi-k3
+URL:https://models.incidental.site/en/e/kimi-k3.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

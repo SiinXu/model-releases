@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Incidental AI//Model Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Model Release Calendar — neurips
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:neurips-2026@model-releases
+DTSTAMP:20261129T223000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261213
+SUMMARY:NeurIPS 2026 (neurips)
+DESCRIPTION:The 40th Conference on Neural Information Processing Systems. T
+ he official main meeting is in Sydney from 6 to 12 December 2026\, with sa
+ tellites in Atlanta and Paris.\nSource: https://neurips.cc/Conferences/202
+ 6
+URL:https://models.incidental.site/en/e/neurips-2026.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
