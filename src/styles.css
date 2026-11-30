@@ -269,12 +269,39 @@ html[data-theme="dark"] body::after {
   justify-content: center;
   padding: 0.2rem 0;
 }
+.hero-now {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.7rem;
+  margin: 0 0 0.55rem;
+  max-width: 24rem;
+  min-height: 40px;
+  padding: 0.15rem 0;
+}
+.hero-now-kicker {
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.hero-now-name {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+.hero-now + .next-up { margin-top: 0.15rem; }
 .next-up {
   position: relative;
   margin: 0 0 1.35rem;
   max-width: 24rem;
   min-height: 40px;
-  padding: 0.85rem 0 0.15rem;
+  padding: 0.55rem 0 0.15rem;
 }
 .next-up-kicker,
 .hv-kicker {
@@ -303,7 +330,7 @@ html[data-theme="dark"] body::after {
   letter-spacing: -0.03em;
   color: var(--red);
 }
-.next-up .card-link { border-radius: 0; }
+.hero-now .card-link, .next-up .card-link { border-radius: 0; }
 .eyebrow {
   font-size: 0.72rem;
   letter-spacing: 0.18em;
@@ -433,7 +460,7 @@ html[data-theme="dark"] .subscribe a:hover { background: var(--red); color: #fff
 }
 .hv-latest .card-link,
 .hv-conf .card-link,
-.next-up .card-link { z-index: 3; }
+.hero-now .card-link, .next-up .card-link { z-index: 3; }
 .hv-wordmark {
   margin: 0;
   font-family: var(--display);

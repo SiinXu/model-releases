@@ -323,27 +323,44 @@ function pickLatestRelease(list) {
     .filter((e) => e && e.status === "released" && e.type === "model" && e.date && !e.undated)
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.name.localeCompare(b.name)))[0] || null;
 }
+function isNotYetStarted(e, today) {
+  return !!(e && e.date && !e.undated && e.date > today);
+}
+function isInProgress(e, today) {
+  if (!e || !e.date || e.undated) return false;
+  if (e.status === "released" && e.type === "model") return false;
+  const end = e.endDate || e.date;
+  return e.date <= today && end >= today;
+}
+function byStartDate(a, b) {
+  if (a.date !== b.date) return a.date < b.date ? -1 : 1;
+  return String(a.name || "").localeCompare(String(b.name || ""));
+}
+function pickHappeningNow(list, today) {
+  return [...(list || [])].filter((e) => isInProgress(e, today)).sort(byStartDate)[0] || null;
+}
 function pickNextConference(list, today) {
   return [...(list || [])]
-    .filter((e) => e && e.type === "event" && e.date && !e.undated && (e.endDate || e.date) >= today)
-    .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name.localeCompare(b.name)))[0] || null;
+    .filter((e) => e && e.type === "event" && isNotYetStarted(e, today))
+    .sort(byStartDate)[0] || null;
 }
 function pickNextUp(list, today) {
   return [...(list || [])]
-    .filter((e) => e && e.status === "upcoming" && e.date && !e.undated && (e.endDate || e.date) >= today)
-    .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name.localeCompare(b.name)))[0] || null;
+    .filter((e) => isNotYetStarted(e, today))
+    .sort(byStartDate)[0] || null;
 }
 function formatLongDate(lang, dateStr) {
   const { y, m, d } = parseYMD(dateStr);
   const mon = locales[lang].months?.[m - 1] || m;
   return mon + " " + pad(d) + ", " + y;
 }
-function nextUpCaption(lang, e, today) {
+function happeningNowHtml(lang, e) {
   if (!e) return "";
-  if (e.date <= today && (e.endDate || e.date) >= today) {
-    return e.date === today && (!e.endDate || e.endDate === today) ? t(lang, "happeningToday") : t(lang, "happeningNow");
-  }
-  return formatLongDate(lang, e.date);
+  return `<div class="hero-now" id="hero-now">
+    <a class="card-link" href="./e/${esc(e.id)}.html" data-id="${esc(e.id)}"><span class="visually-hidden">${esc(t(lang, "happeningNow") + ": " + e.name)}</span></a>
+    <p class="hero-now-kicker">${esc(t(lang, "happeningNow"))}</p>
+    <p class="hero-now-name">${esc(e.name)}</p>
+  </div>`;
 }
 function nextUpHtml(lang, e, today) {
   if (!e) return "";
@@ -351,7 +368,7 @@ function nextUpHtml(lang, e, today) {
     <a class="card-link" href="./e/${esc(e.id)}.html" data-id="${esc(e.id)}"><span class="visually-hidden">${esc(t(lang, "nextUp") + ": " + e.name)}</span></a>
     <p class="next-up-kicker">${esc(t(lang, "nextUp"))}</p>
     <p class="next-up-name">${esc(e.name)}</p>
-    <span class="next-up-count" id="next-up-count">${esc(nextUpCaption(lang, e, today))}</span>
+    <span class="next-up-count" id="next-up-count">${esc(formatLongDate(lang, e.date))}</span>
   </div>`;
 }
 function latestTileHtml(lang, e) {
@@ -364,7 +381,7 @@ function latestTileHtml(lang, e) {
 }
 function conferenceTileHtml(lang, e, today) {
   if (!e) return "";
-  const when = e.date <= today && (e.endDate || e.date) >= today ? t(lang, "happeningNow") : formatLongDate(lang, e.date);
+  const when = formatLongDate(lang, e.date);
   return `<a class="card-link" href="./e/${esc(e.id)}.html" data-id="${esc(e.id)}"><span class="visually-hidden">${esc(t(lang, "nextConference") + ": " + e.name)}</span></a>
     <p class="hv-kicker">${esc(t(lang, "nextConference"))}</p>
     <p class="hv-conf-name">${esc(e.name)}</p>
@@ -375,6 +392,7 @@ function indexPage(lang) {
   const now = new Date();
   const today = ymdToday();
   const my = pad(now.getMonth() + 1) + " / " + now.getFullYear();
+  const happening = pickHappeningNow(entries, today);
   const next = pickNextUp(entries, today);
   const latest = pickLatestRelease(entries);
   const conference = pickNextConference(entries, today);
@@ -386,6 +404,7 @@ function indexPage(lang) {
   </div>
   <div class="wrap hero">
     <div class="hero-copy">
+      ${happeningNowHtml(lang, happening)}
       ${nextUpHtml(lang, next, today)}
       <p class="eyebrow">${esc(t(lang, "byline"))} · ${esc(t(lang, "owner"))}</p>
       <a class="brand" href="./"><h1 class="site-title">${esc(t(lang, "siteTitle"))}</h1></a>

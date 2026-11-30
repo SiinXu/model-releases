@@ -111,15 +111,27 @@
       .filter((e) => e && e.status === "released" && e.type === "model" && e.date && !e.undated)
       .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.name.localeCompare(b.name)))[0] || null;
   }
+  function isNotYetStarted(e, today) {
+    return !!(e && e.date && !e.undated && e.date > today);
+  }
+  function isInProgress(e, today) {
+    if (!e || !e.date || e.undated) return false;
+    if (e.status === "released" && e.type === "model") return false;
+    const end = e.endDate || e.date;
+    return e.date <= today && end >= today;
+  }
+  function byStartDate(a, b) {
+    if (a.date !== b.date) return a.date < b.date ? -1 : 1;
+    return String(a.name || "").localeCompare(String(b.name || ""));
+  }
+  function pickHappeningNow(list, today) {
+    return (list || []).filter((e) => isInProgress(e, today)).sort(byStartDate)[0] || null;
+  }
   function pickNextConference(list, today) {
-    return (list || [])
-      .filter((e) => e && e.type === "event" && e.date && !e.undated && (e.endDate || e.date) >= today)
-      .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name.localeCompare(b.name)))[0] || null;
+    return (list || []).filter((e) => e && e.type === "event" && isNotYetStarted(e, today)).sort(byStartDate)[0] || null;
   }
   function pickNextUp(list, today) {
-    return (list || [])
-      .filter((e) => e && e.status === "upcoming" && e.date && !e.undated && (e.endDate || e.date) >= today)
-      .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name.localeCompare(b.name)))[0] || null;
+    return (list || []).filter((e) => isNotYetStarted(e, today)).sort(byStartDate)[0] || null;
   }
   function countdownLabel(e) {
     if (!e || !e.date) return "";
@@ -214,14 +226,14 @@
   let heroLiveSig = "";
   function renderHeroLive(force) {
     const today = todayYMD();
+    const happening = pickHappeningNow(entries, today);
     const next = pickNextUp(entries, today);
     const latest = pickLatestRelease(entries);
     const conference = pickNextConference(entries, today);
-    const sig = [next && next.id, latest && latest.id, conference && conference.id].join("|");
+    const sig = [happening && happening.id, next && next.id, latest && latest.id, conference && conference.id].join("|");
     const countText = next ? countdownLabel(next) : "";
-    const confWhen = conference
-      ? (conference.date <= today && (conference.endDate || conference.date) >= today ? t("happeningNow") : formatLongDate(conference.date))
-      : "";
+    const confWhen = conference ? formatLongDate(conference.date) : "";
+    const copy = $(".hero-copy");
     if (!force && sig === heroLiveSig) {
       const count = $("#next-up-count");
       if (count && countText) count.textContent = countText;
@@ -230,8 +242,24 @@
       return;
     }
     heroLiveSig = sig;
+    let nowBox = $("#hero-now");
+    if (happening) {
+      const html =
+        '<a class="card-link" href="' + entryHref(happening.id) + '" data-id="' + escapeAttr(happening.id) + '"><span class="visually-hidden">' +
+        escapeHtml(t("happeningNow") + ": " + happening.name) + "</span></a>" +
+        '<p class="hero-now-kicker">' + escapeHtml(t("happeningNow")) + "</p>" +
+        '<p class="hero-now-name">' + escapeHtml(happening.name) + "</p>";
+      if (!nowBox && copy) {
+        nowBox = document.createElement("div");
+        nowBox.className = "hero-now";
+        nowBox.id = "hero-now";
+        copy.insertBefore(nowBox, copy.firstChild);
+      }
+      if (nowBox) nowBox.innerHTML = html;
+    } else if (nowBox) {
+      nowBox.remove();
+    }
     let box = $("#next-up");
-    const copy = $(".hero-copy");
     if (next) {
       const html =
         '<a class="card-link" href="' + entryHref(next.id) + '" data-id="' + escapeAttr(next.id) + '"><span class="visually-hidden">' +
@@ -243,7 +271,9 @@
         box = document.createElement("div");
         box.className = "next-up";
         box.id = "next-up";
-        copy.insertBefore(box, copy.firstChild);
+        const after = $("#hero-now");
+        if (after && after.parentNode === copy) copy.insertBefore(box, after.nextSibling);
+        else copy.insertBefore(box, copy.firstChild);
       }
       if (box) box.innerHTML = html;
     } else if (box) {
