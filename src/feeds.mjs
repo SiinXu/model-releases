@@ -66,6 +66,13 @@ export function isDenied(entryOrItem) {
   if (id && DENYLIST.ids.includes(id)) return true;
   if (url && DENYLIST.urls.some((d) => normalizeUrl(d) === normalizeUrl(url))) return true;
   if (entryOrItem.auto && shouldSkipTitle(title)) return true;
+  if (
+    entryOrItem.auto &&
+    (entryOrItem.type === "weights" || /^auto-hf-/.test(id)) &&
+    shouldSkipWeights(entryOrItem.source?.title || title || id)
+  ) {
+    return true;
+  }
   return false;
 }
 
@@ -187,7 +194,30 @@ export const HF_ORGS = {
   microsoft: "microsoft",
 };
 
-const WEIGHT_SKIP = /(?:GGUF|NVFP4|MXFP8|-FP8(?:-|$)|ONNX|Draft|-PE$|-I2I|-T2I|lora|LoRA)/i;
+const WEIGHT_SKIP = /(?:GGUF|NVFP4|MXFP8|-FP8(?:-|$)|ONNX|Draft|-PE$|-I2I|-T2I|lora|LoRA|\bBF16\b|\bFP16\b|\bFP32\b|\bAWQ\b|\bGPTQ\b|\bEXL2\b|\bMLX\b|pytorch|jax)/i;
+
+/* Research dumps, quant packs, locale forks, and dated mid-gen checkpoints — not notable open-weight drops. */
+const WEIGHT_NOISE = /(?:ForcedAligner|CleanRandom|RoboTwin|LIBERO|dataselection|lowres|Vision-Exp|_ttt\d|_block\d)/i;
+const WEIGHT_MSFT_KEEP = /^(?:Aion|Phi(?:-\d|\d)|MAI|UserLM|Orca|Kosmos|WizardLM)\b/i;
+
+export function shouldSkipWeights(nameOrId) {
+  const raw = String(nameOrId || "").replace(/\s*\(open weights\)\s*$/i, "").trim();
+  const base = (raw.includes("/") ? raw.split("/").pop() : raw) || "";
+  if (!base) return true;
+  if (WEIGHT_SKIP.test(base)) return true;
+  if (WEIGHT_NOISE.test(base)) return true;
+  if (base.includes("_")) return true;
+  if (!/[A-Z]/.test(base)) return true;
+  if (/(?:^|[-_.])(?:[1-9]\d{0,2}M)(?:$|[-_.])/i.test(base)) return true;
+  if (/(?:^|[-_.])0\.\d+B(?:$|[-_.])/i.test(base)) return true;
+  if (/(?:-|_)(?:ar|arabic|en|zh|ja|ko|es|fr|de|pt|ru|hi)$/i.test(base)) return true;
+  if (/(?:^|-)(?:0[1-9]|1[0-2])(?:0[1-9]|[12]\d|3[01])$/.test(base)) return true;
+  const org = raw.includes("/") ? raw.split("/")[0].toLowerCase() : "";
+  if ((org === "microsoft" || /^auto-hf-microsoft-/.test(String(nameOrId || ""))) && !WEIGHT_MSFT_KEEP.test(base)) {
+    return true;
+  }
+  return false;
+}
 
 function autoSummary(name, prefix) {
   const full = prefix + name;
@@ -233,7 +263,7 @@ async function ingestHfWeights(fetcher, today, byId, byUrl, added, errors) {
         const created = String(m.createdAt || "").slice(0, 10);
         if (!hid || !created || created < cutoff) continue;
         const short = hid.split("/")[1] || hid;
-        if (WEIGHT_SKIP.test(short)) continue;
+        if (shouldSkipWeights(hid)) continue;
         const hfUrl = "https://huggingface.co/" + hid;
         if (byUrl.has(hfUrl)) continue;
         const eid = "auto-hf-" + slug(hid);
