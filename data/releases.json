@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T05:56:54.000Z",
+  "updatedAt": "2026-11-30T14:53:59.844Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -1881,6 +1881,459 @@
         "pt": "A Microsoft publicou o Aion-1.0-Instruct-2.3B no Hugging Face em 18 de novembro de 2026, como modelo oficial de pesos abertos para geração de texto.",
         "ru": "18 ноября 2026 года Microsoft разместила Aion-1.0-Instruct-2.3B на Hugging Face — официальные открытые веса модели генерации текста."
       }
+    },
+    {
+      "id": "auto-hf-mistralai-mistral-multimodal-embed-1b",
+      "type": "weights",
+      "status": "released",
+      "lab": "mistral",
+      "date": "2026-11-18",
+      "name": "mistral-multimodal-embed-1B (open weights)",
+      "source": {
+        "title": "mistralai/mistral-multimodal-embed-1B",
+        "url": "https://huggingface.co/mistralai/mistral-multimodal-embed-1B"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: mistralai/mistral-multimodal-embed-1B",
+        "zh-Hans": "官方来源：mistralai/mistral-multimodal-embed-1B",
+        "zh-Hant": "官方來源：mistralai/mistral-multimodal-embed-1B",
+        "ja": "公式情報： mistralai/mistral-multimodal-embed-1B",
+        "ko": "공식 출처: mistralai/mistral-multimodal-embed-1B",
+        "es": "Fuente oficial: mistralai/mistral-multimodal-embed-1B",
+        "fr": "Source officielle : mistralai/mistral-multimodal-embed-1B",
+        "de": "Offizielle Quelle: mistralai/mistral-multimodal-embed-1B",
+        "pt": "Fonte oficial: mistralai/mistral-multimodal-embed-1B",
+        "ru": "Официальный источник: mistralai/mistral-multimodal-embed-1B"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-mistralai-shieldstral-1-0-3b",
+      "type": "weights",
+      "status": "released",
+      "lab": "mistral",
+      "date": "2026-07-16",
+      "name": "Shieldstral-1.0-3B (open weights)",
+      "source": {
+        "title": "mistralai/Shieldstral-1.0-3B",
+        "url": "https://huggingface.co/mistralai/Shieldstral-1.0-3B"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: mistralai/Shieldstral-1.0-3B",
+        "zh-Hans": "官方来源：mistralai/Shieldstral-1.0-3B",
+        "zh-Hant": "官方來源：mistralai/Shieldstral-1.0-3B",
+        "ja": "公式情報： mistralai/Shieldstral-1.0-3B",
+        "ko": "공식 출처: mistralai/Shieldstral-1.0-3B",
+        "es": "Fuente oficial: mistralai/Shieldstral-1.0-3B",
+        "fr": "Source officielle : mistralai/Shieldstral-1.0-3B",
+        "de": "Offizielle Quelle: mistralai/Shieldstral-1.0-3B",
+        "pt": "Fonte oficial: mistralai/Shieldstral-1.0-3B",
+        "ru": "Официальный источник: mistralai/Shieldstral-1.0-3B"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-mistralai-leanstral-1-5-119b-a6b",
+      "type": "weights",
+      "status": "released",
+      "lab": "mistral",
+      "date": "2026-07-01",
+      "name": "Leanstral-1.5-119B-A6B (open weights)",
+      "source": {
+        "title": "mistralai/Leanstral-1.5-119B-A6B",
+        "url": "https://huggingface.co/mistralai/Leanstral-1.5-119B-A6B"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: mistralai/Leanstral-1.5-119B-A6B",
+        "zh-Hans": "官方来源：mistralai/Leanstral-1.5-119B-A6B",
+        "zh-Hant": "官方來源：mistralai/Leanstral-1.5-119B-A6B",
+        "ja": "公式情報： mistralai/Leanstral-1.5-119B-A6B",
+        "ko": "공식 출처: mistralai/Leanstral-1.5-119B-A6B",
+        "es": "Fuente oficial: mistralai/Leanstral-1.5-119B-A6B",
+        "fr": "Source officielle : mistralai/Leanstral-1.5-119B-A6B",
+        "de": "Offizielle Quelle: mistralai/Leanstral-1.5-119B-A6B",
+        "pt": "Fonte oficial: mistralai/Leanstral-1.5-119B-A6B",
+        "ru": "Официальный источник: mistralai/Leanstral-1.5-119B-A6B"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-qwen-qwen-drive-1-0-4b",
+      "type": "weights",
+      "status": "released",
+      "lab": "qwen",
+      "date": "2026-08-27",
+      "name": "Qwen-Drive-1.0-4B (open weights)",
+      "source": {
+        "title": "Qwen/Qwen-Drive-1.0-4B",
+        "url": "https://huggingface.co/Qwen/Qwen-Drive-1.0-4B"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: Qwen/Qwen-Drive-1.0-4B",
+        "zh-Hans": "官方来源：Qwen/Qwen-Drive-1.0-4B",
+        "zh-Hant": "官方來源：Qwen/Qwen-Drive-1.0-4B",
+        "ja": "公式情報： Qwen/Qwen-Drive-1.0-4B",
+        "ko": "공식 출처: Qwen/Qwen-Drive-1.0-4B",
+        "es": "Fuente oficial: Qwen/Qwen-Drive-1.0-4B",
+        "fr": "Source officielle : Qwen/Qwen-Drive-1.0-4B",
+        "de": "Offizielle Quelle: Qwen/Qwen-Drive-1.0-4B",
+        "pt": "Fonte oficial: Qwen/Qwen-Drive-1.0-4B",
+        "ru": "Официальный источник: Qwen/Qwen-Drive-1.0-4B"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-qwen-qwen3-8-flash-next",
+      "type": "weights",
+      "status": "released",
+      "lab": "qwen",
+      "date": "2026-08-24",
+      "name": "Qwen3.8-Flash-Next (open weights)",
+      "source": {
+        "title": "Qwen/Qwen3.8-Flash-Next",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: Qwen/Qwen3.8-Flash-Next",
+        "zh-Hans": "官方来源：Qwen/Qwen3.8-Flash-Next",
+        "zh-Hant": "官方來源：Qwen/Qwen3.8-Flash-Next",
+        "ja": "公式情報： Qwen/Qwen3.8-Flash-Next",
+        "ko": "공식 출처: Qwen/Qwen3.8-Flash-Next",
+        "es": "Fuente oficial: Qwen/Qwen3.8-Flash-Next",
+        "fr": "Source officielle : Qwen/Qwen3.8-Flash-Next",
+        "de": "Offizielle Quelle: Qwen/Qwen3.8-Flash-Next",
+        "pt": "Fonte oficial: Qwen/Qwen3.8-Flash-Next",
+        "ru": "Официальный источник: Qwen/Qwen3.8-Flash-Next"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-qwen-qwen3-8-2-4t-a95b",
+      "type": "weights",
+      "status": "released",
+      "lab": "qwen",
+      "date": "2026-08-08",
+      "name": "Qwen3.8-2.4T-A95B (open weights)",
+      "source": {
+        "title": "Qwen/Qwen3.8-2.4T-A95B",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: Qwen/Qwen3.8-2.4T-A95B",
+        "zh-Hans": "官方来源：Qwen/Qwen3.8-2.4T-A95B",
+        "zh-Hant": "官方來源：Qwen/Qwen3.8-2.4T-A95B",
+        "ja": "公式情報： Qwen/Qwen3.8-2.4T-A95B",
+        "ko": "공식 출처: Qwen/Qwen3.8-2.4T-A95B",
+        "es": "Fuente oficial: Qwen/Qwen3.8-2.4T-A95B",
+        "fr": "Source officielle : Qwen/Qwen3.8-2.4T-A95B",
+        "de": "Offizielle Quelle: Qwen/Qwen3.8-2.4T-A95B",
+        "pt": "Fonte oficial: Qwen/Qwen3.8-2.4T-A95B",
+        "ru": "Официальный источник: Qwen/Qwen3.8-2.4T-A95B"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-qwen-qwen3-8-27b",
+      "type": "weights",
+      "status": "released",
+      "lab": "qwen",
+      "date": "2026-08-05",
+      "name": "Qwen3.8-27B (open weights)",
+      "source": {
+        "title": "Qwen/Qwen3.8-27B",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: Qwen/Qwen3.8-27B",
+        "zh-Hans": "官方来源：Qwen/Qwen3.8-27B",
+        "zh-Hant": "官方來源：Qwen/Qwen3.8-27B",
+        "ja": "公式情報： Qwen/Qwen3.8-27B",
+        "ko": "공식 출처: Qwen/Qwen3.8-27B",
+        "es": "Fuente oficial: Qwen/Qwen3.8-27B",
+        "fr": "Source officielle : Qwen/Qwen3.8-27B",
+        "de": "Offizielle Quelle: Qwen/Qwen3.8-27B",
+        "pt": "Fonte oficial: Qwen/Qwen3.8-27B",
+        "ru": "Официальный источник: Qwen/Qwen3.8-27B"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-deepseek-ai-deepseek-v4-1-flash",
+      "type": "weights",
+      "status": "released",
+      "lab": "deepseek",
+      "date": "2026-09-10",
+      "name": "DeepSeek-V4.1-Flash (open weights)",
+      "source": {
+        "title": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash",
+        "zh-Hans": "官方来源：deepseek-ai/DeepSeek-V4.1-Flash",
+        "zh-Hant": "官方來源：deepseek-ai/DeepSeek-V4.1-Flash",
+        "ja": "公式情報： deepseek-ai/DeepSeek-V4.1-Flash",
+        "ko": "공식 출처: deepseek-ai/DeepSeek-V4.1-Flash",
+        "es": "Fuente oficial: deepseek-ai/DeepSeek-V4.1-Flash",
+        "fr": "Source officielle : deepseek-ai/DeepSeek-V4.1-Flash",
+        "de": "Offizielle Quelle: deepseek-ai/DeepSeek-V4.1-Flash",
+        "pt": "Fonte oficial: deepseek-ai/DeepSeek-V4.1-Flash",
+        "ru": "Официальный источник: deepseek-ai/DeepSeek-V4.1-Flash"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-moonshotai-kimi-k2-7-code",
+      "type": "weights",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-06-11",
+      "name": "Kimi-K2.7-Code (open weights)",
+      "source": {
+        "title": "moonshotai/Kimi-K2.7-Code",
+        "url": "https://huggingface.co/moonshotai/Kimi-K2.7-Code"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: moonshotai/Kimi-K2.7-Code",
+        "zh-Hans": "官方来源：moonshotai/Kimi-K2.7-Code",
+        "zh-Hant": "官方來源：moonshotai/Kimi-K2.7-Code",
+        "ja": "公式情報： moonshotai/Kimi-K2.7-Code",
+        "ko": "공식 출처: moonshotai/Kimi-K2.7-Code",
+        "es": "Fuente oficial: moonshotai/Kimi-K2.7-Code",
+        "fr": "Source officielle : moonshotai/Kimi-K2.7-Code",
+        "de": "Offizielle Quelle: moonshotai/Kimi-K2.7-Code",
+        "pt": "Fonte oficial: moonshotai/Kimi-K2.7-Code",
+        "ru": "Официальный источник: moonshotai/Kimi-K2.7-Code"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-zai-org-glm-5-3-flash",
+      "type": "weights",
+      "status": "released",
+      "lab": "zhipu",
+      "date": "2026-08-25",
+      "name": "GLM-5.3-Flash (open weights)",
+      "source": {
+        "title": "zai-org/GLM-5.3-Flash",
+        "url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: zai-org/GLM-5.3-Flash",
+        "zh-Hans": "官方来源：zai-org/GLM-5.3-Flash",
+        "zh-Hant": "官方來源：zai-org/GLM-5.3-Flash",
+        "ja": "公式情報： zai-org/GLM-5.3-Flash",
+        "ko": "공식 출처: zai-org/GLM-5.3-Flash",
+        "es": "Fuente oficial: zai-org/GLM-5.3-Flash",
+        "fr": "Source officielle : zai-org/GLM-5.3-Flash",
+        "de": "Offizielle Quelle: zai-org/GLM-5.3-Flash",
+        "pt": "Fonte oficial: zai-org/GLM-5.3-Flash",
+        "ru": "Официальный источник: zai-org/GLM-5.3-Flash"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-zai-org-glm-5-3",
+      "type": "weights",
+      "status": "released",
+      "lab": "zhipu",
+      "date": "2026-08-25",
+      "name": "GLM-5.3 (open weights)",
+      "source": {
+        "title": "zai-org/GLM-5.3",
+        "url": "https://huggingface.co/zai-org/GLM-5.3"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: zai-org/GLM-5.3",
+        "zh-Hans": "官方来源：zai-org/GLM-5.3",
+        "zh-Hant": "官方來源：zai-org/GLM-5.3",
+        "ja": "公式情報： zai-org/GLM-5.3",
+        "ko": "공식 출처: zai-org/GLM-5.3",
+        "es": "Fuente oficial: zai-org/GLM-5.3",
+        "fr": "Source officielle : zai-org/GLM-5.3",
+        "de": "Offizielle Quelle: zai-org/GLM-5.3",
+        "pt": "Fonte oficial: zai-org/GLM-5.3",
+        "ru": "Официальный источник: zai-org/GLM-5.3"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-zai-org-glm-5-2",
+      "type": "weights",
+      "status": "released",
+      "lab": "zhipu",
+      "date": "2026-06-16",
+      "name": "GLM-5.2 (open weights)",
+      "source": {
+        "title": "zai-org/GLM-5.2",
+        "url": "https://huggingface.co/zai-org/GLM-5.2"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: zai-org/GLM-5.2",
+        "zh-Hans": "官方来源：zai-org/GLM-5.2",
+        "zh-Hant": "官方來源：zai-org/GLM-5.2",
+        "ja": "公式情報： zai-org/GLM-5.2",
+        "ko": "공식 출처: zai-org/GLM-5.2",
+        "es": "Fuente oficial: zai-org/GLM-5.2",
+        "fr": "Source officielle : zai-org/GLM-5.2",
+        "de": "Offizielle Quelle: zai-org/GLM-5.2",
+        "pt": "Fonte oficial: zai-org/GLM-5.2",
+        "ru": "Официальный источник: zai-org/GLM-5.2"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-zai-org-scail-2",
+      "type": "weights",
+      "status": "released",
+      "lab": "zhipu",
+      "date": "2026-06-09",
+      "name": "SCAIL-2 (open weights)",
+      "source": {
+        "title": "zai-org/SCAIL-2",
+        "url": "https://huggingface.co/zai-org/SCAIL-2"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: zai-org/SCAIL-2",
+        "zh-Hans": "官方来源：zai-org/SCAIL-2",
+        "zh-Hant": "官方來源：zai-org/SCAIL-2",
+        "ja": "公式情報： zai-org/SCAIL-2",
+        "ko": "공식 출처: zai-org/SCAIL-2",
+        "es": "Fuente oficial: zai-org/SCAIL-2",
+        "fr": "Source officielle : zai-org/SCAIL-2",
+        "de": "Offizielle Quelle: zai-org/SCAIL-2",
+        "pt": "Fonte oficial: zai-org/SCAIL-2",
+        "ru": "Официальный источник: zai-org/SCAIL-2"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-minimaxai-minimax-music3",
+      "type": "weights",
+      "status": "released",
+      "lab": "minimax",
+      "date": "2026-08-07",
+      "name": "MiniMax-Music3 (open weights)",
+      "source": {
+        "title": "MiniMaxAI/MiniMax-Music3",
+        "url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: MiniMaxAI/MiniMax-Music3",
+        "zh-Hans": "官方来源：MiniMaxAI/MiniMax-Music3",
+        "zh-Hant": "官方來源：MiniMaxAI/MiniMax-Music3",
+        "ja": "公式情報： MiniMaxAI/MiniMax-Music3",
+        "ko": "공식 출처: MiniMaxAI/MiniMax-Music3",
+        "es": "Fuente oficial: MiniMaxAI/MiniMax-Music3",
+        "fr": "Source officielle : MiniMaxAI/MiniMax-Music3",
+        "de": "Offizielle Quelle: MiniMaxAI/MiniMax-Music3",
+        "pt": "Fonte oficial: MiniMaxAI/MiniMax-Music3",
+        "ru": "Официальный источник: MiniMaxAI/MiniMax-Music3"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-minimaxai-minimax-h3",
+      "type": "weights",
+      "status": "released",
+      "lab": "minimax",
+      "date": "2026-07-28",
+      "name": "MiniMax-H3 (open weights)",
+      "source": {
+        "title": "MiniMaxAI/MiniMax-H3",
+        "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: MiniMaxAI/MiniMax-H3",
+        "zh-Hans": "官方来源：MiniMaxAI/MiniMax-H3",
+        "zh-Hant": "官方來源：MiniMaxAI/MiniMax-H3",
+        "ja": "公式情報： MiniMaxAI/MiniMax-H3",
+        "ko": "공식 출처: MiniMaxAI/MiniMax-H3",
+        "es": "Fuente oficial: MiniMaxAI/MiniMax-H3",
+        "fr": "Source officielle : MiniMaxAI/MiniMax-H3",
+        "de": "Offizielle Quelle: MiniMaxAI/MiniMax-H3",
+        "pt": "Fonte oficial: MiniMaxAI/MiniMax-H3",
+        "ru": "Официальный источник: MiniMaxAI/MiniMax-H3"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-microsoft-userlm-2-0",
+      "type": "weights",
+      "status": "released",
+      "lab": "microsoft",
+      "date": "2026-10-01",
+      "name": "UserLM-2.0 (open weights)",
+      "source": {
+        "title": "microsoft/UserLM-2.0",
+        "url": "https://huggingface.co/microsoft/UserLM-2.0"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: microsoft/UserLM-2.0",
+        "zh-Hans": "官方来源：microsoft/UserLM-2.0",
+        "zh-Hant": "官方來源：microsoft/UserLM-2.0",
+        "ja": "公式情報： microsoft/UserLM-2.0",
+        "ko": "공식 출처: microsoft/UserLM-2.0",
+        "es": "Fuente oficial: microsoft/UserLM-2.0",
+        "fr": "Source officielle : microsoft/UserLM-2.0",
+        "de": "Offizielle Quelle: microsoft/UserLM-2.0",
+        "pt": "Fonte oficial: microsoft/UserLM-2.0",
+        "ru": "Официальный источник: microsoft/UserLM-2.0"
+      },
+      "auto": true
     }
-  ]
+  ],
+  "meta": {
+    "lmarenaOverall": {
+      "date": "2026-11-22",
+      "top": [
+        {
+          "rank": 1,
+          "name": "Gemini 4 Carbon (High)",
+          "org": "google",
+          "rating": 1538.8733656178997
+        },
+        {
+          "rank": 2,
+          "name": "Gemini 4 Argon (High)",
+          "org": "google",
+          "rating": 1527.6707454486746
+        },
+        {
+          "rank": 3,
+          "name": "Gemini 4 Neon (High)",
+          "org": "google",
+          "rating": 1522.8896905416118
+        },
+        {
+          "rank": 4,
+          "name": "Claude Opus 5.5 (High)",
+          "org": "anthropic",
+          "rating": 1514.1182801107798
+        },
+        {
+          "rank": 5,
+          "name": "Claude Fable 5.1 (Max)",
+          "org": "anthropic",
+          "rating": 1511.7703155455783
+        }
+      ]
+    }
+  }
 }
