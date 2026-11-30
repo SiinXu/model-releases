@@ -249,21 +249,17 @@ function statsHtml(lang) {
   const released = entries.filter((e) => e.status === "released").length;
   const upcoming = entries.filter((e) => e.status === "upcoming").length;
   const labs = new Set(entries.map((e) => e.lab)).size;
-  const item = (n, label) => `<div class="stat"><b>${n}</b><span>${esc(label)}</span></div>`;
-  // labels already include the number via {n}, so show the number once as the figure
-  // and a short caption without duplicating awkwardly: use the translated caption as-is under the figure,
-  // but strip a leading "{n} " if present by passing n and letting the caption be the full phrase.
-  // Visual: big numeral + caption that also has n is redundant. Use caption only as unit words.
+  const item = (id, n, label) => `<div class="stat" id="${id}" data-n="${n}"><b>${n}</b><span>${esc(label)}</span></div>`;
   const capReleased = t(lang, "statReleased", { n: released }).replace(String(released), "").trim();
   const capUpcoming = t(lang, "statUpcoming", { n: upcoming }).replace(String(upcoming), "").trim();
   const capLabs = t(lang, "statLabs", { n: labs }).replace(String(labs), "").trim();
   const capAll = t(lang, "entriesCount", { n: entries.length }).replace(String(entries.length), "").trim();
-  return `<section class="stats" aria-label="${esc(t(lang, "entriesCount", { n: entries.length }))}">
+  return `<section class="stats" id="stats" aria-label="${esc(t(lang, "entriesCount", { n: entries.length }))}">
     <div class="wrap stats-row">
-      ${item(entries.length, capAll || t(lang, "entriesCount", { n: entries.length }))}
-      ${item(released, capReleased)}
-      ${item(upcoming, capUpcoming)}
-      ${item(labs, capLabs)}
+      ${item("stat-entries", entries.length, capAll || t(lang, "entriesCount", { n: entries.length }))}
+      ${item("stat-released", released, capReleased)}
+      ${item("stat-upcoming", upcoming, capUpcoming)}
+      ${item("stat-labs", labs, capLabs)}
     </div>
   </section>`;
 }
@@ -318,9 +314,70 @@ function modalChrome(lang) {
 }
 
 
+function ymdToday() {
+  const now = new Date();
+  return now.getFullYear() + "-" + pad(now.getMonth() + 1) + "-" + pad(now.getDate());
+}
+function pickLatestRelease(list) {
+  return [...(list || [])]
+    .filter((e) => e && e.status === "released" && e.type === "model" && e.date && !e.undated)
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.name.localeCompare(b.name)))[0] || null;
+}
+function pickNextConference(list, today) {
+  return [...(list || [])]
+    .filter((e) => e && e.type === "event" && e.date && !e.undated && (e.endDate || e.date) >= today)
+    .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name.localeCompare(b.name)))[0] || null;
+}
+function pickNextUp(list, today) {
+  return [...(list || [])]
+    .filter((e) => e && e.status === "upcoming" && e.date && !e.undated && (e.endDate || e.date) >= today)
+    .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name.localeCompare(b.name)))[0] || null;
+}
+function formatLongDate(lang, dateStr) {
+  const { y, m, d } = parseYMD(dateStr);
+  const mon = locales[lang].months?.[m - 1] || m;
+  return mon + " " + pad(d) + ", " + y;
+}
+function nextUpCaption(lang, e, today) {
+  if (!e) return "";
+  if (e.date <= today && (e.endDate || e.date) >= today) {
+    return e.date === today && (!e.endDate || e.endDate === today) ? t(lang, "happeningToday") : t(lang, "happeningNow");
+  }
+  return formatLongDate(lang, e.date);
+}
+function nextUpHtml(lang, e, today) {
+  if (!e) return "";
+  return `<div class="next-up" id="next-up">
+    <a class="card-link" href="./e/${esc(e.id)}.html" data-id="${esc(e.id)}"><span class="visually-hidden">${esc(t(lang, "nextUp") + ": " + e.name)}</span></a>
+    <p class="next-up-kicker">${esc(t(lang, "nextUp"))}</p>
+    <p class="next-up-name">${esc(e.name)}</p>
+    <span class="next-up-count" id="next-up-count">${esc(nextUpCaption(lang, e, today))}</span>
+  </div>`;
+}
+function latestTileHtml(lang, e) {
+  if (!e) return "";
+  return `<a class="card-link" href="./e/${esc(e.id)}.html" data-id="${esc(e.id)}"><span class="visually-hidden">${esc(t(lang, "latestRelease") + ": " + e.name)}</span></a>
+    <p class="hv-kicker">${esc(t(lang, "latestRelease"))}</p>
+    <p class="hv-wordmark">${esc(labName(lang, e.lab))}</p>
+    <p class="hv-model">${esc(e.name)}</p>
+    <p class="hv-when">${esc(formatLongDate(lang, e.date))}</p>`;
+}
+function conferenceTileHtml(lang, e, today) {
+  if (!e) return "";
+  const when = e.date <= today && (e.endDate || e.date) >= today ? t(lang, "happeningNow") : formatLongDate(lang, e.date);
+  return `<a class="card-link" href="./e/${esc(e.id)}.html" data-id="${esc(e.id)}"><span class="visually-hidden">${esc(t(lang, "nextConference") + ": " + e.name)}</span></a>
+    <p class="hv-kicker">${esc(t(lang, "nextConference"))}</p>
+    <p class="hv-conf-name">${esc(e.name)}</p>
+    <p class="hv-when">${esc(when)}</p>`;
+}
+
 function indexPage(lang) {
   const now = new Date();
+  const today = ymdToday();
   const my = pad(now.getMonth() + 1) + " / " + now.getFullYear();
+  const next = pickNextUp(entries, today);
+  const latest = pickLatestRelease(entries);
+  const conference = pickNextConference(entries, today);
   const body = `<a class="skip" href="#content">${esc(t(lang, "skipToContent"))}</a>
 <header class="mast">
   <div class="wrap topbar">
@@ -329,12 +386,13 @@ function indexPage(lang) {
   </div>
   <div class="wrap hero">
     <div class="hero-copy">
+      ${nextUpHtml(lang, next, today)}
       <p class="eyebrow">${esc(t(lang, "byline"))} · ${esc(t(lang, "owner"))}</p>
       <a class="brand" href="./"><h1 class="site-title">${esc(t(lang, "siteTitle"))}</h1></a>
       <p class="tagline">${esc(t(lang, "siteTagline"))}</p>
       ${subscribeRow(lang, 1)}
     </div>
-    ${heroVisualHtml(now.getDate(), my)}
+    ${heroVisualHtml(now.getDate(), my, { latestHtml: latestTileHtml(lang, latest), conferenceHtml: conferenceTileHtml(lang, conference, today) })}
   </div>
 </header>
 ${statsHtml(lang)}

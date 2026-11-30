@@ -131,15 +131,17 @@ export function heroSealSvg() {
   </svg>`;
 }
 
-export function heroVisualHtml(day, my) {
+export function heroVisualHtml(day, my, extras = {}) {
   const d = String(day).padStart(2, "0");
-  return `<div class="hero-visual" aria-hidden="true">
+  const latest = extras.latestHtml || heroOrbitsSvg();
+  const conference = extras.conferenceHtml || heroBarsSvg();
+  return `<div class="hero-visual">
     <div class="hv-bento">
-      <div class="hv-cell hv-disc">${heroDiscSvg()}</div>
-      <div class="hv-cell hv-orbits">${heroOrbitsSvg()}</div>
-      <div class="hv-cell hv-date" id="hero-date"><span class="hv-day">${d}</span><span class="hv-meta">${my}</span></div>
-      <div class="hv-cell hv-bars">${heroBarsSvg()}</div>
-      <div class="hv-cell hv-seal">${heroSealSvg()}</div>
+      <div class="hv-cell hv-disc" aria-hidden="true">${heroDiscSvg()}</div>
+      <div class="hv-cell hv-latest" id="hero-latest">${latest}</div>
+      <div class="hv-cell hv-date" id="hero-date"><span class="hv-meta">${my}</span><span class="hv-day">${d}</span></div>
+      <div class="hv-cell hv-conf" id="hero-conference">${conference}</div>
+      <div class="hv-cell hv-seal" aria-hidden="true">${heroSealSvg()}</div>
     </div>
   </div>`;
 }

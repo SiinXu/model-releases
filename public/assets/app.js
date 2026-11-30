@@ -90,15 +90,169 @@
     }
   }
 
-  /* Hero date (today, America/New_York conceptually already box-local) */
+  /* Hero date + live snapshot tiles (America/New_York) */
+  function todayYMD() {
+    const parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/New_York",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    }).formatToParts(new Date());
+    const get = (typ) => (parts.find((p) => p.type === typ) || {}).value;
+    return get("year") + "-" + get("month") + "-" + get("day");
+  }
+  function formatLongDate(dateStr) {
+    const { y, m, d } = parseYMD(dateStr);
+    const mon = (S.months || [])[m - 1] || String(m);
+    return mon + " " + pad(d) + ", " + y;
+  }
+  function pickLatestRelease(list) {
+    return (list || [])
+      .filter((e) => e && e.status === "released" && e.type === "model" && e.date && !e.undated)
+      .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.name.localeCompare(b.name)))[0] || null;
+  }
+  function pickNextConference(list, today) {
+    return (list || [])
+      .filter((e) => e && e.type === "event" && e.date && !e.undated && (e.endDate || e.date) >= today)
+      .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name.localeCompare(b.name)))[0] || null;
+  }
+  function pickNextUp(list, today) {
+    return (list || [])
+      .filter((e) => e && e.status === "upcoming" && e.date && !e.undated && (e.endDate || e.date) >= today)
+      .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name.localeCompare(b.name)))[0] || null;
+  }
+  function countdownLabel(e) {
+    if (!e || !e.date) return "";
+    const today = todayYMD();
+    const end = e.endDate || e.date;
+    if (e.date <= today && end >= today) {
+      return e.date === today && end === today ? t("happeningToday") : t("happeningNow");
+    }
+    let startMs = Date.parse(e.date + "T00:00:00-05:00");
+    for (const off of ["-04:00", "-05:00"]) {
+      const ms = Date.parse(e.date + "T00:00:00" + off);
+      if (Number.isNaN(ms)) continue;
+      const parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "America/New_York",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        hourCycle: "h23",
+      }).formatToParts(new Date(ms));
+      const get = (typ) => (parts.find((p) => p.type === typ) || {}).value;
+      if (get("year") + "-" + get("month") + "-" + get("day") === e.date && get("hour") === "00") {
+        startMs = ms;
+        break;
+      }
+    }
+    const diff = startMs - Date.now();
+    if (diff <= 0) return t("happeningNow");
+    const mins = Math.max(0, Math.floor(diff / 60000));
+    const days = Math.floor(mins / (60 * 24));
+    const hours = Math.floor((mins % (60 * 24)) / 60);
+    const minutes = mins % 60;
+    const parts = [];
+    if (days > 0) parts.push(t(days === 1 ? "countdownDay" : "countdownDays", { n: days }));
+    if (days < 2) parts.push(t(hours === 1 ? "countdownHour" : "countdownHours", { n: hours }));
+    if (days === 0) parts.push(t(minutes === 1 ? "countdownMinute" : "countdownMinutes", { n: minutes }));
+    return parts.join(" · ");
+  }
   function renderHeroDate() {
     const el = $("#hero-date");
     if (!el) return;
-    const now = new Date();
+    const parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/New_York",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    }).formatToParts(new Date());
+    const get = (typ) => (parts.find((p) => p.type === typ) || {}).value;
     const day = el.querySelector(".hv-day");
     const meta = el.querySelector(".hv-meta");
-    if (day) day.textContent = pad(now.getDate());
-    if (meta) meta.textContent = pad(now.getMonth() + 1) + " / " + now.getFullYear();
+    if (day) day.textContent = get("day");
+    if (meta) meta.textContent = get("month") + " / " + get("year");
+  }
+  function captionWithoutNumber(key, n) {
+    return t(key, { n: n }).replace(String(n), "").trim();
+  }
+  function renderStats() {
+    const released = entries.filter((e) => e.status === "released").length;
+    const upcoming = entries.filter((e) => e.status === "upcoming").length;
+    const labs = new Set(entries.map((e) => e.lab)).size;
+    const rows = [
+      ["stat-entries", entries.length, "entriesCount"],
+      ["stat-released", released, "statReleased"],
+      ["stat-upcoming", upcoming, "statUpcoming"],
+      ["stat-labs", labs, "statLabs"],
+    ];
+    rows.forEach(([id, n, key]) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const b = el.querySelector("b");
+      const span = el.querySelector("span");
+      if (b) b.textContent = String(n);
+      if (span) span.textContent = captionWithoutNumber(key, n) || t(key, { n: n });
+      el.setAttribute("data-n", String(n));
+    });
+    const section = $("#stats");
+    if (section) section.setAttribute("aria-label", t("entriesCount", { n: entries.length }));
+  }
+  function liveTileHtml(kind, e, whenText) {
+    const kicker = kind === "latest" ? t("latestRelease") : t("nextConference");
+    const wordmark = kind === "latest" ? '<p class="hv-wordmark">' + escapeHtml(labName(e.lab)) + "</p>" : "";
+    const nameClass = kind === "latest" ? "hv-model" : "hv-conf-name";
+    return (
+      '<a class="card-link" href="' + entryHref(e.id) + '" data-id="' + escapeAttr(e.id) + '"><span class="visually-hidden">' +
+      escapeHtml(kicker + ": " + e.name) + "</span></a>" +
+      '<p class="hv-kicker">' + escapeHtml(kicker) + "</p>" +
+      wordmark +
+      '<p class="' + nameClass + '">' + escapeHtml(e.name) + "</p>" +
+      '<p class="hv-when">' + escapeHtml(whenText) + "</p>"
+    );
+  }
+  let heroLiveSig = "";
+  function renderHeroLive(force) {
+    const today = todayYMD();
+    const next = pickNextUp(entries, today);
+    const latest = pickLatestRelease(entries);
+    const conference = pickNextConference(entries, today);
+    const sig = [next && next.id, latest && latest.id, conference && conference.id].join("|");
+    const countText = next ? countdownLabel(next) : "";
+    const confWhen = conference
+      ? (conference.date <= today && (conference.endDate || conference.date) >= today ? t("happeningNow") : formatLongDate(conference.date))
+      : "";
+    if (!force && sig === heroLiveSig) {
+      const count = $("#next-up-count");
+      if (count && countText) count.textContent = countText;
+      const when = $("#hero-conference .hv-when");
+      if (when && confWhen) when.textContent = confWhen;
+      return;
+    }
+    heroLiveSig = sig;
+    let box = $("#next-up");
+    const copy = $(".hero-copy");
+    if (next) {
+      const html =
+        '<a class="card-link" href="' + entryHref(next.id) + '" data-id="' + escapeAttr(next.id) + '"><span class="visually-hidden">' +
+        escapeHtml(t("nextUp") + ": " + next.name) + "</span></a>" +
+        '<p class="next-up-kicker">' + escapeHtml(t("nextUp")) + "</p>" +
+        '<p class="next-up-name">' + escapeHtml(next.name) + "</p>" +
+        '<span class="next-up-count" id="next-up-count">' + escapeHtml(countText) + "</span>";
+      if (!box && copy) {
+        box = document.createElement("div");
+        box.className = "next-up";
+        box.id = "next-up";
+        copy.insertBefore(box, copy.firstChild);
+      }
+      if (box) box.innerHTML = html;
+    } else if (box) {
+      box.remove();
+    }
+    const latestEl = $("#hero-latest");
+    if (latestEl) latestEl.innerHTML = latest ? liveTileHtml("latest", latest, formatLongDate(latest.date)) : "";
+    const confEl = $("#hero-conference");
+    if (confEl) confEl.innerHTML = conference ? liveTileHtml("conference", conference, confWhen) : "";
   }
 
   /* State from URL */
@@ -500,6 +654,8 @@
     const list = filtered();
     const count = $("#count-line");
     if (count) count.textContent = t("entriesCount", { n: list.length });
+    renderStats();
+    renderHeroLive();
     if (st.view === "month") renderMonth(list);
     else renderCards(list);
     if (st.e) {
@@ -615,8 +771,11 @@
     addVisuallyHiddenCss();
     initTheme();
     renderHeroDate();
+    renderStats();
+    renderHeroLive(true);
     tickUpdated();
     setInterval(tickUpdated, 30000);
+    setInterval(function () { renderHeroLive(); }, reduceMotion ? 30000 : 1000);
     initEvents();
     const st = readState();
     if (st.e || st.lab !== "all" || st.type !== "all" || st.status !== "all" || st.view === "month") {

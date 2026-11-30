@@ -11,9 +11,65 @@ export const MODELISH =
   /\b(gpt|claude|gemini|grok|mistral|qwen|deepseek|kimi|glm|minimax|muse|llama|opus|sonnet|haiku|fable|astra)\b/i;
 export const RELEASEISH =
   /\b(introducing|introduces|released|release of|launches|launched|announces|announced)\b/i;
+/* Regional launches, product availability, feature updates — not a new model. */
 export const SKIPISH =
-  /\b(dashboard|benchmark|available in the|now available in|podcast|hiring|jobs)\b/i;
+  /\b(?:dashboard|benchmark|podcast|hiring|jobs|now available|available (?:in|to|for|on)|rolling out|rolls out|expands? (?:to|into)|coming to|comes to|expanding (?:to|access)|generally available|regional (?:launch|rollout)|in (?:the )?(?:uk|u\.?k\.?|united kingdom|eu|european union|eea|india|japan|korea|south korea|australia|canada|brazil|mexico|germany|france|singapore|uae|u\.?s\.a?\.?|united states|middle east|nordics?)|across (?:the )?(?:uk|eu|india|europe)|new capabilities|new features|new tools|improvements? to|updates? to)\b/i;
+export const VERTICALISH =
+  /\bfor\s+(?:law|legal|enterprise|businesses?|education|educators|healthcare|health care|life sciences?|science|scientists|developers?|devs|marketing|sales|finance|customers?|everyone|teams|government|security)\b/i;
+
+/** Explicit bans for already-ingested junk; also applied when merging previous snapshots. */
+export const DENYLIST = {
+  ids: [
+    "auto-introducing-muse-in-the-uk-a-personal-ai-agent-you-control",
+    "auto-introducing-new-capabilities-to-gpt-rosalind",
+  ],
+  urls: [
+    "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control",
+    "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind",
+  ],
+};
+
 const MAX_AGE_MS = 180 * 24 * 3600 * 1000;
+
+export function normalizeUrl(u) {
+  return String(u || "").trim().toLowerCase().replace(/\/+$/, "");
+}
+
+export function looksLikeNewModelTitle(title) {
+  const s = String(title || "").trim();
+  if (!s || SKIPISH.test(s)) return false;
+  if (!MODELISH.test(s)) return false;
+  if (!/^(?:introducing|introduces|announcing|announces|announced|releasing|releases|released|launching|launches|launched)\s+/i.test(s)) {
+    return false;
+  }
+  if (/^(?:introducing|introduces|announcing|announces|announced|releasing|releases|released|launching|launches|launched)\s+new\s+(?:capabilities|features|tools)\b/i.test(s)) {
+    return false;
+  }
+  return true;
+}
+
+export function shouldSkipTitle(title) {
+  const s = String(title || "").trim();
+  if (!s) return true;
+  if (SKIPISH.test(s)) return true;
+  if (VERTICALISH.test(s) && !looksLikeNewModelTitle(s)) return true;
+  return false;
+}
+
+export function isDenied(entryOrItem) {
+  if (!entryOrItem) return true;
+  const id = entryOrItem.id || "";
+  const title = entryOrItem.name || entryOrItem.title || entryOrItem.source?.title || "";
+  const url = entryOrItem.source?.url || entryOrItem.link || entryOrItem.url || "";
+  if (id && DENYLIST.ids.includes(id)) return true;
+  if (url && DENYLIST.urls.some((d) => normalizeUrl(d) === normalizeUrl(url))) return true;
+  if (entryOrItem.auto && shouldSkipTitle(title)) return true;
+  return false;
+}
+
+export function applyDenylist(entries) {
+  return (entries || []).filter((e) => !isDenied(e));
+}
 
 export function parseRss(xml) {
   const items = [];
@@ -79,7 +135,8 @@ function alreadyCovered(title, byId) {
 
 function mergeItemFromFeed(it, lab, today, byId, byUrl) {
   if (!it.link || byUrl.has(it.link)) return null;
-  if (!MODELISH.test(it.title) || !RELEASEISH.test(it.title) || SKIPISH.test(it.title)) return null;
+  if (isDenied({ title: it.title, link: it.link, auto: true })) return null;
+  if (!MODELISH.test(it.title) || !RELEASEISH.test(it.title) || shouldSkipTitle(it.title)) return null;
   if (alreadyCovered(it.title, byId)) return null;
   const id = "auto-" + slug(it.title);
   if (byId.has(id)) return null;
@@ -120,8 +177,13 @@ function mergeItemFromFeed(it, lab, today, byId, byUrl) {
 export async function refreshFromFeeds(seed, prev, fetcher) {
   const byId = new Map();
   const byUrl = new Set();
-  for (const e of [...(seed?.entries || []), ...(prev?.entries || [])]) {
+  for (const e of seed?.entries || []) {
     if (e?.id && !byId.has(e.id)) byId.set(e.id, e);
+    if (e?.source?.url) byUrl.add(e.source.url);
+  }
+  for (const e of prev?.entries || []) {
+    if (!e?.id || isDenied(e)) continue;
+    if (!byId.has(e.id)) byId.set(e.id, e);
     if (e?.source?.url) byUrl.add(e.source.url);
   }
   const errors = [];
@@ -152,7 +214,7 @@ export async function refreshFromFeeds(seed, prev, fetcher) {
       allFailed: true,
     };
   }
-  const entries = [...byId.values()];
+  const entries = applyDenylist([...byId.values()]);
   return {
     data: {
       updatedAt: new Date().toISOString(),

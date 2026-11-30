@@ -108,7 +108,18 @@
     "announcedOn": "于 {date} 宣布",
     "updatedMinuteAgo": "{n} 分钟前更新",
     "updatedHourAgo": "{n} 小时前更新",
-    "updatedDayAgo": "{n} 天前更新"
+    "updatedDayAgo": "{n} 天前更新",
+    "nextUp": "即将到来",
+    "latestRelease": "最新发布",
+    "nextConference": "下一场大会",
+    "happeningToday": "就在今天",
+    "happeningNow": "正在进行",
+    "countdownDay": "{n} 天",
+    "countdownDays": "{n} 天",
+    "countdownHour": "{n} 小时",
+    "countdownHours": "{n} 小时",
+    "countdownMinute": "{n} 分钟",
+    "countdownMinutes": "{n} 分钟"
   },
   "zh-Hant": {
     "siteTitle": "模型發布日曆",
@@ -219,7 +230,18 @@
     "announcedOn": "於 {date} 宣布",
     "updatedMinuteAgo": "{n} 分鐘前更新",
     "updatedHourAgo": "{n} 小時前更新",
-    "updatedDayAgo": "{n} 天前更新"
+    "updatedDayAgo": "{n} 天前更新",
+    "nextUp": "即將到來",
+    "latestRelease": "最新發布",
+    "nextConference": "下一場大會",
+    "happeningToday": "就在今天",
+    "happeningNow": "正在進行",
+    "countdownDay": "{n} 天",
+    "countdownDays": "{n} 天",
+    "countdownHour": "{n} 小時",
+    "countdownHours": "{n} 小時",
+    "countdownMinute": "{n} 分鐘",
+    "countdownMinutes": "{n} 分鐘"
   },
   "en": {
     "siteTitle": "Model Release Calendar",
@@ -330,7 +352,18 @@
     "announcedOn": "Announced {date}",
     "updatedMinuteAgo": "Updated {n} minute ago",
     "updatedHourAgo": "Updated {n} hour ago",
-    "updatedDayAgo": "Updated {n} day ago"
+    "updatedDayAgo": "Updated {n} day ago",
+    "nextUp": "Next up",
+    "latestRelease": "Latest release",
+    "nextConference": "Next conference",
+    "happeningToday": "Happening today",
+    "happeningNow": "Happening now",
+    "countdownDay": "{n} day",
+    "countdownDays": "{n} days",
+    "countdownHour": "{n} hour",
+    "countdownHours": "{n} hours",
+    "countdownMinute": "{n} minute",
+    "countdownMinutes": "{n} minutes"
   },
   "ja": {
     "siteTitle": "モデル公開カレンダー",
@@ -441,7 +474,18 @@
     "announcedOn": "{date} に発表",
     "updatedMinuteAgo": "{n} 分前に更新",
     "updatedHourAgo": "{n} 時間前に更新",
-    "updatedDayAgo": "{n} 日前に更新"
+    "updatedDayAgo": "{n} 日前に更新",
+    "nextUp": "次の予定",
+    "latestRelease": "最新の発表",
+    "nextConference": "次のカンファレンス",
+    "happeningToday": "本日から",
+    "happeningNow": "開催中",
+    "countdownDay": "{n} 日",
+    "countdownDays": "{n} 日",
+    "countdownHour": "{n} 時間",
+    "countdownHours": "{n} 時間",
+    "countdownMinute": "{n} 分",
+    "countdownMinutes": "{n} 分"
   },
   "ko": {
     "siteTitle": "모델 출시 캘린더",
@@ -552,7 +596,18 @@
     "announcedOn": "{date}에 발표됨",
     "updatedMinuteAgo": "{n}분 전에 업데이트됨",
     "updatedHourAgo": "{n}시간 전에 업데이트됨",
-    "updatedDayAgo": "{n}일 전에 업데이트됨"
+    "updatedDayAgo": "{n}일 전에 업데이트됨",
+    "nextUp": "다음 일정",
+    "latestRelease": "최신 공개",
+    "nextConference": "다음 컨퍼런스",
+    "happeningToday": "오늘 시작",
+    "happeningNow": "진행 중",
+    "countdownDay": "{n}일",
+    "countdownDays": "{n}일",
+    "countdownHour": "{n}시간",
+    "countdownHours": "{n}시간",
+    "countdownMinute": "{n}분",
+    "countdownMinutes": "{n}분"
   },
   "es": {
     "siteTitle": "Calendario de lanzamientos de modelos",
@@ -663,7 +718,18 @@
     "announcedOn": "Anunciado el {date}",
     "updatedMinuteAgo": "Actualizado hace {n} minuto",
     "updatedHourAgo": "Actualizado hace {n} hora",
-    "updatedDayAgo": "Actualizado hace {n} día"
+    "updatedDayAgo": "Actualizado hace {n} día",
+    "nextUp": "Próximamente",
+    "latestRelease": "Último lanzamiento",
+    "nextConference": "Próxima conferencia",
+    "happeningToday": "Hoy",
+    "happeningNow": "En curso",
+    "countdownDay": "{n} día",
+    "countdownDays": "{n} días",
+    "countdownHour": "{n} hora",
+    "countdownHours": "{n} horas",
+    "countdownMinute": "{n} minuto",
+    "countdownMinutes": "{n} minutos"
   },
   "fr": {
     "siteTitle": "Calendrier des sorties de modèles",
@@ -774,7 +840,18 @@
     "announcedOn": "Annoncé le {date}",
     "updatedMinuteAgo": "Mis à jour il y a {n} minute",
     "updatedHourAgo": "Mis à jour il y a {n} heure",
-    "updatedDayAgo": "Mis à jour il y a {n} jour"
+    "updatedDayAgo": "Mis à jour il y a {n} jour",
+    "nextUp": "À venir",
+    "latestRelease": "Dernière sortie",
+    "nextConference": "Prochaine conférence",
+    "happeningToday": "Aujourd’hui",
+    "happeningNow": "En cours",
+    "countdownDay": "{n} jour",
+    "countdownDays": "{n} jours",
+    "countdownHour": "{n} heure",
+    "countdownHours": "{n} heures",
+    "countdownMinute": "{n} minute",
+    "countdownMinutes": "{n} minutes"
   },
   "de": {
     "siteTitle": "Modell-Veröffentlichungskalender",
@@ -885,7 +962,18 @@
     "announcedOn": "Angekündigt am {date}",
     "updatedMinuteAgo": "Vor {n} Minute aktualisiert",
     "updatedHourAgo": "Vor {n} Stunde aktualisiert",
-    "updatedDayAgo": "Vor {n} Tag aktualisiert"
+    "updatedDayAgo": "Vor {n} Tag aktualisiert",
+    "nextUp": "Als Nächstes",
+    "latestRelease": "Neueste Veröffentlichung",
+    "nextConference": "Nächste Konferenz",
+    "happeningToday": "Heute",
+    "happeningNow": "Läuft gerade",
+    "countdownDay": "{n} Tag",
+    "countdownDays": "{n} Tage",
+    "countdownHour": "{n} Stunde",
+    "countdownHours": "{n} Stunden",
+    "countdownMinute": "{n} Minute",
+    "countdownMinutes": "{n} Minuten"
   },
   "pt": {
     "siteTitle": "Calendário de lançamentos de modelos",
@@ -996,7 +1084,18 @@
     "announcedOn": "Anunciado em {date}",
     "updatedMinuteAgo": "Atualizado há {n} minuto",
     "updatedHourAgo": "Atualizado há {n} hora",
-    "updatedDayAgo": "Atualizado há {n} dia"
+    "updatedDayAgo": "Atualizado há {n} dia",
+    "nextUp": "Em seguida",
+    "latestRelease": "Lançamento mais recente",
+    "nextConference": "Próxima conferência",
+    "happeningToday": "Hoje",
+    "happeningNow": "Acontecendo agora",
+    "countdownDay": "{n} dia",
+    "countdownDays": "{n} dias",
+    "countdownHour": "{n} hora",
+    "countdownHours": "{n} horas",
+    "countdownMinute": "{n} minuto",
+    "countdownMinutes": "{n} minutos"
   },
   "ru": {
     "siteTitle": "Календарь релизов моделей",
@@ -1107,6 +1206,17 @@
     "announcedOn": "Объявлено {date}",
     "updatedMinuteAgo": "Обновлено {n} минуту назад",
     "updatedHourAgo": "Обновлено {n} час назад",
-    "updatedDayAgo": "Обновлено {n} день назад"
+    "updatedDayAgo": "Обновлено {n} день назад",
+    "nextUp": "Далее",
+    "latestRelease": "Последний релиз",
+    "nextConference": "Следующая конференция",
+    "happeningToday": "Сегодня",
+    "happeningNow": "Идёт сейчас",
+    "countdownDay": "{n} день",
+    "countdownDays": "{n} дн.",
+    "countdownHour": "{n} час",
+    "countdownHours": "{n} ч",
+    "countdownMinute": "{n} минута",
+    "countdownMinutes": "{n} мин."
   }
 }

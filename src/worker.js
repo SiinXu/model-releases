@@ -1,4 +1,4 @@
-import { buildIcs, buildRss, buildJsonFeed, refreshFromFeeds } from "./feeds.mjs";
+import { buildIcs, buildRss, buildJsonFeed, refreshFromFeeds, applyDenylist } from "./feeds.mjs";
 
 const LANGS = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "es", "fr", "de", "pt", "ru"];
 const SNAPSHOT_URL = "https://raw.githubusercontent.com/SiinXu/model-releases/main/data/releases.json";
@@ -96,6 +96,13 @@ function isFreshCache(res) {
 
 function validSnapshot(data) {
   return data && Array.isArray(data.entries) && data.entries.length;
+}
+
+function cleanSnapshot(data) {
+  if (!data || !Array.isArray(data.entries)) return data;
+  const entries = applyDenylist(data.entries);
+  if (entries.length === data.entries.length) return data;
+  return { ...data, entries };
 }
 
 function stampMs(data) {
@@ -248,22 +255,25 @@ async function fetchGithubSnapshot({ bypassCache } = {}) {
 
 async function getData(env) {
   const cached = await readCache();
-  const persisted = await readPersisted(env);
-  const bestStored = newestSnapshot(persisted, cached.data);
-  if (persisted && stampMs(persisted) >= stampMs(cached.data)) {
-    if (!cached.fresh || persisted.updatedAt !== cached.data?.updatedAt) await writeCache(persisted);
+  const persisted = cleanSnapshot(await readPersisted(env));
+  const cachedData = cleanSnapshot(cached.data);
+  const bestStored = newestSnapshot(persisted, cachedData);
+  if (persisted && stampMs(persisted) >= stampMs(cachedData)) {
+    if (!cached.fresh || persisted.updatedAt !== cached.data?.updatedAt || persisted.entries?.length !== cached.data?.entries?.length) {
+      await writeCache(persisted);
+    }
     return persisted;
   }
-  if (cached.fresh && cached.data) return cached.data;
+  if (cached.fresh && cachedData) return cachedData;
   try {
-    const github = await fetchGithubSnapshot({ bypassCache: false });
+    const github = cleanSnapshot(await fetchGithubSnapshot({ bypassCache: false }));
     const winner = newestSnapshot(github, bestStored);
     if (winner) await writeCache(winner);
-    return winner || readBundled(env);
+    return winner || cleanSnapshot(await readBundled(env));
   } catch (err) {
     console.error("github snapshot fetch failed", err);
     if (bestStored) return bestStored;
-    return readBundled(env);
+    return cleanSnapshot(await readBundled(env));
   }
 }
 
