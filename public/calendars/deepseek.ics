@@ -15,7 +15,7 @@ DESCRIPTION:DeepSeek released V4.1-Flash\, described by the lab as a fast
  er\, more efficient multimodal model\, available through the DeepSeek AP
  I. Reuters also reported the launch on the same day.\nSource: https://ww
  w.deepseek.com/en/news/deepseek-v4-1-flash/
-URL:https://www.deepseek.com/en/news/deepseek-v4-1-flash/
+URL:https://models.incidental.site/en/e/deepseek-v4-1-flash.html
 END:VEVENT
 BEGIN:VEVENT
 UID:deepseek-v4-1-pro@model-releases
@@ -27,6 +27,6 @@ DESCRIPTION:DeepSeek’s official API announcement for V4.1-Flash\, publish
  ed September 10\, 2026\, says routing of deepseek-v4-pro requests to V4.
  1-Flash “will continue until V4.1-Pro launches.” No release date is give
  n.\nSource: https://api-docs.deepseek.com/news/news260910/
-URL:https://api-docs.deepseek.com/news/news260910/
+URL:https://models.incidental.site/en/e/deepseek-v4-1-pro.html
 END:VEVENT
 END:VCALENDAR

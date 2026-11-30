@@ -15,8 +15,7 @@ DESCRIPTION:A faster\, lower-cost Gemini 4 frontier model for complex sof
  tware engineering\, knowledge work\, and science workflows\, offered on 
  the paid Gemini API tier.\nSource: https://blog.google/innovation-and-ai
  /models-and-research/gemini-models/introducing-gemini-4-neon/
-URL:https://blog.google/innovation-and-ai/models-and-research/gemini-mode
- ls/introducing-gemini-4-neon/
+URL:https://models.incidental.site/en/e/gemini-4-neon.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gemini-4-hydrogen@model-releases
@@ -28,8 +27,7 @@ DESCRIPTION:A faster\, lower-cost Gemini 4 model for everyday coding and
  agentic workflows\, with a 1-million-token context\, rolled out across a
   wider set of product tiers.\nSource: https://blog.google/innovation-and
  -ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
-URL:https://blog.google/innovation-and-ai/models-and-research/gemini-mode
- ls/introducing-gemini-4-hydrogen/
+URL:https://models.incidental.site/en/e/gemini-4-hydrogen.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gemini-4-carbon@model-releases
@@ -42,8 +40,7 @@ DESCRIPTION:Google calls this its strongest model of the moment\, aimed a
  fic reasoning\, on the paid API and Ultra plans.\nSource: https://blog.g
  oogle/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbo
  n-now-available/
-URL:https://blog.google/innovation-and-ai/models-and-research/gemini-mode
- ls/gemini-4-carbon-now-available/
+URL:https://models.incidental.site/en/e/gemini-4-carbon.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gemini-4-argon@model-releases
@@ -55,7 +52,6 @@ DESCRIPTION:A Gemini 4 frontier model from Google DeepMind. It was first
  offered to trusted cyber defenders\, then made more widely available to 
  developers and enterprises on 13 October 2026.\nSource: https://blog.goo
  gle/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/
-URL:https://blog.google/innovation-and-ai/models-and-research/gemini-mode
- ls/gemini-4-argon/
+URL:https://models.incidental.site/en/e/gemini-4-argon.html
 END:VEVENT
 END:VCALENDAR

@@ -15,7 +15,7 @@ DESCRIPTION:Alibaba unveiled Qwen4-Max\, a flagship multimodal model. The
   company describes native vision\, a 1-million-token context\, and avail
  ability through QwenCloud.\nSource: https://www.alibabagroup.com/en-US/d
  ocument-2060139246777270272
-URL:https://www.alibabagroup.com/en-US/document-2060139246777270272
+URL:https://models.incidental.site/en/e/qwen4-max.html
 END:VEVENT
 BEGIN:VEVENT
 UID:qwen-4-5@model-releases
@@ -28,8 +28,7 @@ DESCRIPTION:At the September 22\, 2026 Apsara Conference\, Alibaba announ
  e to 5 to 10 trillion parameters. No release date was published.\nSource
  : https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-
  full-stack-ai-strategy
-URL:https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on
- -full-stack-ai-strategy
+URL:https://models.incidental.site/en/e/qwen-4-5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:qwen-5@model-releases
@@ -42,7 +41,6 @@ DESCRIPTION:At the same September 22\, 2026 Apsara Conference\, Alibaba a
  , with the same 5-to-10-trillion-parameter scale target. No release date
   was published.\nSource: https://www.alibabacloud.com/en/press-room/alib
  aba-unveils-roadmap-on-full-stack-ai-strategy
-URL:https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on
- -full-stack-ai-strategy
+URL:https://models.incidental.site/en/e/qwen-5.html
 END:VEVENT
 END:VCALENDAR

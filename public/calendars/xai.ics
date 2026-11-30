@@ -16,7 +16,7 @@ DESCRIPTION:On November 10\, 2026\, Elon Musk wrote that Grok 4.8 had fin
  imited rollout to Bot users later that week. xAI has not published a dat
  e for a general or API release.\nSource: https://x.com/elonmusk/status/2
  120088070443655190
-URL:https://x.com/elonmusk/status/2120088070443655190
+URL:https://models.incidental.site/en/e/grok-4-8.html
 END:VEVENT
 BEGIN:VEVENT
 UID:grok-5@model-releases
@@ -29,7 +29,7 @@ DESCRIPTION:TeslaNorth reported that\, in a November 10\, 2026 reply\, El
  or 3 months.” That is an estimate\, not an official release date from xA
  I. Treat the original report as the source of truth.\nSource: https://te
  slanorth.com/2026/11/10/grok-4-8-coming-this-week-rebuild/
-URL:https://teslanorth.com/2026/11/10/grok-4-8-coming-this-week-rebuild/
+URL:https://models.incidental.site/en/e/grok-5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:grok-4-7@model-releases
@@ -40,6 +40,6 @@ SUMMARY:Grok 4.7 (xai)
 DESCRIPTION:xAI’s frontier model\, presented for coding\, agentic tasks\,
   and knowledge work\, with a 500\,000-token context window according to 
  the lab.\nSource: https://x.ai/news/grok-4-7
-URL:https://x.ai/news/grok-4-7
+URL:https://models.incidental.site/en/e/grok-4-7.html
 END:VEVENT
 END:VCALENDAR

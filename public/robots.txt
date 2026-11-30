@@ -30,3 +30,5 @@ Allow: /
 Disallow: /api/
 Disallow: /data/
 Disallow: /feed.json
+
+Sitemap: https://models.incidental.site/sitemap.xml

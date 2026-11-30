@@ -1,5 +1,7 @@
 /** Shared feed merge + ICS/RSS/JSON builders. No Node APIs; safe for Workers. */
 
+export const SITE = "https://models.incidental.site";
+
 export const FEEDS = [
   ["openai", "https://openai.com/news/rss.xml"],
   ["google", "https://blog.google/innovation-and-ai/rss/"],
@@ -252,7 +254,7 @@ export function buildIcs(data, name = "Model Release Calendar") {
     lines.push("DTEND;VALUE=DATE:" + end);
     lines.push("SUMMARY:" + icsEscape(e.name + " (" + (e.lab || "") + ")"));
     lines.push("DESCRIPTION:" + icsEscape((e.summary?.en || "") + "\nSource: " + (e.source?.url || "")));
-    if (e.source?.url) lines.push("URL:" + e.source.url);
+    lines.push("URL:" + SITE + "/en/e/" + e.id + ".html");
     lines.push("END:VEVENT");
   }
   lines.push("END:VCALENDAR");
@@ -264,7 +266,7 @@ function ymdPlusOne(s) {
   return new Date(t).toISOString().slice(0, 10).replaceAll("-", "");
 }
 
-export function buildRss(data, origin = "https://model-releases.sinxu-xsy.workers.dev") {
+export function buildRss(data, origin = SITE) {
   const items = (data.entries || [])
     .map(
       (e) => `    <item>
@@ -288,7 +290,7 @@ ${items}
 `;
 }
 
-export function buildJsonFeed(data, origin = "https://model-releases.sinxu-xsy.workers.dev") {
+export function buildJsonFeed(data, origin = SITE) {
   return JSON.stringify(
     {
       version: "https://jsonfeed.org/version/1.1",

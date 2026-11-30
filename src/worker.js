@@ -1,4 +1,4 @@
-import { buildIcs, buildRss, buildJsonFeed, refreshFromFeeds, applyDenylist } from "./feeds.mjs";
+import { buildIcs, buildRss, buildJsonFeed, refreshFromFeeds, applyDenylist, SITE } from "./feeds.mjs";
 
 const LANGS = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "es", "fr", "de", "pt", "ru"];
 const SNAPSHOT_URL = "https://raw.githubusercontent.com/SiinXu/model-releases/main/data/releases.json";
@@ -310,6 +310,8 @@ Allow: /
 Disallow: /api/
 Disallow: /data/
 Disallow: /feed.json
+
+Sitemap: https://models.incidental.site/sitemap.xml
 `;
 }
 
@@ -465,7 +467,7 @@ export default {
 
     if (url.pathname === "/feed.xml") {
       const data = await getData(env);
-      return new Response(buildRss(data, url.origin), {
+      return new Response(buildRss(data, SITE), {
         headers: {
           "Content-Type": "application/rss+xml; charset=utf-8",
           "Cache-Control": "public, max-age=300",
@@ -477,7 +479,7 @@ export default {
       if (!isSameOrigin(request)) return json({ error: "same-origin required" }, 403, { cache: "no-store" });
       if (await tooManyRequests(request)) return json({ error: "rate limit" }, 429, { cache: "no-store" });
       const data = await getData(env);
-      return new Response(buildJsonFeed(data, url.origin), {
+      return new Response(buildJsonFeed(data, SITE), {
         headers: {
           "Content-Type": "application/json; charset=utf-8",
           "Cache-Control": "public, max-age=300",

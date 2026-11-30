@@ -34,3 +34,8 @@ class_name = "ReleaseSnapshot"
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["ReleaseSnapshot"]
+
+# Official hostname. workers.dev stays enabled.
+[[routes]]
+pattern = "models.incidental.site"
+custom_domain = true

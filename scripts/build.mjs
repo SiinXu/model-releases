@@ -5,6 +5,7 @@ import { markSvg, heroVisualHtml } from "../src/art.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const publicDir = path.join(root, "public");
+const SITE = "https://models.incidental.site";
 const LANGS = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "es", "fr", "de", "pt", "ru"];
 const CJK = new Set(["zh-Hans", "zh-Hant", "ja", "ko"]);
 const AUTONYM = {
@@ -82,8 +83,31 @@ function assetPrefix(depth) {
   return "../".repeat(depth);
 }
 
-function shell({ lang, depth, title, description, body, extraHead = "" }) {
+function pageUrl(path) {
+  return SITE + path;
+}
+function seoHead(lang, path, title, description) {
+  const url = pageUrl(path);
+  const altPath = (id) => path.replace("/" + lang + "/", "/" + id + "/");
+  const alternates = LANGS.map(
+    (id) => `<link rel="alternate" hreflang="${id}" href="${pageUrl(altPath(id))}">`
+  ).join("\n");
+  return `<link rel="canonical" href="${url}">
+${alternates}
+<link rel="alternate" hreflang="x-default" href="${pageUrl(altPath("en"))}">
+<link rel="alternate" type="text/calendar" href="${SITE}/calendar.ics" title="ICS">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Model Release Calendar">
+<meta property="og:url" content="${url}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">`;
+}
+function shell({ lang, depth, title, description, body, extraHead = "", path: pagePath = "" }) {
   const prefix = assetPrefix(depth);
+  const seo = pagePath ? seoHead(lang, pagePath, title, description) + "\n" : "";
   return `<!DOCTYPE html>
 <html lang="${esc(lang)}" data-theme="light">
 <head>
@@ -95,7 +119,7 @@ function shell({ lang, depth, title, description, body, extraHead = "" }) {
 <link rel="icon" href="${prefix}favicon.svg" type="image/svg+xml">
 ${fontLinks(lang)}
 <link rel="stylesheet" href="${prefix}assets/styles.css">
-${extraHead}
+${seo}${extraHead}
 </head>
 <body>
 ${body}
@@ -433,6 +457,7 @@ ${modalChrome(lang)}
     title: t(lang, "siteTitle") + " · " + t(lang, "byline"),
     description: t(lang, "metaDescription"),
     body,
+    path: "/" + lang + "/",
   });
 }
 
@@ -489,6 +514,7 @@ ${footer(lang)}`;
     title: e.name + " · " + t(lang, "siteTitle"),
     description: summaryOf(e, lang),
     body,
+    path: "/" + lang + "/e/" + e.id + ".html",
   });
 }
 
@@ -536,7 +562,7 @@ function buildIcs(list, name, calId) {
     lines.push("DTEND;VALUE=DATE:" + end);
     lines.push("SUMMARY:" + icsEscape(e.name + " (" + (e.lab || "") + ")"));
     lines.push("DESCRIPTION:" + icsEscape((e.summary?.en || "") + "\nSource: " + (e.source?.url || "")));
-    if (e.source?.url) lines.push("URL:" + e.source.url);
+    lines.push("URL:" + SITE + "/en/e/" + e.id + ".html");
     lines.push("END:VEVENT");
   }
   lines.push("END:VCALENDAR");
@@ -559,7 +585,7 @@ function buildRss() {
 <rss version="2.0">
   <channel>
     <title>Model Release Calendar</title>
-    <link>https://model-releases.sinxu-xsy.workers.dev/</link>
+    <link>https://models.incidental.site/</link>
     <description>Confirmed AI model releases and developer conferences, with original sources.</description>
     <lastBuildDate>${new Date(data.updatedAt).toUTCString()}</lastBuildDate>
     <language>en</language>
@@ -574,8 +600,8 @@ function buildJsonFeed() {
     {
       version: "https://jsonfeed.org/version/1.1",
       title: "Model Release Calendar",
-      home_page_url: "https://model-releases.sinxu-xsy.workers.dev/",
-      feed_url: "https://model-releases.sinxu-xsy.workers.dev/feed.json",
+      home_page_url: SITE + "/",
+      feed_url: SITE + "/feed.json",
       description: "Confirmed AI model releases and developer conferences, with original sources.",
       items: entries.map((e) => ({
         id: e.id,
@@ -638,6 +664,8 @@ Allow: /
 Disallow: /api/
 Disallow: /data/
 Disallow: /feed.json
+
+Sitemap: https://models.incidental.site/sitemap.xml
 `);
 
 write(path.join(root, "data/releases.json"), JSON.stringify(data, null, 2));
@@ -668,7 +696,7 @@ write(
   location.replace("./"+pick+"/");
 })();
 </script>
-<link rel="canonical" href="./en/">
+<link rel="canonical" href="https://models.incidental.site/en/">
 <meta http-equiv="refresh" content="0; url=./en/">
 </head><body>
 <p><a href="./en/">Model Release Calendar</a> · <a href="./zh-Hans/">简体中文</a> · <a href="./zh-Hant/">繁體中文</a></p>
@@ -696,5 +724,18 @@ for (const [lab, list] of Object.entries(byLab)) {
 }
 write(path.join(publicDir, "feed.xml"), buildRss());
 write(path.join(publicDir, "feed.json"), buildJsonFeed());
+
+const sitemapUrls = [SITE + "/"];
+for (const lang of LANGS) {
+  sitemapUrls.push(SITE + "/" + lang + "/");
+  for (const e of entries) sitemapUrls.push(SITE + "/" + lang + "/e/" + e.id + ".html");
+}
+write(
+  path.join(publicDir, "sitemap.xml"),
+  '<?xml version="1.0" encoding="UTF-8"?>\n' +
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    sitemapUrls.map((u) => "  <url><loc>" + esc(u) + "</loc></url>").join("\n") +
+    "\n</urlset>\n"
+);
 
 console.log("built", entries.length, "entries,", LANGS.length, "languages, out=", publicDir);

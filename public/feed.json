@@ -1,8 +1,8 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
   "title": "Model Release Calendar",
-  "home_page_url": "https://model-releases.sinxu-xsy.workers.dev/",
-  "feed_url": "https://model-releases.sinxu-xsy.workers.dev/feed.json",
+  "home_page_url": "https://models.incidental.site/",
+  "feed_url": "https://models.incidental.site/feed.json",
   "description": "Confirmed AI model releases and developer conferences, with original sources.",
   "items": [
     {
