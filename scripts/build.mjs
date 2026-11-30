@@ -367,6 +367,45 @@ function timelineHtml(lang) {
   return featured + allHead + body + earlier;
 }
 
+// Explorer: everything beyond the spotlight lives behind tabs and pages.
+const PAGE_SIZE = 6;
+const EXPLORE_TABS = [
+  ["month", "tabThisMonth"],
+  ["upcoming", "statusUpcoming"],
+  ["lab", "filterLab"],
+  ["type", "filterType"],
+  ["earlier", "earlierReleases"],
+  ["calendar", "viewMonth"],
+];
+function stackHtml(items, lang) {
+  return `<div class="stack">${items.map((e, i) => cardHtml(e, lang, i === 0 ? "lg" : "sm")).join("")}</div>`;
+}
+function explorerHtml(lang, today) {
+  const thisKey = today.slice(0, 7);
+  const list = entries
+    .filter((e) => !e.undated && (e.date.slice(0, 7) === thisKey || (e.endDate && e.date <= today && e.endDate >= today)))
+    .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name.localeCompare(b.name)));
+  const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+  const tabs = EXPLORE_TABS.map(
+    ([id, key]) => `<button type="button" class="xtab" role="tab" data-filter="tab" data-value="${id}" aria-pressed="${id === "month"}">${esc(t(lang, key))}</button>`
+  ).join("");
+  return `<section class="explore" id="explore" aria-labelledby="full-cal">
+    <div class="explore-head">
+      <h2 class="section-kicker" id="full-cal">${esc(t(lang, "allReleases"))}</h2>
+      <p class="count-line" id="count-line">${esc(t(lang, "entriesCount", { n: list.length }))}</p>
+    </div>
+    <div class="xtabs" role="tablist" aria-label="${esc(t(lang, "allReleases"))}">${tabs}</div>
+    <div class="explore-sub" id="explore-sub" hidden></div>
+    <div id="explore-panel">${list.length ? stackHtml(list.slice(0, PAGE_SIZE), lang) : `<p class="empty">${esc(t(lang, "noResults"))}</p>`}</div>
+    <div id="month-view" hidden></div>
+    <nav class="pager" id="explore-pager"${pages > 1 ? "" : " hidden"}>
+      <button type="button" class="pager-btn" data-page="prev" aria-label="${esc(t(lang, "pagePrev"))}" disabled>‹</button>
+      <span class="pager-label">${esc(t(lang, "pageOf", { n: 1, m: pages }))}</span>
+      <button type="button" class="pager-btn" data-page="next" aria-label="${esc(t(lang, "pageNext"))}">›</button>
+    </nav>
+  </section>`;
+}
+
 function footer(lang) {
   return `<footer class="site-footer">
   <div class="footer-horizon" aria-hidden="true"></div>
@@ -502,8 +541,12 @@ function indexPage(lang) {
       ${subscribeRow(lang, 1)}
     </div>
     <div class="hero-visual">
-      <div class="sky" id="sky">${MRArt.heroSky(entries, today)}</div>
-      <div class="hv-date" id="hero-date" aria-hidden="true"><span class="hv-day">${esc(today.slice(8, 10))}</span><span class="hv-meta">${esc(today.slice(5, 7) + " / " + today.slice(0, 4))}</span></div>
+      <div class="bokeh bokeh-far" aria-hidden="true"></div>
+      <div class="orrery">
+        <div class="sky" id="sky">${MRArt.heroSky(entries, today)}</div>
+        <div class="hv-date" id="hero-date" aria-hidden="true"><span class="hv-day">${esc(today.slice(8, 10))}</span><span class="hv-meta">${esc(today.slice(5, 7) + " / " + today.slice(0, 4))}</span></div>
+      </div>
+      <div class="bokeh bokeh-near" aria-hidden="true"></div>
       <div class="hv-plates">
         <div class="hv-cell hv-latest" id="hero-latest">${latestTileHtml(lang, latest)}</div>
         <div class="hv-cell hv-conf" id="hero-conference">${conferenceTileHtml(lang, conference, today)}</div>
@@ -513,11 +556,10 @@ function indexPage(lang) {
 </header>
 ${statsHtml(lang)}
 <main id="content">
-  <div class="wrap">${chips(lang)}</div>
   <div class="wrap">
     <h2 class="visually-hidden">${esc(t(lang, "calendarHeading"))}</h2>
-    <div id="timeline">${timelineHtml(lang)}</div>
-    <div id="month-view" hidden></div>
+    <div id="featured">${featuredHtml(lang)}</div>
+    ${explorerHtml(lang, today)}
   </div>
 </main>
 ${footer(lang)}

@@ -310,14 +310,16 @@
       view: u.searchParams.get("view") === "month" ? "month" : "timeline",
       e: u.searchParams.get("e") || "",
       month: u.searchParams.get("month") || "",
+      tab: u.searchParams.get("tab") || "",
+      p: Math.max(1, parseInt(u.searchParams.get("p") || "1", 10) || 1),
     };
   }
   function writeState(partial, { push } = {}) {
     const cur = readState();
     const next = Object.assign({}, cur, partial);
     const u = new URL(location.href);
-    for (const [k, v] of Object.entries({ lab: next.lab, type: next.type, status: next.status, view: next.view, e: next.e, month: next.month })) {
-      if (!v || v === "all" || (k === "view" && v === "timeline") || (k === "e" && !v) || (k === "month" && !v)) u.searchParams.delete(k);
+    for (const [k, v] of Object.entries({ tab: next.tab, lab: next.lab, type: next.type, status: next.status, view: next.view, p: next.p, e: next.e, month: next.month })) {
+      if (!v || v === "all" || (k === "view" && v === "timeline") || (k === "p" && Number(v) <= 1) || (k === "e" && !v) || (k === "month" && !v)) u.searchParams.delete(k);
       else u.searchParams.set(k, v);
     }
     if (push) history.pushState(next, "", u);
@@ -451,23 +453,11 @@
     );
   }
 
-  function renderCards(list) {
-    const root = $("#timeline");
+  /* Spotlight: only a handful of upcoming and just-released items */
+  function renderFeatured() {
+    const root = $("#featured");
     if (!root) return;
-    root.hidden = false;
-    const monthRoot = $("#month-view");
-    if (monthRoot) monthRoot.hidden = true;
-
-    if (!list.length) {
-      root.innerHTML = '<p class="empty">' + escapeHtml(t("noResults")) + "</p>";
-      return;
-    }
-    const months = S.months || [];
-    const st = readState();
-    const filteredOn = st.lab !== "all" || st.type !== "all" || st.status !== "all";
-    const feat = filteredOn ? { up: [], rel: [], ids: new Set() } : pickFeatured(list);
-    const rest = list.filter((e) => !feat.ids.has(e.id));
-    const { future, past } = groupMonthsCentered(rest, todayYMD());
+    const feat = pickFeatured(entries);
     let html = "";
     if (feat.up.length) {
       html += '<section class="spotlight" id="spotlight-upcoming"><h2 class="section-kicker">' + escapeHtml(t("featuredUpcoming")) + '</h2><div class="bento">' +
@@ -477,13 +467,92 @@
       html += '<section class="spotlight" id="spotlight-released"><h2 class="section-kicker">' + escapeHtml(t("featuredReleased")) + '</h2><div class="bento">' +
         feat.rel.map((e, i) => cardHtml(e, ["lg", "md", "half", "half"][i] || "sm")).join("") + "</div></section>";
     }
-    if (future.length || past.length) html += '<h2 class="section-kicker" id="full-cal">' + escapeHtml(t("allReleases")) + "</h2>";
-    html += future.map((g) => monthGroupHtml(g, months)).join("");
-    if (past.length) {
-      html += '<h2 class="section-kicker" id="earlier-cal">' + escapeHtml(t("earlierReleases")) + "</h2>";
-      html += past.map((g) => monthGroupHtml(g, months)).join("");
-    }
     root.innerHTML = html;
+  }
+
+  /* Explorer: tabs + pages instead of one long wall */
+  const PAGE_SIZE = 6;
+  function deriveTab(st) {
+    if (st.tab) return st.tab;
+    if (st.view === "month") return "calendar";
+    if (st.lab !== "all") return "lab";
+    if (st.type !== "all") return "type";
+    return "month";
+  }
+  const asc = (a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.name.localeCompare(b.name));
+  const desc = (a, b) => -asc(a, b);
+  function countBy(list, key) {
+    const m = new Map();
+    for (const e of list) m.set(e[key], (m.get(e[key]) || 0) + 1);
+    return [...m.entries()].sort((a, b) => b[1] - a[1]);
+  }
+  function subChipsHtml(kind, items, current) {
+    return '<div class="tab-scroller">' + items.map(([id, n]) =>
+      '<button type="button" class="tab" data-filter="' + kind + '" data-value="' + escapeAttr(id) + '" aria-pressed="' + (id === current) + '">' +
+      escapeHtml(kind === "lab" ? labName(id) : typeLabelOf(id)) + ' <span class="tab-n">' + n + "</span></button>").join("") + "</div>";
+  }
+  function renderExplorer() {
+    const st = readState();
+    const tab = deriveTab(st);
+    setPressed("[data-filter='tab']", tab);
+    const sub = $("#explore-sub");
+    const panel = $("#explore-panel");
+    const pager = $("#explore-pager");
+    const monthRoot = $("#month-view");
+    if (!panel) return;
+    const today = todayYMD();
+    const thisKey = today.slice(0, 7);
+    const base = entries.filter((e) => st.status === "all" || e.status === st.status);
+    let list = [];
+    if (sub) { sub.hidden = true; sub.innerHTML = ""; }
+    if (tab === "calendar") {
+      panel.hidden = true;
+      if (pager) pager.hidden = true;
+      const count = $("#count-line");
+      if (count) count.textContent = t("entriesCount", { n: base.length });
+      renderMonth(base.filter((e) => (st.lab === "all" || e.lab === st.lab) && (st.type === "all" || e.type === st.type)));
+      observeDepth();
+      return;
+    }
+    if (monthRoot) monthRoot.hidden = true;
+    panel.hidden = false;
+    if (tab === "upcoming") {
+      list = base.filter((e) => (!e.undated && e.date > today) || e.status === "upcoming" || e.status === "rumor")
+        .sort((a, b) => (a.undated ? 1 : 0) - (b.undated ? 1 : 0) || asc(a, b));
+    } else if (tab === "lab") {
+      const labs = countBy(base, "lab");
+      const cur = st.lab !== "all" ? st.lab : (labs[0] || [""])[0];
+      if (sub) { sub.hidden = false; sub.innerHTML = subChipsHtml("lab", labs, cur); }
+      list = base.filter((e) => e.lab === cur).sort(desc);
+    } else if (tab === "type") {
+      const types = countBy(base, "type");
+      const cur = st.type !== "all" ? st.type : (types[0] || [""])[0];
+      if (sub) { sub.hidden = false; sub.innerHTML = subChipsHtml("type", types, cur); }
+      list = base.filter((e) => e.type === cur).sort(desc);
+    } else if (tab === "earlier") {
+      list = base.filter((e) => !e.undated && e.date.slice(0, 7) < thisKey).sort(desc);
+    } else {
+      list = base.filter((e) => !e.undated && (e.date.slice(0, 7) === thisKey || (e.endDate && e.date <= today && e.endDate >= today))).sort(asc);
+    }
+    const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+    const page = Math.min(st.p, pages);
+    const slice = list.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+    const count = $("#count-line");
+    if (count) count.textContent = t("entriesCount", { n: list.length });
+    panel.innerHTML = slice.length
+      ? '<div class="stack">' + slice.map((e, i) => cardHtml(e, i === 0 ? "lg" : "sm")).join("") + "</div>"
+      : '<p class="empty">' + escapeHtml(t("noResults")) + "</p>";
+    if (pager) {
+      pager.hidden = pages <= 1;
+      const label = pager.querySelector(".pager-label");
+      if (label) label.textContent = t("pageOf", { n: page, m: pages });
+      const prev = pager.querySelector('[data-page="prev"]');
+      const next = pager.querySelector('[data-page="next"]');
+      if (prev) prev.disabled = page <= 1;
+      if (next) next.disabled = page >= pages;
+      pager.setAttribute("data-page-n", String(page));
+    }
+    observeDepth();
   }
 
   function cardHtml(e, size) {
@@ -724,13 +793,9 @@
     setPressed("[data-filter='type']", st.type);
     setPressed("[data-filter='status']", st.status);
     setPressed("[data-filter='view']", st.view);
-    const list = filtered();
-    const count = $("#count-line");
-    if (count) count.textContent = t("entriesCount", { n: list.length });
     renderStats();
     renderHeroLive();
-    if (st.view === "month") renderMonth(list);
-    else renderCards(list);
+    renderExplorer();
     if (st.e) {
       if (!dialog?.classList.contains("is-open") || $("#dialog-title")?.textContent !== (entries.find((x) => x.id === st.e) || {}).name) {
         openModal(st.e, { push: false });
@@ -765,8 +830,21 @@
       if (filter) {
         const key = filter.getAttribute("data-filter");
         const value = filter.getAttribute("data-value");
-        writeState({ [key]: value }, { push: true });
+        const patch = { [key]: value, p: 1 };
+        if (key === "tab") { patch.lab = "all"; patch.type = "all"; patch.view = value === "calendar" ? "month" : "timeline"; }
+        if (key === "lab" || key === "type") patch.tab = key;
+        writeState(patch, { push: true });
         render();
+        return;
+      }
+      const pageBtn = ev.target.closest("[data-page]");
+      if (pageBtn && !pageBtn.disabled) {
+        const cur = readState().p;
+        const pager = $("#explore-pager");
+        const shown = Number(pager?.getAttribute("data-page-n") || cur);
+        writeState({ p: pageBtn.getAttribute("data-page") === "next" ? shown + 1 : Math.max(1, shown - 1) }, { push: true });
+        render();
+        $("#explore")?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
         return;
       }
       const dayItem = ev.target.closest(".day-item");
@@ -797,6 +875,61 @@
     $("#dialog-close")?.addEventListener("click", () => closeModal());
 
     window.addEventListener("popstate", () => render());
+  }
+
+  /* Depth: scroll reveals (depth-of-field blur to sharp), parallax layers, hero tilt */
+  let revealObs = null;
+  function observeDepth() {
+    if (!revealObs) return;
+    $$(".tile:not(.in), .stat:not(.in), .section-kicker:not(.in), .day-tile:not(.in)").forEach((el) => revealObs.observe(el));
+    $$("#spotlight-upcoming .tile, #spotlight-released .tile, .stack .tile").forEach((el, i) => {
+      if (el.hasAttribute("data-depth")) return;
+      const idx = Array.prototype.indexOf.call(el.parentNode.children, el);
+      el.setAttribute("data-depth", idx === 0 ? "0" : String([0.05, 0.11, 0.08, 0.14, 0.06][idx % 5]));
+    });
+    queueParallax();
+  }
+  let ticking = false;
+  function queueParallax() {
+    if (ticking || reduceMotion) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      ticking = false;
+      const vh = innerHeight;
+      const mast = $(".mast");
+      if (mast) {
+        const h = mast.offsetHeight || 1;
+        mast.style.setProperty("--hp", Math.min(1, Math.max(0, scrollY / h)).toFixed(3));
+      }
+      $$("[data-depth]").forEach((el) => {
+        const d = Number(el.getAttribute("data-depth")) || 0;
+        if (!d) return;
+        const r = el.getBoundingClientRect();
+        if (r.bottom < -200 || r.top > vh + 200) return;
+        const off = (r.top + r.height / 2 - vh / 2) * -d;
+        el.style.setProperty("--py", Math.max(-70, Math.min(70, off)).toFixed(1) + "px");
+      });
+    });
+  }
+  function initDepth() {
+    if (reduceMotion || !("IntersectionObserver" in window)) return;
+    document.documentElement.classList.add("depth-on");
+    revealObs = new IntersectionObserver((list) => {
+      list.forEach((en) => {
+        if (en.isIntersecting) { en.target.classList.add("in"); revealObs.unobserve(en.target); }
+      });
+    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.08 });
+    addEventListener("scroll", queueParallax, { passive: true });
+    addEventListener("resize", queueParallax);
+    const hero = $(".hero-visual");
+    if (hero && matchMedia("(pointer: fine)").matches) {
+      hero.addEventListener("pointermove", (ev) => {
+        const r = hero.getBoundingClientRect();
+        hero.style.setProperty("--mx", ((ev.clientX - r.left) / r.width - 0.5).toFixed(3));
+        hero.style.setProperty("--my", ((ev.clientY - r.top) / r.height - 0.5).toFixed(3));
+      });
+      hero.addEventListener("pointerleave", () => { hero.style.setProperty("--mx", "0"); hero.style.setProperty("--my", "0"); });
+    }
   }
 
   /* visually-hidden helper if CSS missed it */
@@ -909,11 +1042,11 @@
     initEvents();
     initSubscribePicker();
     const st = readState();
-    if (st.e || st.lab !== "all" || st.type !== "all" || st.status !== "all" || st.view === "month") {
+    initDepth();
+    if (st.e || st.lab !== "all" || st.type !== "all" || st.status !== "all" || st.view === "month" || st.tab || st.p > 1) {
       render();
     } else {
-      const count = $("#count-line");
-      if (count) count.textContent = t("entriesCount", { n: filtered().length });
+      observeDepth();
     }
     if (st.e) openModal(st.e, { push: false });
     hydrateFromApi().then(function (ok) {
@@ -921,6 +1054,7 @@
       tickUpdated();
       renderSky();
       initSubscribePicker();
+      renderFeatured();
       render();
     });
   }

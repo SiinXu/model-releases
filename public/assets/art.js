@@ -213,10 +213,10 @@
       if (days < -182 || days > 182) return null;
       var a = (days / 365) * Math.PI * 2 - Math.PI / 2;
       var band;
-      if (isEventish(e)) band = 104;
+      if (isEventish(e)) band = 118;
       else {
         var li = labs.indexOf(e.lab);
-        band = 140 + (labs.length > 1 ? (li / (labs.length - 1)) : 0.5) * 118;
+        band = 150 + (labs.length > 1 ? (li / (labs.length - 1)) : 0.5) * 108;
       }
       var j = ((hashId(e.id) % 1000) / 1000 - 0.5) * 10;
       return { x: c + Math.cos(a) * (band + j), y: c + Math.sin(a) * (band + j), a: a };
@@ -246,7 +246,7 @@
     s += '<g class="sky-dust">' + dust + "</g>";
     // orbit rings (illustration strokes, low contrast)
     var rings = "";
-    [104, 140, 199, 258].forEach(function (rr, i) {
+    [118, 150, 204, 258].forEach(function (rr, i) {
       rings += '<circle cx="' + c + '" cy="' + c + '" r="' + rr + '" fill="none" stroke="#f3e6cc" stroke-opacity="' + (i === 0 ? 0.16 : 0.08) + '" stroke-width="1"' + (i === 0 ? ' stroke-dasharray="2 6"' : "") + "/>";
     });
     s += rings;

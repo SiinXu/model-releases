@@ -132,7 +132,11 @@
     "linkApiPrice": "API 价格追踪",
     "copyIcs": "复制日历链接",
     "copyRss": "复制 RSS 链接",
-    "subscribeWebcal": "在日历中打开"
+    "subscribeWebcal": "在日历中打开",
+    "tabThisMonth": "本月",
+    "pagePrev": "上一页",
+    "pageNext": "下一页",
+    "pageOf": "第 {n} / {m} 页"
   },
   "zh-Hant": {
     "siteTitle": "模型發布日曆",
@@ -267,7 +271,11 @@
     "linkApiPrice": "API 價格追蹤",
     "copyIcs": "複製日曆連結",
     "copyRss": "複製 RSS 連結",
-    "subscribeWebcal": "在日曆中打開"
+    "subscribeWebcal": "在日曆中打開",
+    "tabThisMonth": "本月",
+    "pagePrev": "上一頁",
+    "pageNext": "下一頁",
+    "pageOf": "第 {n} / {m} 頁"
   },
   "en": {
     "siteTitle": "Model Release Calendar",
@@ -402,7 +410,11 @@
     "linkApiPrice": "API price tracker",
     "copyIcs": "Copy calendar URL",
     "copyRss": "Copy RSS URL",
-    "subscribeWebcal": "Open in calendar"
+    "subscribeWebcal": "Open in calendar",
+    "tabThisMonth": "This month",
+    "pagePrev": "Previous page",
+    "pageNext": "Next page",
+    "pageOf": "Page {n} of {m}"
   },
   "ja": {
     "siteTitle": "モデル公開カレンダー",
@@ -537,7 +549,11 @@
     "linkApiPrice": "API 価格トラッカー",
     "copyIcs": "カレンダーURLをコピー",
     "copyRss": "RSS URL をコピー",
-    "subscribeWebcal": "カレンダーで開く"
+    "subscribeWebcal": "カレンダーで開く",
+    "tabThisMonth": "今月",
+    "pagePrev": "前のページ",
+    "pageNext": "次のページ",
+    "pageOf": "{m} ページ中 {n} ページ目"
   },
   "ko": {
     "siteTitle": "모델 출시 캘린더",
@@ -672,7 +688,11 @@
     "linkApiPrice": "API 가격 트래커",
     "copyIcs": "캘린더 URL 복사",
     "copyRss": "RSS URL 복사",
-    "subscribeWebcal": "캘린더에서 열기"
+    "subscribeWebcal": "캘린더에서 열기",
+    "tabThisMonth": "이번 달",
+    "pagePrev": "이전 페이지",
+    "pageNext": "다음 페이지",
+    "pageOf": "{m}페이지 중 {n}페이지"
   },
   "es": {
     "siteTitle": "Calendario de lanzamientos de modelos",
@@ -807,7 +827,11 @@
     "linkApiPrice": "Precios de API",
     "copyIcs": "Copiar URL del calendario",
     "copyRss": "Copiar URL del RSS",
-    "subscribeWebcal": "Abrir en el calendario"
+    "subscribeWebcal": "Abrir en el calendario",
+    "tabThisMonth": "Este mes",
+    "pagePrev": "Página anterior",
+    "pageNext": "Página siguiente",
+    "pageOf": "Página {n} de {m}"
   },
   "fr": {
     "siteTitle": "Calendrier des sorties de modèles",
@@ -942,7 +966,11 @@
     "linkApiPrice": "Suivi des prix d’API",
     "copyIcs": "Copier l’URL du calendrier",
     "copyRss": "Copier l’URL RSS",
-    "subscribeWebcal": "Ouvrir dans le calendrier"
+    "subscribeWebcal": "Ouvrir dans le calendrier",
+    "tabThisMonth": "Ce mois-ci",
+    "pagePrev": "Page précédente",
+    "pageNext": "Page suivante",
+    "pageOf": "Page {n} sur {m}"
   },
   "de": {
     "siteTitle": "Modell-Veröffentlichungskalender",
@@ -1077,7 +1105,11 @@
     "linkApiPrice": "API-Preis-Tracker",
     "copyIcs": "Kalender-URL kopieren",
     "copyRss": "RSS-URL kopieren",
-    "subscribeWebcal": "Im Kalender öffnen"
+    "subscribeWebcal": "Im Kalender öffnen",
+    "tabThisMonth": "Dieser Monat",
+    "pagePrev": "Vorherige Seite",
+    "pageNext": "Nächste Seite",
+    "pageOf": "Seite {n} von {m}"
   },
   "pt": {
     "siteTitle": "Calendário de lançamentos de modelos",
@@ -1212,7 +1244,11 @@
     "linkApiPrice": "Preços de API",
     "copyIcs": "Copiar URL do calendário",
     "copyRss": "Copiar URL do RSS",
-    "subscribeWebcal": "Abrir no calendário"
+    "subscribeWebcal": "Abrir no calendário",
+    "tabThisMonth": "Este mês",
+    "pagePrev": "Página anterior",
+    "pageNext": "Próxima página",
+    "pageOf": "Página {n} de {m}"
   },
   "ru": {
     "siteTitle": "Календарь релизов моделей",
@@ -1347,6 +1383,10 @@
     "linkApiPrice": "Трекер цен API",
     "copyIcs": "Копировать URL календаря",
     "copyRss": "Копировать URL RSS",
-    "subscribeWebcal": "Открыть в календаре"
+    "subscribeWebcal": "Открыть в календаре",
+    "tabThisMonth": "Этот месяц",
+    "pagePrev": "Предыдущая страница",
+    "pageNext": "Следующая страница",
+    "pageOf": "Страница {n} из {m}"
   }
 }
