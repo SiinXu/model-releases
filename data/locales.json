@@ -148,7 +148,12 @@
     "reviewBlurb": "根据已收录且标有日期的条目汇总 {year} 年的记录，只统计有来源的内容，不做额外推断。",
     "reviewByType": "按类型",
     "reviewByLab": "按实验室",
-    "reviewEntries": "条目列表"
+    "reviewEntries": "条目列表",
+    "navEmbed": "嵌入组件",
+    "embedTitle": "嵌入下一项",
+    "embedBlurb": "把当前日历中的下一项放到你自己的页面里。组件优先显示有日期的即将发布模型；若没有，则显示正在进行的活动、下一场大会，或最新发布。",
+    "embedSnippet": "复制代码",
+    "embedPreview": "预览"
   },
   "zh-Hant": {
     "siteTitle": "模型發布日曆",
@@ -299,7 +304,12 @@
     "reviewBlurb": "根據已收錄且標有日期的條目匯總 {year} 年的紀錄，只統計有來源的內容，不做額外推斷。",
     "reviewByType": "依類型",
     "reviewByLab": "依實驗室",
-    "reviewEntries": "條目列表"
+    "reviewEntries": "條目列表",
+    "navEmbed": "嵌入元件",
+    "embedTitle": "嵌入下一項",
+    "embedBlurb": "把目前日曆中的下一項放到你自己的頁面裡。元件優先顯示有日期的即將發布模型；若沒有，則顯示正在進行的活動、下一場大會，或最新發布。",
+    "embedSnippet": "複製程式碼",
+    "embedPreview": "預覽"
   },
   "en": {
     "siteTitle": "Model Release Calendar",
@@ -450,7 +460,12 @@
     "reviewBlurb": "A tally of dated, sourced entries on file for {year}. This page counts what the calendar already records; it does not infer anything further.",
     "reviewByType": "By type",
     "reviewByLab": "By lab",
-    "reviewEntries": "Entries"
+    "reviewEntries": "Entries",
+    "navEmbed": "Embed",
+    "embedTitle": "Embed the next item",
+    "embedBlurb": "Place the calendar’s current next item on your own page. The widget prefers a dated upcoming model; if none is on file it falls back to something happening now, the next conference, or the latest release.",
+    "embedSnippet": "Copy snippet",
+    "embedPreview": "Preview"
   },
   "ja": {
     "siteTitle": "モデル公開カレンダー",
@@ -601,7 +616,12 @@
     "reviewBlurb": "{year} 年に日付と出典が付いている収録項目の集計です。カレンダー既載の記録だけを数え、それ以上の推測はしません。",
     "reviewByType": "種類別",
     "reviewByLab": "研究所別",
-    "reviewEntries": "項目一覧"
+    "reviewEntries": "項目一覧",
+    "navEmbed": "埋め込み",
+    "embedTitle": "次の項目を埋め込む",
+    "embedBlurb": "カレンダー上の「次の項目」を自分のページに置けます。日付のある公開予定モデルを優先し、なければ開催中の予定、次のカンファレンス、または最新の発表を出します。",
+    "embedSnippet": "スニペットをコピー",
+    "embedPreview": "プレビュー"
   },
   "ko": {
     "siteTitle": "모델 출시 캘린더",
@@ -752,7 +772,12 @@
     "reviewBlurb": "날짜와 출처가 있는 {year}년 수록 항목의 집계입니다. 캘린더에 이미 있는 기록만 세며, 그 이상의 추측은 하지 않습니다.",
     "reviewByType": "유형별",
     "reviewByLab": "연구소별",
-    "reviewEntries": "항목 목록"
+    "reviewEntries": "항목 목록",
+    "navEmbed": "임베드",
+    "embedTitle": "다음 항목 임베드",
+    "embedBlurb": "캘린더의 다음 항목을 자신의 페이지에 넣을 수 있습니다. 날짜가 있는 예정 모델을 우선하고, 없으면 진행 중인 일정, 다음 컨퍼런스, 또는 최신 공개로 바꿉니다.",
+    "embedSnippet": "코드 복사",
+    "embedPreview": "미리보기"
   },
   "es": {
     "siteTitle": "Calendario de lanzamientos de modelos",
@@ -903,7 +928,12 @@
     "reviewBlurb": "Un recuento de las fichas fechadas y con fuente registradas para {year}. Esta página cuenta lo que ya está en el calendario; no infiere nada más.",
     "reviewByType": "Por tipo",
     "reviewByLab": "Por laboratorio",
-    "reviewEntries": "Fichas"
+    "reviewEntries": "Fichas",
+    "navEmbed": "Insertar",
+    "embedTitle": "Insertar el próximo elemento",
+    "embedBlurb": "Coloque en su propia página el próximo elemento del calendario. El widget prioriza un modelo próximo con fecha; si no hay, muestra lo que está en curso, la próxima conferencia o el último lanzamiento.",
+    "embedSnippet": "Copiar el código",
+    "embedPreview": "Vista previa"
   },
   "fr": {
     "siteTitle": "Calendrier des sorties de modèles",
@@ -1054,7 +1084,12 @@
     "reviewBlurb": "Un décompte des fiches datées et sourcées déjà enregistrées pour {year}. Cette page compte ce qui figure dans le calendrier ; elle n’en déduit rien de plus.",
     "reviewByType": "Par type",
     "reviewByLab": "Par laboratoire",
-    "reviewEntries": "Fiches"
+    "reviewEntries": "Fiches",
+    "navEmbed": "Intégration",
+    "embedTitle": "Intégrer le prochain élément",
+    "embedBlurb": "Placez le prochain élément du calendrier sur votre propre page. Le widget privilégie un modèle à venir daté ; à défaut, il affiche ce qui est en cours, la prochaine conférence ou la dernière sortie.",
+    "embedSnippet": "Copier le code",
+    "embedPreview": "Aperçu"
   },
   "de": {
     "siteTitle": "Modell-Veröffentlichungskalender",
@@ -1205,7 +1240,12 @@
     "reviewBlurb": "Eine Zählung der datierten, belegten Einträge für {year}. Diese Seite zählt, was der Kalender bereits erfasst; sie ergänzt keine Deutungen.",
     "reviewByType": "Nach Typ",
     "reviewByLab": "Nach Labor",
-    "reviewEntries": "Einträge"
+    "reviewEntries": "Einträge",
+    "navEmbed": "Einbetten",
+    "embedTitle": "Den nächsten Eintrag einbetten",
+    "embedBlurb": "Setzen Sie den nächsten Kalendereintrag auf Ihre eigene Seite. Das Widget bevorzugt ein datiertes kommendes Modell; sonst zeigt es ein laufendes Ereignis, die nächste Konferenz oder die neueste Veröffentlichung.",
+    "embedSnippet": "Snippet kopieren",
+    "embedPreview": "Vorschau"
   },
   "pt": {
     "siteTitle": "Calendário de lançamentos de modelos",
@@ -1356,7 +1396,12 @@
     "reviewBlurb": "Uma contagem das entradas datadas e com fonte já registadas para {year}. Esta página conta o que o calendário já tem; não infere mais nada.",
     "reviewByType": "Por tipo",
     "reviewByLab": "Por laboratório",
-    "reviewEntries": "Entradas"
+    "reviewEntries": "Entradas",
+    "navEmbed": "Incorporar",
+    "embedTitle": "Incorporar o próximo item",
+    "embedBlurb": "Coloque o próximo item do calendário na sua própria página. O widget prefere um modelo previsto com data; se não houver, mostra o que está a decorrer, a próxima conferência ou o lançamento mais recente.",
+    "embedSnippet": "Copiar o código",
+    "embedPreview": "Pré-visualização"
   },
   "ru": {
     "siteTitle": "Календарь релизов моделей",
@@ -1507,6 +1552,11 @@
     "reviewBlurb": "Подсчёт датированных записей с источником за {year} год. Страница считает только то, что уже есть в календаре, без дополнительных выводов.",
     "reviewByType": "По типу",
     "reviewByLab": "По лаборатории",
-    "reviewEntries": "Записи"
+    "reviewEntries": "Записи",
+    "navEmbed": "Встройка",
+    "embedTitle": "Встроить следующий пункт",
+    "embedBlurb": "Разместите следующий пункт календаря на своей странице. Виджет предпочитает датированную ожидаемую модель; если её нет, показывает текущее событие, следующую конференцию или последний релиз.",
+    "embedSnippet": "Копировать фрагмент",
+    "embedPreview": "Предпросмотр"
   }
 }

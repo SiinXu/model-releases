@@ -372,6 +372,7 @@ function footer(lang) {
       <a href="/${lang}/compare/">${esc(t(lang, "navCompare"))}</a>
        · <a href="/${lang}/rumors/">${esc(t(lang, "navRumors"))}</a>
        · <a href="/${lang}/review/${esc(String(todayYMD()).slice(0, 4))}/">${esc(t(lang, "navReview", { year: String(todayYMD()).slice(0, 4) }))}</a>
+       · <a href="/${lang}/embed/">${esc(t(lang, "navEmbed"))}</a>
        · <a href="https://usage.incidental.site/">${esc(t(lang, "linkUsage"))}</a>
        · <a href="https://apiprice.incidental.site/">${esc(t(lang, "linkApiPrice"))}</a>
     </p>
@@ -598,6 +599,38 @@ ${footer(lang)}
     description: t(lang, "reviewBlurb", { year }),
     body,
     path: "/" + lang + "/review/" + year + "/",
+  });
+}
+
+
+function embedSnippet(lang) {
+  return `<iframe src="${SITE}/embed/next?lang=${esc(lang)}" title="${esc(t(lang, "embedTitle"))}" width="320" height="180" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="border:0;width:100%;max-width:320px;height:180px;"></iframe>`;
+}
+
+function embedPage(lang) {
+  const snippet = embedSnippet(lang);
+  const body = `${subpageChrome(lang, "embed/")}
+<main id="content" class="entry-page" data-page="embed">
+  <div class="wrap">
+    <h1>${esc(t(lang, "embedTitle"))}</h1>
+    <p class="lead">${esc(t(lang, "embedBlurb"))}</p>
+    <h2>${esc(t(lang, "embedPreview"))}</h2>
+    <div class="embed-preview">${snippet}</div>
+    <h2>${esc(t(lang, "embedSnippet"))}</h2>
+    <textarea id="embed-snippet" class="embed-snippet" readonly rows="6">${esc(snippet)}</textarea>
+    <p><button type="button" class="text-btn" id="embed-copy">${esc(t(lang, "embedSnippet"))}</button></p>
+  </div>
+</main>
+${footer(lang)}
+<script>window.__LANG__=${JSON.stringify(lang)};window.__STRINGS__=${JSON.stringify(locales[lang])};</script>
+<script src="../../assets/app.js" defer></script>`;
+  return shell({
+    lang,
+    depth: 2,
+    title: t(lang, "embedTitle") + " · " + t(lang, "siteTitle"),
+    description: t(lang, "embedBlurb"),
+    body,
+    path: "/" + lang + "/embed/",
   });
 }
 
@@ -840,6 +873,7 @@ for (const lang of LANGS) {
   write(path.join(publicDir, lang, "index.html"), indexPage(lang));
   write(path.join(publicDir, lang, "compare", "index.html"), comparePage(lang));
   write(path.join(publicDir, lang, "rumors", "index.html"), rumorsPage(lang));
+  write(path.join(publicDir, lang, "embed", "index.html"), embedPage(lang));
   const years = reviewYears();
   for (const year of years) {
     write(path.join(publicDir, lang, "review", year, "index.html"), reviewPage(lang, year));
@@ -913,6 +947,7 @@ for (const lang of LANGS) {
   sitemapUrls.push(SITE + "/" + lang + "/");
   sitemapUrls.push(SITE + "/" + lang + "/compare/");
   sitemapUrls.push(SITE + "/" + lang + "/rumors/");
+  sitemapUrls.push(SITE + "/" + lang + "/embed/");
   sitemapUrls.push(SITE + "/" + lang + "/review/");
   for (const year of reviewYears()) sitemapUrls.push(SITE + "/" + lang + "/review/" + year + "/");
   for (const e of entries) sitemapUrls.push(SITE + "/" + lang + "/e/" + e.id + ".html");

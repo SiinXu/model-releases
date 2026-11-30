@@ -4,6 +4,7 @@
   <url><loc>https://models.incidental.site/zh-Hans/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hans/compare/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hans/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/zh-Hans/embed/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hans/review/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hans/review/2026/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hans/review/2027/</loc></url>
@@ -74,6 +75,7 @@
   <url><loc>https://models.incidental.site/zh-Hant/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hant/compare/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hant/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/zh-Hant/embed/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hant/review/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hant/review/2026/</loc></url>
   <url><loc>https://models.incidental.site/zh-Hant/review/2027/</loc></url>
@@ -144,6 +146,7 @@
   <url><loc>https://models.incidental.site/en/</loc></url>
   <url><loc>https://models.incidental.site/en/compare/</loc></url>
   <url><loc>https://models.incidental.site/en/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/en/embed/</loc></url>
   <url><loc>https://models.incidental.site/en/review/</loc></url>
   <url><loc>https://models.incidental.site/en/review/2026/</loc></url>
   <url><loc>https://models.incidental.site/en/review/2027/</loc></url>
@@ -214,6 +217,7 @@
   <url><loc>https://models.incidental.site/ja/</loc></url>
   <url><loc>https://models.incidental.site/ja/compare/</loc></url>
   <url><loc>https://models.incidental.site/ja/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/ja/embed/</loc></url>
   <url><loc>https://models.incidental.site/ja/review/</loc></url>
   <url><loc>https://models.incidental.site/ja/review/2026/</loc></url>
   <url><loc>https://models.incidental.site/ja/review/2027/</loc></url>
@@ -284,6 +288,7 @@
   <url><loc>https://models.incidental.site/ko/</loc></url>
   <url><loc>https://models.incidental.site/ko/compare/</loc></url>
   <url><loc>https://models.incidental.site/ko/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/ko/embed/</loc></url>
   <url><loc>https://models.incidental.site/ko/review/</loc></url>
   <url><loc>https://models.incidental.site/ko/review/2026/</loc></url>
   <url><loc>https://models.incidental.site/ko/review/2027/</loc></url>
@@ -354,6 +359,7 @@
   <url><loc>https://models.incidental.site/es/</loc></url>
   <url><loc>https://models.incidental.site/es/compare/</loc></url>
   <url><loc>https://models.incidental.site/es/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/es/embed/</loc></url>
   <url><loc>https://models.incidental.site/es/review/</loc></url>
   <url><loc>https://models.incidental.site/es/review/2026/</loc></url>
   <url><loc>https://models.incidental.site/es/review/2027/</loc></url>
@@ -424,6 +430,7 @@
   <url><loc>https://models.incidental.site/fr/</loc></url>
   <url><loc>https://models.incidental.site/fr/compare/</loc></url>
   <url><loc>https://models.incidental.site/fr/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/fr/embed/</loc></url>
   <url><loc>https://models.incidental.site/fr/review/</loc></url>
   <url><loc>https://models.incidental.site/fr/review/2026/</loc></url>
   <url><loc>https://models.incidental.site/fr/review/2027/</loc></url>
@@ -494,6 +501,7 @@
   <url><loc>https://models.incidental.site/de/</loc></url>
   <url><loc>https://models.incidental.site/de/compare/</loc></url>
   <url><loc>https://models.incidental.site/de/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/de/embed/</loc></url>
   <url><loc>https://models.incidental.site/de/review/</loc></url>
   <url><loc>https://models.incidental.site/de/review/2026/</loc></url>
   <url><loc>https://models.incidental.site/de/review/2027/</loc></url>
@@ -564,6 +572,7 @@
   <url><loc>https://models.incidental.site/pt/</loc></url>
   <url><loc>https://models.incidental.site/pt/compare/</loc></url>
   <url><loc>https://models.incidental.site/pt/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/pt/embed/</loc></url>
   <url><loc>https://models.incidental.site/pt/review/</loc></url>
   <url><loc>https://models.incidental.site/pt/review/2026/</loc></url>
   <url><loc>https://models.incidental.site/pt/review/2027/</loc></url>
@@ -634,6 +643,7 @@
   <url><loc>https://models.incidental.site/ru/</loc></url>
   <url><loc>https://models.incidental.site/ru/compare/</loc></url>
   <url><loc>https://models.incidental.site/ru/rumors/</loc></url>
+  <url><loc>https://models.incidental.site/ru/embed/</loc></url>
   <url><loc>https://models.incidental.site/ru/review/</loc></url>
   <url><loc>https://models.incidental.site/ru/review/2026/</loc></url>
   <url><loc>https://models.incidental.site/ru/review/2027/</loc></url>

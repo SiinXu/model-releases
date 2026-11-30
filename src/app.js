@@ -866,6 +866,23 @@
       return false;
     });
   }
+
+  function initEmbedCopy() {
+    const btn = document.getElementById("embed-copy");
+    const area = document.getElementById("embed-snippet");
+    if (!btn || !area || btn.dataset.bound) return;
+    btn.dataset.bound = "1";
+    btn.addEventListener("click", async (ev) => {
+      ev.preventDefault();
+      try {
+        await navigator.clipboard.writeText(area.value);
+        btn.textContent = t("copied");
+      } catch (_) {
+        area.select();
+      }
+    });
+  }
+
   function initReview() {
     const root = document.getElementById("review-root");
     const main = document.querySelector('[data-page="review"]');
@@ -1122,6 +1139,7 @@
     initSubscribePicker();
     initCompare();
     initReview();
+    initEmbedCopy();
     const isCalendar = !!document.getElementById("timeline");
     const st = readState();
     if (isCalendar) {
@@ -1140,6 +1158,7 @@
       if (isCalendar) render();
       initCompare();
     initReview();
+    initEmbedCopy();
     });
   }
 

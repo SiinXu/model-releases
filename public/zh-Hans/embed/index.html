@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>嵌入下一项 · 模型发布日历</title>
+<meta name="description" content="把当前日历中的下一项放到你自己的页面里。组件优先显示有日期的即将发布模型；若没有，则显示正在进行的活动、下一场大会，或最新发布。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="canonical" href="https://models.incidental.site/zh-Hans/embed/">
+<link rel="alternate" hreflang="zh-Hans" href="https://models.incidental.site/zh-Hans/embed/">
+<link rel="alternate" hreflang="zh-Hant" href="https://models.incidental.site/zh-Hant/embed/">
+<link rel="alternate" hreflang="en" href="https://models.incidental.site/en/embed/">
+<link rel="alternate" hreflang="ja" href="https://models.incidental.site/ja/embed/">
+<link rel="alternate" hreflang="ko" href="https://models.incidental.site/ko/embed/">
+<link rel="alternate" hreflang="es" href="https://models.incidental.site/es/embed/">
+<link rel="alternate" hreflang="fr" href="https://models.incidental.site/fr/embed/">
+<link rel="alternate" hreflang="de" href="https://models.incidental.site/de/embed/">
+<link rel="alternate" hreflang="pt" href="https://models.incidental.site/pt/embed/">
+<link rel="alternate" hreflang="ru" href="https://models.incidental.site/ru/embed/">
+<link rel="alternate" hreflang="x-default" href="https://models.incidental.site/en/embed/">
+<link rel="alternate" type="text/calendar" href="https://models.incidental.site/calendar.ics" title="ICS">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Model Release Calendar">
+<meta property="og:url" content="https://models.incidental.site/zh-Hans/embed/">
+<meta property="og:title" content="嵌入下一项 · 模型发布日历">
+<meta property="og:description" content="把当前日历中的下一项放到你自己的页面里。组件优先显示有日期的即将发布模型；若没有，则显示正在进行的活动、下一场大会，或最新发布。">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="嵌入下一项 · 模型发布日历">
+<meta name="twitter:description" content="把当前日历中的下一项放到你自己的页面里。组件优先显示有日期的即将发布模型；若没有，则显示正在进行的活动、下一场大会，或最新发布。">
+
+</head>
+<body>
+<a class="skip" href="#content">跳到内容</a>
+<header class="mast"><div class="wrap topbar">
+  <a class="back-link" href="/zh-Hans/">返回日历</a>
+  <div class="tool-row">
+  <div class="lang-wrap" data-open="false">
+  <button type="button" class="tool-btn" id="lang-btn" aria-expanded="false" aria-haspopup="true">语言: 简体中文</button>
+  <div class="lang-menu" role="menu"><a href="../../zh-Hans/embed/" aria-current="true" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../../zh-Hant/embed/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../../en/embed/" lang="en" hreflang="en">English</a><a href="../../ja/embed/" lang="ja" hreflang="ja">日本語</a><a href="../../ko/embed/" lang="ko" hreflang="ko">한국어</a><a href="../../es/embed/" lang="es" hreflang="es">Español</a><a href="../../fr/embed/" lang="fr" hreflang="fr">Français</a><a href="../../de/embed/" lang="de" hreflang="de">Deutsch</a><a href="../../pt/embed/" lang="pt" hreflang="pt">Português</a><a href="../../ru/embed/" lang="ru" hreflang="ru">Русский</a></div>
+</div>
+  <button type="button" class="tool-btn" id="theme-btn">深色</button>
+</div>
+</div></header>
+<main id="content" class="entry-page" data-page="embed">
+  <div class="wrap">
+    <h1>嵌入下一项</h1>
+    <p class="lead">把当前日历中的下一项放到你自己的页面里。组件优先显示有日期的即将发布模型；若没有，则显示正在进行的活动、下一场大会，或最新发布。</p>
+    <h2>预览</h2>
+    <div class="embed-preview"><iframe src="https://models.incidental.site/embed/next?lang=zh-Hans" title="嵌入下一项" width="320" height="180" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="border:0;width:100%;max-width:320px;height:180px;"></iframe></div>
+    <h2>复制代码</h2>
+    <textarea id="embed-snippet" class="embed-snippet" readonly rows="6">&lt;iframe src=&quot;https://models.incidental.site/embed/next?lang=zh-Hans&quot; title=&quot;嵌入下一项&quot; width=&quot;320&quot; height=&quot;180&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer-when-downgrade&quot; style=&quot;border:0;width:100%;max-width:320px;height:180px;&quot;&gt;&lt;/iframe&gt;</textarea>
+    <p><button type="button" class="text-btn" id="embed-copy">复制代码</button></p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>这是一份由 Incidental AI 维护的非官方模型发布日历，记录已确认的发布、已公布的日程，以及有出处的传闻。</p>
+    <p>本站与所列实验室均无隶属关系，不接受付款，不含联盟链接。每条记录都附有原始来源，绝不以聚合页代替原文。</p>
+    <p>GitHub Actions 每小时运行一次（纯 Node，不调用 AI 接口），将官方 RSS 与精选种子数据合并，并提交 data/releases.json 到 main。Worker 读取该公开快照，必要时回退到 Cloudflare D1 和边缘缓存，再不行则使用随站打包的种子数据。</p>
+    <p>主要来源包括各实验室官方博客与新闻稿、Hugging Face、GitHub Releases，以及独立评测（LMArena、Artificial Analysis）。</p>
+    <p class="site-nav">
+      <a href="/zh-Hans/compare/">模型对比</a>
+       · <a href="/zh-Hans/rumors/">传闻追踪</a>
+       · <a href="/zh-Hans/review/2026/">2026 年回顾</a>
+       · <a href="/zh-Hans/embed/">嵌入组件</a>
+       · <a href="https://usage.incidental.site/">用量追踪</a>
+       · <a href="https://apiprice.incidental.site/">API 价格追踪</a>
+    </p>
+    <p>Incidental AI · XU SIYIN</p>
+  </div>
+</footer>
+<script>window.__LANG__="zh-Hans";window.__STRINGS__={"siteTitle":"模型发布日历","siteTagline":"追踪各大实验室的模型发布与开发者大会","byline":"Incidental AI","owner":"XU SIYIN","subscribeIcs":"订阅日历","subscribeRss":"RSS","subscribeJson":"JSON","labFeed":"按实验室订阅","filterLab":"实验室","filterType":"类型","filterStatus":"状态","all":"全部","typeModel":"模型","typeEvent":"活动","typeBenchmark":"榜单","typePrice":"价格","typeWeights":"开源权重","typeDeprecation":"下线","typeKeynote":"主题演讲","typePaper":"论文","statusReleased":"已发布","statusUpcoming":"即将发布","statusRumor":"传闻","viewTimeline":"时间线","viewMonth":"月历","reviewPending":"评测待更新","reviews":"评测与基准","source":"来源","openFullPage":"完整页面","close":"关闭","themeLight":"浅色","themeDark":"深色","language":"语言","updatedOn":"数据更新于","today":"今天","footerAbout":"这是一份由 Incidental AI 维护的非官方模型发布日历，记录已确认的发布、已公布的日程，以及有出处的传闻。","footerDisclaimer":"本站与所列实验室均无隶属关系，不接受付款，不含联盟链接。每条记录都附有原始来源，绝不以聚合页代替原文。","footerUpdate":"GitHub Actions 每小时运行一次（纯 Node，不调用 AI 接口），将官方 RSS 与精选种子数据合并，并提交 data/releases.json 到 main。Worker 读取该公开快照，必要时回退到 Cloudflare D1 和边缘缓存，再不行则使用随站打包的种子数据。","footerSources":"主要来源包括各实验室官方博客与新闻稿、Hugging Face、GitHub Releases，以及独立评测（LMArena、Artificial Analysis）。","noResults":"没有符合筛选条件的条目。","copyLink":"复制链接","copied":"已复制","skipToContent":"跳到内容","calendarHeading":"发布时间线","rumorNote":"此条为未经官方确认的传闻，请以原始报道为准。","upcomingNote":"此条为已公布但尚未发生的日程，日期以主办方页面为准。","backToCalendar":"返回日历","metaDescription":"追踪 OpenAI、Anthropic、Google DeepMind、Meta、xAI、Mistral、DeepSeek、Qwen、Moonshot、Zhipu、MiniMax 等实验室的模型发布与开发者大会。可订阅 ICS、RSS 与 JSON。","icsName":"模型发布日历","feedTitle":"模型发布日历","notFound":"未找到该条目。","location":"地点","officialSource":"官方来源","allLabsFeed":"全部实验室","monthPrev":"上一月","monthNext":"下一月","filterAllTypes":"全部类型","filterAllStatuses":"全部状态","entriesCount":"{n} 条记录","weekdays":["一","二","三","四","五","六","日"],"months":["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],"labs":{"openai":"OpenAI","anthropic":"Anthropic","google":"Google DeepMind","meta":"Meta","xai":"xAI","mistral":"Mistral","deepseek":"DeepSeek","qwen":"Qwen（阿里）","moonshot":"Moonshot（月之暗面）","zhipu":"智谱","minimax":"MiniMax","aws":"AWS","neurips":"NeurIPS","nvidia":"NVIDIA","ces":"CES","mwc":"MWC","microsoft":"微软"},"updatedJustNow":"刚刚更新","updatedMinutesAgo":"{n} 分钟前更新","updatedHoursAgo":"{n} 小时前更新","updatedDaysAgo":"{n} 天前更新","featuredUpcoming":"即将到来","featuredReleased":"刚刚发布","allReleases":"完整日历","earlierReleases":"更早","statReleased":"{n} 项已发布","statUpcoming":"{n} 项即将到来","statLabs":"{n} 家实验室","noOfficialDate":"尚无官方发布日期","announcedOn":"于 {date} 宣布","updatedMinuteAgo":"{n} 分钟前更新","updatedHourAgo":"{n} 小时前更新","updatedDayAgo":"{n} 天前更新","nextUp":"即将到来","latestRelease":"最新发布","nextConference":"下一场大会","happeningToday":"就在今天","happeningNow":"正在进行","countdownDay":"{n} 天","countdownDays":"{n} 天","countdownHour":"{n} 小时","countdownHours":"{n} 小时","countdownMinute":"{n} 分钟","countdownMinutes":"{n} 分钟","linkUsage":"用量追踪","linkApiPrice":"API 价格追踪","copyIcs":"复制日历链接","copyRss":"复制 RSS 链接","subscribeWebcal":"在日历中打开","navCompare":"模型对比","compareTitle":"模型对比","compareBlurb":"下列字段均来自本日历已收录的记录。数值规格只在有引用来源时显示，不以推测补全。用量与 API 价格请查看链接中的追踪站。","compareSelect":"选择 2 到 4 个模型","compareShare":"复制对比链接","compareEmpty":"请至少选择两个模型再对比。","compareNoSpecs":"暂无带引用的数值规格。","navRumors":"传闻追踪","rumorsTitle":"传闻追踪","rumorsBlurb":"此处只列出仍未获官方确认、但已有公开出处的条目。一旦官方确认，该条会回到主日历中相应的已发布或即将发布状态。","rumorsEmpty":"目前没有仍待确认的传闻。","navReview":"{year} 年回顾","reviewBlurb":"根据已收录且标有日期的条目汇总 {year} 年的记录，只统计有来源的内容，不做额外推断。","reviewByType":"按类型","reviewByLab":"按实验室","reviewEntries":"条目列表","navEmbed":"嵌入组件","embedTitle":"嵌入下一项","embedBlurb":"把当前日历中的下一项放到你自己的页面里。组件优先显示有日期的即将发布模型；若没有，则显示正在进行的活动、下一场大会，或最新发布。","embedSnippet":"复制代码","embedPreview":"预览"};</script>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>

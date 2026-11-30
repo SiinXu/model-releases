@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intégrer le prochain élément · Calendrier des sorties de modèles</title>
+<meta name="description" content="Placez le prochain élément du calendrier sur votre propre page. Le widget privilégie un modèle à venir daté ; à défaut, il affiche ce qui est en cours, la prochaine conférence ou la dernière sortie.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="canonical" href="https://models.incidental.site/fr/embed/">
+<link rel="alternate" hreflang="zh-Hans" href="https://models.incidental.site/zh-Hans/embed/">
+<link rel="alternate" hreflang="zh-Hant" href="https://models.incidental.site/zh-Hant/embed/">
+<link rel="alternate" hreflang="en" href="https://models.incidental.site/en/embed/">
+<link rel="alternate" hreflang="ja" href="https://models.incidental.site/ja/embed/">
+<link rel="alternate" hreflang="ko" href="https://models.incidental.site/ko/embed/">
+<link rel="alternate" hreflang="es" href="https://models.incidental.site/es/embed/">
+<link rel="alternate" hreflang="fr" href="https://models.incidental.site/fr/embed/">
+<link rel="alternate" hreflang="de" href="https://models.incidental.site/de/embed/">
+<link rel="alternate" hreflang="pt" href="https://models.incidental.site/pt/embed/">
+<link rel="alternate" hreflang="ru" href="https://models.incidental.site/ru/embed/">
+<link rel="alternate" hreflang="x-default" href="https://models.incidental.site/en/embed/">
+<link rel="alternate" type="text/calendar" href="https://models.incidental.site/calendar.ics" title="ICS">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Model Release Calendar">
+<meta property="og:url" content="https://models.incidental.site/fr/embed/">
+<meta property="og:title" content="Intégrer le prochain élément · Calendrier des sorties de modèles">
+<meta property="og:description" content="Placez le prochain élément du calendrier sur votre propre page. Le widget privilégie un modèle à venir daté ; à défaut, il affiche ce qui est en cours, la prochaine conférence ou la dernière sortie.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Intégrer le prochain élément · Calendrier des sorties de modèles">
+<meta name="twitter:description" content="Placez le prochain élément du calendrier sur votre propre page. Le widget privilégie un modèle à venir daté ; à défaut, il affiche ce qui est en cours, la prochaine conférence ou la dernière sortie.">
+
+</head>
+<body>
+<a class="skip" href="#content">Aller au contenu</a>
+<header class="mast"><div class="wrap topbar">
+  <a class="back-link" href="/fr/">Retour au calendrier</a>
+  <div class="tool-row">
+  <div class="lang-wrap" data-open="false">
+  <button type="button" class="tool-btn" id="lang-btn" aria-expanded="false" aria-haspopup="true">Langue: Français</button>
+  <div class="lang-menu" role="menu"><a href="../../zh-Hans/embed/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../../zh-Hant/embed/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../../en/embed/" lang="en" hreflang="en">English</a><a href="../../ja/embed/" lang="ja" hreflang="ja">日本語</a><a href="../../ko/embed/" lang="ko" hreflang="ko">한국어</a><a href="../../es/embed/" lang="es" hreflang="es">Español</a><a href="../../fr/embed/" aria-current="true" lang="fr" hreflang="fr">Français</a><a href="../../de/embed/" lang="de" hreflang="de">Deutsch</a><a href="../../pt/embed/" lang="pt" hreflang="pt">Português</a><a href="../../ru/embed/" lang="ru" hreflang="ru">Русский</a></div>
+</div>
+  <button type="button" class="tool-btn" id="theme-btn">Sombre</button>
+</div>
+</div></header>
+<main id="content" class="entry-page" data-page="embed">
+  <div class="wrap">
+    <h1>Intégrer le prochain élément</h1>
+    <p class="lead">Placez le prochain élément du calendrier sur votre propre page. Le widget privilégie un modèle à venir daté ; à défaut, il affiche ce qui est en cours, la prochaine conférence ou la dernière sortie.</p>
+    <h2>Aperçu</h2>
+    <div class="embed-preview"><iframe src="https://models.incidental.site/embed/next?lang=fr" title="Intégrer le prochain élément" width="320" height="180" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="border:0;width:100%;max-width:320px;height:180px;"></iframe></div>
+    <h2>Copier le code</h2>
+    <textarea id="embed-snippet" class="embed-snippet" readonly rows="6">&lt;iframe src=&quot;https://models.incidental.site/embed/next?lang=fr&quot; title=&quot;Intégrer le prochain élément&quot; width=&quot;320&quot; height=&quot;180&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer-when-downgrade&quot; style=&quot;border:0;width:100%;max-width:320px;height:180px;&quot;&gt;&lt;/iframe&gt;</textarea>
+    <p><button type="button" class="text-btn" id="embed-copy">Copier le code</button></p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Un calendrier non officiel tenu par Incidental AI, qui recense les sorties confirmées, les dates annoncées et les rumeurs assorties d’une source publique.</p>
+    <p>Ce site n’est affilié à aucun des laboratoires cités. Il n’y a ni paiement ni lien d’affiliation. Chaque entrée renvoie à une source originale, et non seulement à un agrégateur.</p>
+    <p>Un workflow GitHub Actions tourne chaque heure (Node, sans API d’IA), fusionne les flux RSS officiels avec un fichier source et envoie data/releases.json sur main. Le Worker lit cette copie publique, puis se rabat au besoin sur Cloudflare D1, le cache de bordure, et la source incluse.</p>
+    <p>Les sources principales sont les blogs et communiqués officiels des laboratoires, Hugging Face, GitHub Releases, ainsi que des évaluations indépendantes comme LMArena et Artificial Analysis.</p>
+    <p class="site-nav">
+      <a href="/fr/compare/">Comparer les modèles</a>
+       · <a href="/fr/rumors/">Suivi des rumeurs</a>
+       · <a href="/fr/review/2026/">2026 en revue</a>
+       · <a href="/fr/embed/">Intégration</a>
+       · <a href="https://usage.incidental.site/">Suivi d’usage</a>
+       · <a href="https://apiprice.incidental.site/">Suivi des prix d’API</a>
+    </p>
+    <p>Incidental AI · XU SIYIN</p>
+  </div>
+</footer>
+<script>window.__LANG__="fr";window.__STRINGS__={"siteTitle":"Calendrier des sorties de modèles","siteTagline":"Un registre des sorties de modèles de pointe et des conférences développeurs","byline":"Incidental AI","owner":"XU SIYIN","subscribeIcs":"S’abonner au calendrier","subscribeRss":"RSS","subscribeJson":"JSON","labFeed":"Flux par laboratoire","filterLab":"Laboratoire","filterType":"Type","filterStatus":"Statut","all":"Tous","typeModel":"Modèle","typeEvent":"Événement","typeBenchmark":"Classement","typePrice":"Tarif","typeWeights":"Poids ouverts","typeDeprecation":"Retrait","typeKeynote":"Keynote","typePaper":"Article","statusReleased":"Publié","statusUpcoming":"À venir","statusRumor":"Non vérifié","viewTimeline":"Chronologie","viewMonth":"Mois","reviewPending":"Évaluation en attente","reviews":"Évaluations et repères","source":"Source","openFullPage":"Page complète","close":"Fermer","themeLight":"Clair","themeDark":"Sombre","language":"Langue","updatedOn":"Données mises à jour le","today":"Aujourd’hui","footerAbout":"Un calendrier non officiel tenu par Incidental AI, qui recense les sorties confirmées, les dates annoncées et les rumeurs assorties d’une source publique.","footerDisclaimer":"Ce site n’est affilié à aucun des laboratoires cités. Il n’y a ni paiement ni lien d’affiliation. Chaque entrée renvoie à une source originale, et non seulement à un agrégateur.","footerUpdate":"Un workflow GitHub Actions tourne chaque heure (Node, sans API d’IA), fusionne les flux RSS officiels avec un fichier source et envoie data/releases.json sur main. Le Worker lit cette copie publique, puis se rabat au besoin sur Cloudflare D1, le cache de bordure, et la source incluse.","footerSources":"Les sources principales sont les blogs et communiqués officiels des laboratoires, Hugging Face, GitHub Releases, ainsi que des évaluations indépendantes comme LMArena et Artificial Analysis.","noResults":"Aucune entrée ne correspond à ces filtres.","copyLink":"Copier le lien","copied":"Copié","skipToContent":"Aller au contenu","calendarHeading":"Chronologie des sorties","rumorNote":"Cet élément est un signalement non vérifié. Prenez l’article d’origine comme référence.","upcomingNote":"Cet élément a été annoncé, mais n’a pas encore eu lieu. Les dates suivent la page de l’organisateur.","backToCalendar":"Retour au calendrier","metaDescription":"Suivez les sorties de modèles et les conférences développeurs d’OpenAI, Anthropic, Google DeepMind, Meta, xAI, Mistral, DeepSeek, Qwen, Moonshot, Zhipu, MiniMax et d’autres. Abonnez-vous via ICS, RSS ou JSON.","icsName":"Calendrier des sorties de modèles","feedTitle":"Calendrier des sorties de modèles","notFound":"Cette entrée est introuvable.","location":"Lieu","officialSource":"Source officielle","allLabsFeed":"Tous les laboratoires","monthPrev":"Mois précédent","monthNext":"Mois suivant","filterAllTypes":"Tous les types","filterAllStatuses":"Tous les statuts","entriesCount":"{n} entrées","weekdays":["lun.","mar.","mer.","jeu.","ven.","sam.","dim."],"months":["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"],"labs":{"openai":"OpenAI","anthropic":"Anthropic","google":"Google DeepMind","meta":"Meta","xai":"xAI","mistral":"Mistral","deepseek":"DeepSeek","qwen":"Qwen","moonshot":"Moonshot","zhipu":"Zhipu","minimax":"MiniMax","aws":"AWS","neurips":"NeurIPS","nvidia":"NVIDIA","ces":"CES","mwc":"MWC","microsoft":"Microsoft"},"updatedJustNow":"Mis à jour à l’instant","updatedMinutesAgo":"Mis à jour il y a {n} minutes","updatedHoursAgo":"Mis à jour il y a {n} heures","updatedDaysAgo":"Mis à jour il y a {n} jours","featuredUpcoming":"À l’horizon","featuredReleased":"Tout juste sortis","allReleases":"Le calendrier complet","earlierReleases":"Plus tôt","statReleased":"{n} sorties","statUpcoming":"{n} à venir","statLabs":"{n} laboratoires","noOfficialDate":"Pas de date de sortie officielle","announcedOn":"Annoncé le {date}","updatedMinuteAgo":"Mis à jour il y a {n} minute","updatedHourAgo":"Mis à jour il y a {n} heure","updatedDayAgo":"Mis à jour il y a {n} jour","nextUp":"À venir","latestRelease":"Dernière sortie","nextConference":"Prochaine conférence","happeningToday":"Aujourd’hui","happeningNow":"En cours","countdownDay":"{n} jour","countdownDays":"{n} jours","countdownHour":"{n} heure","countdownHours":"{n} heures","countdownMinute":"{n} minute","countdownMinutes":"{n} minutes","linkUsage":"Suivi d’usage","linkApiPrice":"Suivi des prix d’API","copyIcs":"Copier l’URL du calendrier","copyRss":"Copier l’URL RSS","subscribeWebcal":"Ouvrir dans le calendrier","navCompare":"Comparer les modèles","compareTitle":"Comparer les modèles","compareBlurb":"Ces champs proviennent uniquement des fiches déjà présentes dans ce calendrier. Les spécifications chiffrées n’apparaissent que lorsqu’une source citée est enregistrée ; rien n’est déduit. Consultez les suiveurs liés pour l’usage et les prix d’API.","compareSelect":"Choisissez de deux à quatre modèles","compareShare":"Copier le lien de comparaison","compareEmpty":"Sélectionnez au moins deux modèles à comparer.","compareNoSpecs":"Aucune spécification chiffrée citée n’est enregistrée.","navRumors":"Suivi des rumeurs","rumorsTitle":"Suivi des rumeurs","rumorsBlurb":"Seuls les signalements non vérifiés qui ont encore une source publique figurent ici. Dès qu’une confirmation officielle est enregistrée, la fiche revient dans le calendrier principal comme sortie ou à venir.","rumorsEmpty":"Aucun signalement non vérifié n’est enregistré pour le moment.","navReview":"{year} en revue","reviewBlurb":"Un décompte des fiches datées et sourcées déjà enregistrées pour {year}. Cette page compte ce qui figure dans le calendrier ; elle n’en déduit rien de plus.","reviewByType":"Par type","reviewByLab":"Par laboratoire","reviewEntries":"Fiches","navEmbed":"Intégration","embedTitle":"Intégrer le prochain élément","embedBlurb":"Placez le prochain élément du calendrier sur votre propre page. Le widget privilégie un modèle à venir daté ; à défaut, il affiche ce qui est en cours, la prochaine conférence ou la dernière sortie.","embedSnippet":"Copier le code","embedPreview":"Aperçu"};</script>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>
