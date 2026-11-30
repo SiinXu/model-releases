@@ -1075,3 +1075,11 @@ body.is-locked { overflow: hidden; }
   }
   .tile:hover, .tile:focus-within { transform: none; }
 }
+
+/* Per-type hooks (calm typography only; redesign may replace) */
+.tile[data-type],
+.day-item[data-type] { }
+.day-item[data-type="deprecation"] { font-style: italic; }
+.day-item[data-type="keynote"] { letter-spacing: 0.01em; }
+.day-item[data-type="paper"] { font-weight: 500; }
+.day-item[data-type="benchmark"] { font-variant-numeric: tabular-nums; }

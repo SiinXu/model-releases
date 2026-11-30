@@ -7,7 +7,7 @@ X-WR-CALNAME:モデル公開カレンダー
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:nvidia-gtc-2027@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270319
 SUMMARY:NVIDIA GTC 2027 (nvidia)
@@ -20,7 +20,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mwc-2027@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270305
 SUMMARY:MWC Barcelona 2027 (mwc)
@@ -32,8 +32,37 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:anthropic-opus-4-5-retirement@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Claude Opus 4.5 API retirement (anthropic)
+DESCRIPTION:Anthropic は 2026 年 11 月 23 日、Claude Opus 4.5（claude
+ -opus-4-5-20251101 および claude-opus-4-5）が 2027 年 1 月 22 日
+ に Claude API から退役すると開発者に通知しました。推
+ 奨代替は claude-opus-5-5 です。\nSource: https://platform.claude.co
+ m/docs/en/about-claude/model-deprecations
+URL:https://models.incidental.site/ja/e/anthropic-opus-4-5-retirement.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt4o-41-shutdown@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:OpenAI GPT-4o and GPT-4.1 shutdown (openai)
+DESCRIPTION:OpenAI は 2027 年 1 月 14 日に GPT-4o（gpt-4o-2024-08-06
+ 、gpt-4o-2024-11-20）、GPT-4o mini、GPT-4.1、GPT-4.1 mini を停止
+ します。通知日は 2026 年 10 月 14 日。推奨代替は gpt-6-lu
+ na です。\nSource: https://developers.openai.com/api/docs/deprecations
+URL:https://models.incidental.site/ja/e/openai-gpt4o-41-shutdown.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ces-2027@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:CES 2027 (ces)
@@ -45,8 +74,39 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:openai-tts-shutdown@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:OpenAI TTS-1 and GPT-4o mini TTS shutdown (openai)
+DESCRIPTION:OpenAI は tts-1、tts-1-hd、gpt-4o-mini-tts（日付付き別
+ 名を含む）を 2027 年 1 月 6 日に停止すると記載してい
+ ます。通知日は 2026 年 10 月 1 日。推奨代替は gpt-realtime
+ -2.1-mini です。\nSource: https://developers.openai.com/api/docs/deprec
+ ations
+URL:https://models.incidental.site/ja/e/openai-tts-shutdown.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt5-o3-shutdown@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:OpenAI GPT-5 and o3 family shutdown (openai)
+DESCRIPTION:OpenAI の公式廃止ページによると、GPT-5 系（gpt-5
+ 、gpt-5-mini、gpt-5-nano、gpt-5-pro および日付付き別名）と o
+ 3 / o3-pro は 2026 年 12 月 11 日に停止します。通知日は 6 
+ 月 11 日。推奨代替は gpt-6.1-sol、gpt-6.1-terra、または gpt-6
+ -luna で、pro 推論は Responses API の案内に従います。\nSourc
+ e: https://developers.openai.com/api/docs/deprecations
+URL:https://models.incidental.site/ja/e/openai-gpt5-o3-shutdown.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:neurips-2026@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261213
 SUMMARY:NeurIPS 2026 (neurips)
@@ -59,8 +119,86 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:reinvent-2026-technical-keynote@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:re:Invent Technical Innovations Keynote (aws)
+DESCRIPTION:AWS 公式では、re:Invent 2026 Technical Innovations 基調
+ 講演は 12 月 3 日（木）午前 8:30–10:00（ラスベガス）。
+ Dr. Matt Wood と AWS インフラ幹部が、エージェント負荷向
+ けのシリコンからストレージまでの基盤を解説します
+ 。\nSource: https://aws.amazon.com/events/reinvent/sessions/keynotes/
+URL:https://models.incidental.site/ja/e/reinvent-2026-technical-keynote.htm
+ l
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent-2026-data-ai-keynote@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:re:Invent Data & AI Keynote (aws)
+DESCRIPTION:AWS 公式では、re:Invent 2026 Data & AI 基調講演は 12 
+ 月 2 日（水）午前 8:30–10:00（ラスベガス）、Dr. Swami Siv
+ asubramanian がエージェントの本番投入、データベースと
+ 分析、context と呼ばれる構成要素について話します。\nS
+ ource: https://aws.amazon.com/events/reinvent/sessions/keynotes/
+URL:https://models.incidental.site/ja/e/reinvent-2026-data-ai-keynote.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent-2026-partner-keynote@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:re:Invent Partner Keynote (aws)
+DESCRIPTION:AWS 公式では、re:Invent 2026 パートナー基調講演
+ は 12 月 2 日（水）午後 3:00–4:00（ラスベガス）。Dr. Rub
+ a Borno、Matt Garman、パートナー企業が、エージェント時
+ 代にパートナーがどこへ投資すべきかを話します。\nSou
+ rce: https://aws.amazon.com/events/reinvent/sessions/keynotes/
+URL:https://models.incidental.site/ja/e/reinvent-2026-partner-keynote.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-gpt-image-1-shutdown@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:OpenAI GPT Image 1 family shutdown (openai)
+DESCRIPTION:OpenAI の公式廃止ページによると、gpt-image-1-mini
+ 、gpt-image-1.5（gpt-image-1.5-2025-12-16 を含む）、chatgpt-image-l
+ atest は 2026 年 12 月 1 日に停止します。通知日は 2026 年 
+ 6 月 2 日。推奨代替は gpt-image-2.6-sunburst または gpt-image-2
+ .6-flare です。\nSource: https://developers.openai.com/api/docs/depreca
+ tions
+URL:https://models.incidental.site/ja/e/openai-gpt-image-1-shutdown.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent-2026-ceo-keynote@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:re:Invent CEO Keynote (aws)
+DESCRIPTION:AWS 公式スケジュールによると、re:Invent 2026 CEO 
+ 基調講演は 12 月 1 日（火）午前 8:30–10:45（ラスベガス
+ ）。登壇は AWS CEO の Matt Garman、Peter DeSantis、Barbara Karuth-
+ Zelle、Tony Xu、Sam Altman で、新発表とエージェント時代に
+ ついて語ります。\nSource: https://aws.amazon.com/events/reinvent/s
+ essions/keynotes/
+URL:https://models.incidental.site/ja/e/reinvent-2026-ceo-keynote.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aws-reinvent-2026@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261205
 SUMMARY:AWS re:Invent 2026 (aws)
@@ -72,8 +210,42 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:anthropic-sonnet-4-5-retirement@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Claude Sonnet 4.5 API retirement (anthropic)
+DESCRIPTION:Anthropic の公式廃止ドキュメントによると、Claud
+ e Sonnet 4.5（claude-sonnet-4-5-20250929 / claude-sonnet-4-5）は 2026 
+ 年 11 月 30 日に Claude API から退役します。開発者への通
+ 知は 2026 年 9 月 30 日。推奨代替は claude-sonnet-5-5 です。
+ \nSource: https://platform.claude.com/docs/en/about-claude/model-deprecati
+ ons
+URL:https://models.incidental.site/ja/e/anthropic-sonnet-4-5-retirement.htm
+ l
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reinvent-2026-developer-keynote@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:re:Invent Developer Keynote (aws)
+DESCRIPTION:AWS 公式スケジュールによると、re:Invent 2026 デ
+ ベロッパー基調講演は 11 月 30 日（月）午後 7:30–8:45（
+ ラスベガス）で、Eric Johnson、Marc Brooker、Martin Beeby、Neha 
+ Rungta がアイデアから公開アプリ、エージェント構築に
+ ついて話します。\nSource: https://aws.amazon.com/events/reinvent/s
+ essions/keynotes/
+URL:https://models.incidental.site/ja/e/reinvent-2026-developer-keynote.htm
+ l
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:glm-5-4@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:GLM-5.4 (zhipu)
@@ -87,8 +259,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hf-microsoft-aion-1-0@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Aion-1.0-Instruct-2.3B (open weights) (microsoft)
+DESCRIPTION:Microsoft は 2026 年 11 月 18 日、Hugging Face で公式
+ オープンウェイトのテキスト生成モデル Aion-1.0-Instruct-2
+ .3B を公開しました。\nSource: https://huggingface.co/microsoft/Aio
+ n-1.0-Instruct-2.3B
+URL:https://models.incidental.site/ja/e/hf-microsoft-aion-1-0.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gemini-4-neon@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Gemini 4 Neon (google)
@@ -102,8 +288,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:lmarena-gemini-4-neon-top3@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Gemini 4 Neon enters LMArena overall top 3 (google)
+DESCRIPTION:LMArena テキスト総合の 2026 年 11 月 18 日スナッ
+ プショットで、Gemini 4 Neon (High) が 2 位でトップ 3 に入
+ り、Carbon は 1 位のままです。同日、Claude Opus 5.5 (High) 
+ はトップ 3 を外れました。\nSource: https://huggingface.co/datas
+ ets/lmarena-ai/leaderboard-dataset
+URL:https://models.incidental.site/ja/e/lmarena-gemini-4-neon-top3.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:astra-law-6-2@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Astra for Law 6.2 (openai)
@@ -115,8 +316,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:anthropic-claude-black-hole-physics@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Claude solves two open problems in black hole physics (anthropic)
+DESCRIPTION:Anthropic は 2026 年 11 月 17 日、Claude がブラック
+ ホール物理学の未解決問題を 2 つ解いたとする研究記
+ 事を公開しました。量子重力理論の探求に関わる内容
+ です。\nSource: https://www.anthropic.com/research/claude-black-hole-ph
+ ysics
+URL:https://models.incidental.site/ja/e/anthropic-claude-black-hole-physics
+ .html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gpt-6-2-astra@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:GPT-6.2 Astra (openai)
@@ -130,7 +347,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gpt-6-2-sol@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:GPT-6.2 Sol (openai)
@@ -144,7 +361,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:qwen4-max@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Qwen4-Max (qwen)
@@ -159,7 +376,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gemini-4-hydrogen@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Gemini 4 Hydrogen (google)
@@ -174,7 +391,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gemini-4-carbon@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Gemini 4 Carbon (google)
@@ -189,7 +406,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:claude-fable-5-2@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Claude Fable 5.2 (anthropic)
@@ -203,7 +420,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:claude-mythos-5-2@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Claude Mythos 5.2 (anthropic)
@@ -218,7 +435,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gpt-6-cyber@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:GPT-6 Cyber (openai)
@@ -231,8 +448,50 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:anthropic-vault-particles@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Investigating vault particles with Claude (anthropic)
+DESCRIPTION:Anthropic は 2026 年 11 月 4 日、Claude と共に vault 
+ 粒子を調べた研究記事を公開し、各段階で Claude がどう
+ 助けたかを述べています。\nSource: https://www.anthropic.com/re
+ search/investigating-vault-particles-with-claude
+URL:https://models.incidental.site/ja/e/anthropic-vault-particles.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-minimax-h3-image@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:MiniMax-H3-Image (open weights) (minimax)
+DESCRIPTION:MiniMax は 2026 年 11 月 3 日、Hugging Face の MiniMaxAI 
+ 組織で公式オープンウェイトの text-to-image モデル MiniMax
+ -H3-Image を公開しました。\nSource: https://huggingface.co/MiniMax
+ AI/MiniMax-H3-Image
+URL:https://models.incidental.site/ja/e/hf-minimax-h3-image.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-kimi-k3-1-pro@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Kimi-K3.1-Pro (open weights) (moonshot)
+DESCRIPTION:Moonshot は 2026 年 11 月 2 日、Hugging Face の moonshota
+ i 組織で公式オープンウェイトの画像・テキストモデル
+  Kimi-K3.1-Pro を公開しました。\nSource: https://huggingface.co/mo
+ onshotai/Kimi-K3.1-Pro
+URL:https://models.incidental.site/ja/e/hf-kimi-k3-1-pro.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mistral-large-4@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Mistral Large 4 (mistral)
@@ -246,8 +505,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:lmarena-gemini-4-carbon-overall-1@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Gemini 4 Carbon reaches #1 on LMArena (google)
+DESCRIPTION:LMArena 公式テキスト総合リーダーボードの 2026 
+ 年 10 月 28 日スナップショットで、Gemini 4 Carbon (High) が 
+ Gemini 4 Argon (High) を抑えて 1 位になりました。11 月 22 日
+ の最新スナップショットでも 1 位です。\nSource: https://hu
+ ggingface.co/datasets/lmarena-ai/leaderboard-dataset
+URL:https://models.incidental.site/ja/e/lmarena-gemini-4-carbon-overall-1.h
+ tml
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gpt-6-1-terra@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:GPT-6.1 Terra (openai)
@@ -260,8 +535,36 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hf-deepseek-v4-1-flash-1017@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:DeepSeek-V4.1-Flash-1017 (open weights) (deepseek)
+DESCRIPTION:DeepSeek は 2026 年 10 月 17 日、Hugging Face の deepseek
+ -ai で公式オープンウェイトの画像・テキストチェック
+ ポイント DeepSeek-V4.1-Flash-1017 を公開しました。\nSource: ht
+ tps://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017
+URL:https://models.incidental.site/ja/e/hf-deepseek-v4-1-flash-1017.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-minimax-m3-1-flash@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:MiniMax-M3.1-Flash (open weights) (minimax)
+DESCRIPTION:MiniMax は 2026 年 10 月 17 日、Hugging Face の MiniMaxAI
+  で公式オープンウェイトの画像・テキストモデル MiniMa
+ x-M3.1-Flash を公開しました。\nSource: https://huggingface.co/Mini
+ MaxAI/MiniMax-M3.1-Flash
+URL:https://models.incidental.site/ja/e/hf-minimax-m3-1-flash.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:muse-spark-open@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:Muse Spark Open (meta)
@@ -275,8 +578,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hf-qwen-image-2-1-turbo@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Qwen-Image-2.1-Turbo (open weights) (qwen)
+DESCRIPTION:Alibaba の Qwen 組織は 2026 年 10 月 9 日、Hugging Face
+  で公式オープンウェイトの text-to-image モデル Qwen-Image-2
+ .1-Turbo を公開しました。\nSource: https://huggingface.co/Qwen/Qwe
+ n-Image-2.1-Turbo
+URL:https://models.incidental.site/ja/e/hf-qwen-image-2-1-turbo.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:claude-haiku-5-5@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:Claude Haiku 5.5 (anthropic)
@@ -290,7 +607,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mistral-large-4-preview@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:Mistral Large 4 Preview (mistral)
@@ -304,7 +621,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gemini-4-argon@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Gemini 4 Argon (google)
@@ -319,7 +636,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gpt-6-1-sol@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
 SUMMARY:GPT-6.1 Sol (openai)
@@ -332,7 +649,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:claude-sonnet-5-5@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
 SUMMARY:Claude Sonnet 5.5 (anthropic)
@@ -346,7 +663,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:claude-opus-5-5@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:Claude Opus 5.5 (anthropic)
@@ -360,7 +677,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gpt-6-luna@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:GPT-6 Luna (openai)
@@ -374,7 +691,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gpt-6-sol@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:GPT-6 Sol (openai)
@@ -388,7 +705,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grok-4-7@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:Grok 4.7 (xai)
@@ -402,7 +719,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:astra-for-law@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Astra for Law (openai)
@@ -414,8 +731,36 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hf-embeddinggemma-2@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:EmbeddingGemma 2 (open weights) (google)
+DESCRIPTION:Google は 2026 年 9 月 14 日、Hugging Face の google 組
+ 織で公式オープンウェイトの埋め込みモデル embeddinggemm
+ a-2 を公開しました。\nSource: https://huggingface.co/google/embedd
+ inggemma-2
+URL:https://models.incidental.site/ja/e/hf-embeddinggemma-2.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-qwen-image-2-1@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Qwen-Image-2.1 (open weights) (qwen)
+DESCRIPTION:Alibaba の Qwen 組織は 2026 年 9 月 14 日、Hugging Face
+  で公式オープンウェイトの text-to-image モデル Qwen-Image-2
+ .1 を公開しました。\nSource: https://huggingface.co/Qwen/Qwen-Imag
+ e-2.1
+URL:https://models.incidental.site/ja/e/hf-qwen-image-2-1.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:deepseek-v4-1-flash@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:DeepSeek-V4.1-Flash (deepseek)
@@ -429,7 +774,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gpt-6-astra@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:GPT-6 Astra (openai)
@@ -443,7 +788,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:claude-fable-5-1@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:Claude Fable 5.1 (anthropic)
@@ -457,7 +802,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:claude-mythos-5-1@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:Claude Mythos 5.1 (anthropic)
@@ -471,7 +816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kimi-k3@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:Kimi K3 (moonshot)
@@ -485,8 +830,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gpt-live@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260709
+SUMMARY:GPT-Live (openai)
+DESCRIPTION:OpenAI は 2026 年 7 月 8 日、自然な音声対話向け
+ の新世代モデル GPT-Live を発表し、ChatGPT Voice に採用し
+ ています。\nSource: https://openai.com/index/introducing-gpt-live
+URL:https://models.incidental.site/ja/e/gpt-live.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:minimax-m3@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:MiniMax M3 (minimax)

@@ -7,7 +7,7 @@ X-WR-CALNAME:Model Release Calendar — qwen
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:qwen4-max@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Qwen4-Max (qwen)
@@ -16,6 +16,32 @@ DESCRIPTION:Alibaba unveiled Qwen4-Max\, a flagship multimodal model. The c
  ity through QwenCloud.\nSource: https://www.alibabagroup.com/en-US/documen
  t-2060139246777270272
 URL:https://models.incidental.site/en/e/qwen4-max.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-qwen-image-2-1-turbo@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Qwen-Image-2.1-Turbo (open weights) (qwen)
+DESCRIPTION:Alibaba’s Qwen org listed Qwen-Image-2.1-Turbo on Hugging Fac
+ e on 9 October 2026 as an official open-weights text-to-image model.\nSour
+ ce: https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo
+URL:https://models.incidental.site/en/e/hf-qwen-image-2-1-turbo.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-qwen-image-2-1@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Qwen-Image-2.1 (open weights) (qwen)
+DESCRIPTION:Alibaba’s Qwen org listed Qwen-Image-2.1 on Hugging Face on 1
+ 4 September 2026 as an official open-weights text-to-image model.\nSource:
+  https://huggingface.co/Qwen/Qwen-Image-2.1
+URL:https://models.incidental.site/en/e/hf-qwen-image-2-1.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

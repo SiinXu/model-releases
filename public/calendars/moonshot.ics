@@ -6,8 +6,21 @@ METHOD:PUBLISH
 X-WR-CALNAME:Model Release Calendar — moonshot
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
+UID:hf-kimi-k3-1-pro@model-releases
+DTSTAMP:20261130T055654Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Kimi-K3.1-Pro (open weights) (moonshot)
+DESCRIPTION:Moonshot listed Kimi-K3.1-Pro on Hugging Face on 2 November 202
+ 6 as an official open-weights image-text model under the moonshotai organi
+ zation.\nSource: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+URL:https://models.incidental.site/en/e/hf-kimi-k3-1-pro.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kimi-k3@model-releases
-DTSTAMP:20261129T223000Z
+DTSTAMP:20261130T055654Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:Kimi K3 (moonshot)

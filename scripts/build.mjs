@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { markSvg, heroVisualHtml } from "../src/art.mjs";
-import { buildIcs, todayYMD, CAL_NAMES } from "../src/feeds.mjs";
+import { buildIcs, todayYMD, CAL_NAMES, TYPE_KEYS, ENTRY_TYPES } from "../src/feeds.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const publicDir = path.join(root, "public");
@@ -53,6 +53,9 @@ function t(lang, key, vars) {
 }
 function labName(lang, id) {
   return locales[lang]?.labs?.[id] || id;
+}
+function typeLabelOf(lang, typ) {
+  return t(lang, TYPE_KEYS[typ] || "typeModel");
 }
 function summaryOf(e, lang) {
   return e.summary?.[lang] || e.summary?.en || "";
@@ -177,6 +180,12 @@ function chips(lang) {
       <button type="button" class="tab" data-filter="type" data-value="all" aria-pressed="true">${esc(t(lang, "all"))}</button>
       <button type="button" class="tab" data-filter="type" data-value="model" aria-pressed="false">${esc(t(lang, "typeModel"))}</button>
       <button type="button" class="tab" data-filter="type" data-value="event" aria-pressed="false">${esc(t(lang, "typeEvent"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="benchmark" aria-pressed="false">${esc(t(lang, "typeBenchmark"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="weights" aria-pressed="false">${esc(t(lang, "typeWeights"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="deprecation" aria-pressed="false">${esc(t(lang, "typeDeprecation"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="keynote" aria-pressed="false">${esc(t(lang, "typeKeynote"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="paper" aria-pressed="false">${esc(t(lang, "typePaper"))}</button>
+      <button type="button" class="tab" data-filter="type" data-value="price" aria-pressed="false">${esc(t(lang, "typePrice"))}</button>
     </div>
   </div>
   <div class="tab-row"><span class="tab-label">${esc(t(lang, "filterStatus"))}</span>
@@ -220,12 +229,12 @@ function cardHtml(e, lang, size = "sm") {
   const mon = (locales[lang].months?.[m - 1] || m) + " " + y;
   const statusLabel =
     e.status === "released" ? t(lang, "statusReleased") : e.status === "upcoming" ? t(lang, "statusUpcoming") : t(lang, "statusRumor");
-  const typeLabel = e.type === "event" ? t(lang, "typeEvent") : t(lang, "typeModel");
+  const typeLabel = typeLabelOf(lang, e.type);
   const summary = size === "sm" ? "" : `<p>${esc(summaryOf(e, lang))}</p>`;
   const when = e.undated
     ? `<div class="when is-undated"><span class="mon">${esc(t(lang, "noOfficialDate"))}</span><span class="mon">${esc(t(lang, "announcedOn", { date: mon }))}</span></div>`
     : `<div class="when"><span class="num">${d}</span><span class="mon">${esc(mon)}</span></div>`;
-  return `<article class="tile tile-${size}${toneClass(e, size)} card" data-id="${esc(e.id)}">
+  return `<article class="tile tile-${size}${toneClass(e, size)} card" data-id="${esc(e.id)}" data-type="${esc(e.type)}">
   <a class="card-link" href="./e/${esc(e.id)}.html" data-id="${esc(e.id)}"><span class="visually-hidden">${esc(e.name)}</span></a>
   <div class="tile-art">${markSvg(e.id, e.status)}</div>
   <div class="tile-body">
@@ -342,6 +351,8 @@ function footer(lang) {
     <p>${esc(t(lang, "footerDisclaimer"))}</p>
     <p>${esc(t(lang, "footerUpdate"))}</p>
     <p>${esc(t(lang, "footerSources"))}</p>
+    <p><a href="https://usage.incidental.site/">${esc(t(lang, "linkUsage"))}</a>
+       · <a href="https://apiprice.incidental.site/">${esc(t(lang, "linkApiPrice"))}</a></p>
     <p>${esc(t(lang, "byline"))} · ${esc(t(lang, "owner"))}</p>
   </div>
 </footer>`;
@@ -485,7 +496,7 @@ function entryPage(e, lang) {
   const mon = (locales[lang].months?.[m - 1] || m) + " " + y;
   const statusLabel =
     e.status === "released" ? t(lang, "statusReleased") : e.status === "upcoming" ? t(lang, "statusUpcoming") : t(lang, "statusRumor");
-  const typeLabel = e.type === "event" ? t(lang, "typeEvent") : t(lang, "typeModel");
+  const typeLabel = typeLabelOf(lang, e.type);
   const loc = locOf(e, lang);
   let reviews = "";
   if (e.type === "model") {

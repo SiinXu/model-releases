@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:30:00-05:00",
+  "updatedAt": "2026-11-30T05:56:54.000Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -1270,6 +1270,616 @@
         "de": "Auf derselben Apsara-Konferenz am 22. September 2026 nannte Alibaba auf der Full-Stack-KI-Roadmap auch die kommende Qwen-5-Serie, ebenfalls mit einem Ziel von 5 bis 10 Billionen Parametern. Ein Datum fehlt.",
         "pt": "Na mesma conferência Apsara de 22 de setembro de 2026, a Alibaba também nomeou a futura série Qwen 5 no roteiro de IA full-stack, com a mesma meta de 5–10 trilhões de parâmetros. Não houve data.",
         "ru": "На той же конференции Apsara 22 сентября 2026 года Alibaba также назвала будущую серию Qwen 5 в полной дорожной карте ИИ, с той же целью 5–10 трлн параметров. Даты релиза не было."
+      }
+    },
+    {
+      "id": "gpt-live",
+      "type": "model",
+      "status": "released",
+      "lab": "openai",
+      "date": "2026-07-08",
+      "name": "GPT-Live",
+      "source": {
+        "title": "Introducing GPT-Live",
+        "url": "https://openai.com/index/introducing-gpt-live"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "OpenAI introduced GPT-Live on July 8, 2026, a new generation of voice models for natural human-AI interaction, now powering ChatGPT Voice.",
+        "zh-Hans": "OpenAI 于 2026 年 7 月 8 日发布 GPT-Live，新一代面向自然语音交互的模型，现已用于 ChatGPT Voice。",
+        "zh-Hant": "OpenAI 於 2026 年 7 月 8 日發布 GPT-Live，新一代面向自然語音互動的模型，現已用於 ChatGPT Voice。",
+        "ja": "OpenAI は 2026 年 7 月 8 日、自然な音声対話向けの新世代モデル GPT-Live を発表し、ChatGPT Voice に採用しています。",
+        "ko": "OpenAI는 2026년 7월 8일 자연스러운 음성 상호작용을 위한 신세대 모델 GPT-Live를 발표했으며, 현재 ChatGPT Voice에 사용됩니다.",
+        "es": "OpenAI presentó GPT-Live el 8 de julio de 2026, una nueva generación de modelos de voz para la interacción natural, que ahora impulsa ChatGPT Voice.",
+        "fr": "OpenAI a présenté GPT-Live le 8 juillet 2026, une nouvelle génération de modèles vocaux pour une interaction naturelle, désormais au cœur de ChatGPT Voice.",
+        "de": "OpenAI hat am 8. Juli 2026 GPT-Live vorgestellt, eine neue Generation von Sprachmodellen für natürliche Interaktion, die jetzt ChatGPT Voice antreibt.",
+        "pt": "A OpenAI apresentou o GPT-Live em 8 de julho de 2026, uma nova geração de modelos de voz para interação natural, agora no ChatGPT Voice.",
+        "ru": "8 июля 2026 года OpenAI представила GPT-Live — новое поколение голосовых моделей для естественного общения, теперь лежащее в основе ChatGPT Voice."
+      }
+    },
+    {
+      "id": "lmarena-gemini-4-carbon-overall-1",
+      "type": "benchmark",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-10-28",
+      "name": "Gemini 4 Carbon reaches #1 on LMArena",
+      "source": {
+        "title": "LMArena leaderboard dataset",
+        "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+      },
+      "reviews": [
+        {
+          "title": "LMArena",
+          "url": "https://lmarena.ai/"
+        }
+      ],
+      "summary": {
+        "en": "On the 28 October 2026 snapshot of LMArena’s official text overall leaderboard, Gemini 4 Carbon (High) took first place, ahead of Gemini 4 Argon (High). It remained #1 in the latest 22 November 2026 snapshot.",
+        "zh-Hans": "在 LMArena 官方文本总榜 2026 年 10 月 28 日快照中，Gemini 4 Carbon (High) 升至第一，超过 Gemini 4 Argon (High)。在 11 月 22 日最新快照中仍保持第一。",
+        "zh-Hant": "在 LMArena 官方文本總榜 2026 年 10 月 28 日快照中，Gemini 4 Carbon (High) 升至第一，超過 Gemini 4 Argon (High)。在 11 月 22 日最新快照中仍保持第一。",
+        "ja": "LMArena 公式テキスト総合リーダーボードの 2026 年 10 月 28 日スナップショットで、Gemini 4 Carbon (High) が Gemini 4 Argon (High) を抑えて 1 位になりました。11 月 22 日の最新スナップショットでも 1 位です。",
+        "ko": "LMArena 공식 텍스트 종합 리더보드의 2026년 10월 28일 스냅샷에서 Gemini 4 Carbon (High)이 Gemini 4 Argon (High)을 제치고 1위에 올랐습니다. 11월 22일 최신 스냅샷에서도 1위입니다.",
+        "es": "En la instantánea del 28 de octubre de 2026 de la clasificación general de texto oficial de LMArena, Gemini 4 Carbon (High) pasó al primer puesto, por delante de Gemini 4 Argon (High). Siguió primero en la instantánea del 22 de noviembre de 2026.",
+        "fr": "Dans l’instantané du 28 octobre 2026 du classement officiel texte général de LMArena, Gemini 4 Carbon (High) a pris la première place, devant Gemini 4 Argon (High). Il était encore premier au 22 novembre 2026.",
+        "de": "Im offiziellen LMArena-Text-Gesamtranking vom 28. Oktober 2026 übernahm Gemini 4 Carbon (High) Platz 1 vor Gemini 4 Argon (High). In der aktuellsten Aufnahme vom 22. November 2026 lag es weiterhin vorn.",
+        "pt": "No snapshot de 28 de outubro de 2026 do ranking geral de texto oficial da LMArena, o Gemini 4 Carbon (High) assumiu o 1.º lugar, à frente do Gemini 4 Argon (High). Continuava em 1.º no snapshot de 22 de novembro de 2026.",
+        "ru": "В снимке официального текстового общего рейтинга LMArena от 28 октября 2026 года Gemini 4 Carbon (High) занял первое место, обойдя Gemini 4 Argon (High). На снимке от 22 ноября 2026 года он по-прежнему был первым."
+      }
+    },
+    {
+      "id": "lmarena-gemini-4-neon-top3",
+      "type": "benchmark",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-11-18",
+      "name": "Gemini 4 Neon enters LMArena overall top 3",
+      "source": {
+        "title": "LMArena leaderboard dataset",
+        "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+      },
+      "reviews": [
+        {
+          "title": "LMArena",
+          "url": "https://lmarena.ai/"
+        }
+      ],
+      "summary": {
+        "en": "On the 18 November 2026 LMArena text overall snapshot, Gemini 4 Neon (High) entered the top three at #2, with Carbon still #1. Claude Opus 5.5 (High) left the top three that day.",
+        "zh-Hans": "在 LMArena 文本总榜 2026 年 11 月 18 日快照中，Gemini 4 Neon (High) 首次进入前三并位列第二，Carbon 仍为第一。当天 Claude Opus 5.5 (High) 跌出前三。",
+        "zh-Hant": "在 LMArena 文本總榜 2026 年 11 月 18 日快照中，Gemini 4 Neon (High) 首次進入前三並位列第二，Carbon 仍為第一。當天 Claude Opus 5.5 (High) 跌出前三。",
+        "ja": "LMArena テキスト総合の 2026 年 11 月 18 日スナップショットで、Gemini 4 Neon (High) が 2 位でトップ 3 に入り、Carbon は 1 位のままです。同日、Claude Opus 5.5 (High) はトップ 3 を外れました。",
+        "ko": "LMArena 텍스트 종합 2026년 11월 18일 스냅샷에서 Gemini 4 Neon (High)이 2위로 상위 3위에 처음 진입했고 Carbon은 1위를 유지했습니다. 같은 날 Claude Opus 5.5 (High)는 상위 3위에서 빠졌습니다.",
+        "es": "En la instantánea general de texto de LMArena del 18 de noviembre de 2026, Gemini 4 Neon (High) entró en el top 3 en el 2.º puesto, con Carbon aún en el 1.º. Claude Opus 5.5 (High) salió del top 3 ese día.",
+        "fr": "Dans l’instantané texte général LMArena du 18 novembre 2026, Gemini 4 Neon (High) est entré dans le top 3 à la 2e place, Carbon restant 1er. Claude Opus 5.5 (High) a quitté le top 3 ce jour-là.",
+        "de": "Im LMArena-Text-Gesamtranking vom 18. November 2026 stieg Gemini 4 Neon (High) auf Platz 2 in die Top 3 ein; Carbon blieb Erster. Claude Opus 5.5 (High) fiel an diesem Tag aus den Top 3.",
+        "pt": "No snapshot geral de texto da LMArena de 18 de novembro de 2026, o Gemini 4 Neon (High) entrou no top 3 em 2.º, com o Carbon ainda em 1.º. O Claude Opus 5.5 (High) saiu do top 3 nesse dia.",
+        "ru": "На снимке текстового общего рейтинга LMArena от 18 ноября 2026 года Gemini 4 Neon (High) вошёл в тройку лидеров на 2-м месте, Carbon остался первым. В тот же день Claude Opus 5.5 (High) покинул тройку."
+      }
+    },
+    {
+      "id": "anthropic-sonnet-4-5-retirement",
+      "type": "deprecation",
+      "status": "upcoming",
+      "lab": "anthropic",
+      "date": "2026-11-30",
+      "name": "Claude Sonnet 4.5 API retirement",
+      "source": {
+        "title": "Anthropic model deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Anthropic’s deprecation docs say Claude Sonnet 4.5 (claude-sonnet-4-5-20250929 / claude-sonnet-4-5) retires on the Claude API on 30 November 2026. Developers were notified on 30 September 2026. The recommended replacement is claude-sonnet-5-5.",
+        "zh-Hans": "Anthropic 官方下线文档写明，Claude Sonnet 4.5（claude-sonnet-4-5-20250929 / claude-sonnet-4-5）于 2026 年 11 月 30 日从 Claude API 退役。开发者已于 9 月 30 日收到通知。建议迁移至 claude-sonnet-5-5。",
+        "zh-Hant": "Anthropic 官方下線文件寫明，Claude Sonnet 4.5（claude-sonnet-4-5-20250929 / claude-sonnet-4-5）於 2026 年 11 月 30 日從 Claude API 退役。開發者已於 9 月 30 日收到通知。建議遷移至 claude-sonnet-5-5。",
+        "ja": "Anthropic の公式廃止ドキュメントによると、Claude Sonnet 4.5（claude-sonnet-4-5-20250929 / claude-sonnet-4-5）は 2026 年 11 月 30 日に Claude API から退役します。開発者への通知は 2026 年 9 月 30 日。推奨代替は claude-sonnet-5-5 です。",
+        "ko": "Anthropic 공식 지원 종료 문서에 따르면 Claude Sonnet 4.5(claude-sonnet-4-5-20250929 / claude-sonnet-4-5)는 2026년 11월 30일 Claude API에서 退役합니다. 개발자 통지는 2026년 9월 30일이며, 권장 대체 모델은 claude-sonnet-5-5입니다.",
+        "es": "La documentación oficial de Anthropic indica que Claude Sonnet 4.5 (claude-sonnet-4-5-20250929 / claude-sonnet-4-5) se retira de la API de Claude el 30 de noviembre de 2026. El aviso a desarrolladores fue el 30 de septiembre de 2026. El recambio recomendado es claude-sonnet-5-5.",
+        "fr": "La documentation officielle d’Anthropic indique que Claude Sonnet 4.5 (claude-sonnet-4-5-20250929 / claude-sonnet-4-5) est retiré de l’API Claude le 30 novembre 2026. Les développeurs ont été prévenus le 30 septembre 2026. Le remplacement recommandé est claude-sonnet-5-5.",
+        "de": "Laut Anthropics offizieller Abkündigungsdokumentation wird Claude Sonnet 4.5 (claude-sonnet-4-5-20250929 / claude-sonnet-4-5) am 30. November 2026 aus der Claude-API genommen. Die Benachrichtigung erfolgte am 30. September 2026. Empfohlener Ersatz: claude-sonnet-5-5.",
+        "pt": "A documentação oficial da Anthropic diz que o Claude Sonnet 4.5 (claude-sonnet-4-5-20250929 / claude-sonnet-4-5) sai da API Claude em 30 de novembro de 2026. Os desenvolvedores foram avisados em 30 de setembro de 2026. A substituição recomendada é claude-sonnet-5-5.",
+        "ru": "Согласно официальной документации Anthropic, Claude Sonnet 4.5 (claude-sonnet-4-5-20250929 / claude-sonnet-4-5) выводится из Claude API 30 ноября 2026 года. Уведомление разработчикам было отправлено 30 сентября 2026 года. Рекомендуемая замена — claude-sonnet-5-5."
+      }
+    },
+    {
+      "id": "openai-gpt-image-1-shutdown",
+      "type": "deprecation",
+      "status": "upcoming",
+      "lab": "openai",
+      "date": "2026-12-01",
+      "name": "OpenAI GPT Image 1 family shutdown",
+      "source": {
+        "title": "OpenAI deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "OpenAI’s deprecations page lists a 1 December 2026 shutdown for gpt-image-1-mini, gpt-image-1.5 (including gpt-image-1.5-2025-12-16), and chatgpt-image-latest. Notice date: 2 June 2026. Recommended replacements are gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
+        "zh-Hans": "OpenAI 官方下线页面列出：gpt-image-1-mini、gpt-image-1.5（含 gpt-image-1.5-2025-12-16）和 chatgpt-image-latest 将于 2026 年 12 月 1 日关闭。通知日期为 2026 年 6 月 2 日。建议改用 gpt-image-2.6-sunburst 或 gpt-image-2.6-flare。",
+        "zh-Hant": "OpenAI 官方下線頁面列出：gpt-image-1-mini、gpt-image-1.5（含 gpt-image-1.5-2025-12-16）和 chatgpt-image-latest 將於 2026 年 12 月 1 日關閉。通知日期為 2026 年 6 月 2 日。建議改用 gpt-image-2.6-sunburst 或 gpt-image-2.6-flare。",
+        "ja": "OpenAI の公式廃止ページによると、gpt-image-1-mini、gpt-image-1.5（gpt-image-1.5-2025-12-16 を含む）、chatgpt-image-latest は 2026 年 12 月 1 日に停止します。通知日は 2026 年 6 月 2 日。推奨代替は gpt-image-2.6-sunburst または gpt-image-2.6-flare です。",
+        "ko": "OpenAI 공식 지원 종료 페이지는 gpt-image-1-mini, gpt-image-1.5(gpt-image-1.5-2025-12-16 포함), chatgpt-image-latest가 2026년 12월 1일 종료된다고 적시합니다. 통지일은 2026년 6월 2일이며, 권장 대체는 gpt-image-2.6-sunburst 또는 gpt-image-2.6-flare입니다.",
+        "es": "La página oficial de bajas de OpenAI fija el apagado el 1 de diciembre de 2026 de gpt-image-1-mini, gpt-image-1.5 (incluido gpt-image-1.5-2025-12-16) y chatgpt-image-latest. Aviso: 2 de junio de 2026. Sustitutos recomendados: gpt-image-2.6-sunburst o gpt-image-2.6-flare.",
+        "fr": "La page officielle des retraits d’OpenAI prévoit l’arrêt le 1er décembre 2026 de gpt-image-1-mini, gpt-image-1.5 (y compris gpt-image-1.5-2025-12-16) et chatgpt-image-latest. Avis : 2 juin 2026. Remplacements recommandés : gpt-image-2.6-sunburst ou gpt-image-2.6-flare.",
+        "de": "OpenAIs offizielle Abkündigungsseite nennt die Abschaltung am 1. Dezember 2026 für gpt-image-1-mini, gpt-image-1.5 (einschließlich gpt-image-1.5-2025-12-16) und chatgpt-image-latest. Hinweisdatum: 2. Juni 2026. Empfohlener Ersatz: gpt-image-2.6-sunburst oder gpt-image-2.6-flare.",
+        "pt": "A página oficial de descontinuações da OpenAI lista o encerramento em 1 de dezembro de 2026 de gpt-image-1-mini, gpt-image-1.5 (incluindo gpt-image-1.5-2025-12-16) e chatgpt-image-latest. Aviso: 2 de junho de 2026. Substitutos recomendados: gpt-image-2.6-sunburst ou gpt-image-2.6-flare.",
+        "ru": "На официальной странице вывода моделей OpenAI указано отключение 1 декабря 2026 года для gpt-image-1-mini, gpt-image-1.5 (включая gpt-image-1.5-2025-12-16) и chatgpt-image-latest. Дата уведомления — 2 июня 2026 года. Рекомендуемая замена — gpt-image-2.6-sunburst или gpt-image-2.6-flare."
+      }
+    },
+    {
+      "id": "openai-gpt5-o3-shutdown",
+      "type": "deprecation",
+      "status": "upcoming",
+      "lab": "openai",
+      "date": "2026-12-11",
+      "name": "OpenAI GPT-5 and o3 family shutdown",
+      "source": {
+        "title": "OpenAI deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "OpenAI will shut down the GPT-5 family (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro and dated aliases) and o3 / o3-pro on 11 December 2026, according to its deprecations page. Notice date: 11 June 2026. Recommended replacements are gpt-6.1-sol, gpt-6.1-terra, or gpt-6-luna, with pro reasoning via the Responses API where noted.",
+        "zh-Hans": "根据 OpenAI 官方下线页面，GPT-5 系列（gpt-5、gpt-5-mini、gpt-5-nano、gpt-5-pro 及带日期别名）以及 o3 / o3-pro 将于 2026 年 12 月 11 日关闭。通知日期为 6 月 11 日。建议改用 gpt-6.1-sol、gpt-6.1-terra 或 gpt-6-luna，专业推理按文档使用 Responses API。",
+        "zh-Hant": "根據 OpenAI 官方下線頁面，GPT-5 系列（gpt-5、gpt-5-mini、gpt-5-nano、gpt-5-pro 及帶日期別名）以及 o3 / o3-pro 將於 2026 年 12 月 11 日關閉。通知日期為 6 月 11 日。建議改用 gpt-6.1-sol、gpt-6.1-terra 或 gpt-6-luna，專業推理按文件使用 Responses API。",
+        "ja": "OpenAI の公式廃止ページによると、GPT-5 系（gpt-5、gpt-5-mini、gpt-5-nano、gpt-5-pro および日付付き別名）と o3 / o3-pro は 2026 年 12 月 11 日に停止します。通知日は 6 月 11 日。推奨代替は gpt-6.1-sol、gpt-6.1-terra、または gpt-6-luna で、pro 推論は Responses API の案内に従います。",
+        "ko": "OpenAI 공식 지원 종료 페이지에 따르면 GPT-5 계열(gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro 및 날짜 별칭)과 o3 / o3-pro는 2026년 12월 11일 종료됩니다. 통지일은 6월 11일입니다. 권장 대체는 gpt-6.1-sol, gpt-6.1-terra 또는 gpt-6-luna이며, 프로 추론은 Responses API 안내를 따릅니다.",
+        "es": "Según la página de bajas de OpenAI, la familia GPT-5 (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro y alias con fecha) y o3 / o3-pro se apagan el 11 de diciembre de 2026. Aviso: 11 de junio de 2026. Sustitutos: gpt-6.1-sol, gpt-6.1-terra o gpt-6-luna; el razonamiento pro, vía la API Responses cuando se indique.",
+        "fr": "D’après la page des retraits d’OpenAI, la famille GPT-5 (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro et alias datés) ainsi que o3 / o3-pro s’arrêtent le 11 décembre 2026. Avis : 11 juin 2026. Remplacements : gpt-6.1-sol, gpt-6.1-terra ou gpt-6-luna ; le raisonnement pro via l’API Responses le cas échéant.",
+        "de": "Laut OpenAIs Abkündigungsseite werden die GPT-5-Familie (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro und datierte Aliasse) sowie o3 / o3-pro am 11. Dezember 2026 abgeschaltet. Hinweis: 11. Juni 2026. Ersatz: gpt-6.1-sol, gpt-6.1-terra oder gpt-6-luna; Pro-Reasoning über die Responses-API, wo angegeben.",
+        "pt": "Segundo a página de descontinuações da OpenAI, a família GPT-5 (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro e aliases com data) e o3 / o3-pro encerram em 11 de dezembro de 2026. Aviso: 11 de junho de 2026. Substitutos: gpt-6.1-sol, gpt-6.1-terra ou gpt-6-luna; raciocínio pro pela API Responses quando indicado.",
+        "ru": "Согласно странице вывода моделей OpenAI, семейство GPT-5 (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro и датированные алиасы) и o3 / o3-pro будут отключены 11 декабря 2026 года. Дата уведомления — 11 июня 2026 года. Рекомендуемые замены — gpt-6.1-sol, gpt-6.1-terra или gpt-6-luna; pro-рассуждение — через Responses API, где указано."
+      }
+    },
+    {
+      "id": "openai-tts-shutdown",
+      "type": "deprecation",
+      "status": "upcoming",
+      "lab": "openai",
+      "date": "2027-01-06",
+      "name": "OpenAI TTS-1 and GPT-4o mini TTS shutdown",
+      "source": {
+        "title": "OpenAI deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "OpenAI lists a 6 January 2027 shutdown for tts-1, tts-1-hd, and gpt-4o-mini-tts (including dated aliases). Notice date: 1 October 2026. The recommended replacement is gpt-realtime-2.1-mini.",
+        "zh-Hans": "OpenAI 列出 tts-1、tts-1-hd 以及 gpt-4o-mini-tts（含带日期别名）将于 2027 年 1 月 6 日关闭。通知日期为 2026 年 10 月 1 日。建议改用 gpt-realtime-2.1-mini。",
+        "zh-Hant": "OpenAI 列出 tts-1、tts-1-hd 以及 gpt-4o-mini-tts（含帶日期別名）將於 2027 年 1 月 6 日關閉。通知日期為 2026 年 10 月 1 日。建議改用 gpt-realtime-2.1-mini。",
+        "ja": "OpenAI は tts-1、tts-1-hd、gpt-4o-mini-tts（日付付き別名を含む）を 2027 年 1 月 6 日に停止すると記載しています。通知日は 2026 年 10 月 1 日。推奨代替は gpt-realtime-2.1-mini です。",
+        "ko": "OpenAI는 tts-1, tts-1-hd, gpt-4o-mini-tts(날짜 별칭 포함)를 2027년 1월 6일 종료한다고 적시합니다. 통지일은 2026년 10월 1일이며, 권장 대체는 gpt-realtime-2.1-mini입니다.",
+        "es": "OpenAI fija el apagado el 6 de enero de 2027 de tts-1, tts-1-hd y gpt-4o-mini-tts (con alias fechados). Aviso: 1 de octubre de 2026. Sustituto recomendado: gpt-realtime-2.1-mini.",
+        "fr": "OpenAI prévoit l’arrêt le 6 janvier 2027 de tts-1, tts-1-hd et gpt-4o-mini-tts (y compris les alias datés). Avis : 1er octobre 2026. Remplacement recommandé : gpt-realtime-2.1-mini.",
+        "de": "OpenAI nennt die Abschaltung am 6. Januar 2027 für tts-1, tts-1-hd und gpt-4o-mini-tts (einschließlich datierter Aliasse). Hinweis: 1. Oktober 2026. Ersatz: gpt-realtime-2.1-mini.",
+        "pt": "A OpenAI lista o encerramento em 6 de janeiro de 2027 de tts-1, tts-1-hd e gpt-4o-mini-tts (incluindo aliases com data). Aviso: 1 de outubro de 2026. Substituto recomendado: gpt-realtime-2.1-mini.",
+        "ru": "OpenAI указывает отключение 6 января 2027 года для tts-1, tts-1-hd и gpt-4o-mini-tts (включая датированные алиасы). Дата уведомления — 1 октября 2026 года. Рекомендуемая замена — gpt-realtime-2.1-mini."
+      }
+    },
+    {
+      "id": "openai-gpt4o-41-shutdown",
+      "type": "deprecation",
+      "status": "upcoming",
+      "lab": "openai",
+      "date": "2027-01-14",
+      "name": "OpenAI GPT-4o and GPT-4.1 shutdown",
+      "source": {
+        "title": "OpenAI deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "OpenAI will shut down GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20), GPT-4o mini, GPT-4.1, and GPT-4.1 mini on 14 January 2027. Notice date: 14 October 2026. The recommended replacement is gpt-6-luna.",
+        "zh-Hans": "OpenAI 将于 2027 年 1 月 14 日关闭 GPT-4o（gpt-4o-2024-08-06、gpt-4o-2024-11-20）、GPT-4o mini、GPT-4.1 和 GPT-4.1 mini。通知日期为 2026 年 10 月 14 日。建议改用 gpt-6-luna。",
+        "zh-Hant": "OpenAI 將於 2027 年 1 月 14 日關閉 GPT-4o（gpt-4o-2024-08-06、gpt-4o-2024-11-20）、GPT-4o mini、GPT-4.1 和 GPT-4.1 mini。通知日期為 2026 年 10 月 14 日。建議改用 gpt-6-luna。",
+        "ja": "OpenAI は 2027 年 1 月 14 日に GPT-4o（gpt-4o-2024-08-06、gpt-4o-2024-11-20）、GPT-4o mini、GPT-4.1、GPT-4.1 mini を停止します。通知日は 2026 年 10 月 14 日。推奨代替は gpt-6-luna です。",
+        "ko": "OpenAI는 2027년 1월 14일 GPT-4o(gpt-4o-2024-08-06, gpt-4o-2024-11-20), GPT-4o mini, GPT-4.1, GPT-4.1 mini를 종료합니다. 통지일은 2026년 10월 14일이며, 권장 대체는 gpt-6-luna입니다.",
+        "es": "OpenAI apagará el 14 de enero de 2027 GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20), GPT-4o mini, GPT-4.1 y GPT-4.1 mini. Aviso: 14 de octubre de 2026. Sustituto recomendado: gpt-6-luna.",
+        "fr": "OpenAI arrêtera le 14 janvier 2027 GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20), GPT-4o mini, GPT-4.1 et GPT-4.1 mini. Avis : 14 octobre 2026. Remplacement recommandé : gpt-6-luna.",
+        "de": "OpenAI schaltet am 14. Januar 2027 GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20), GPT-4o mini, GPT-4.1 und GPT-4.1 mini ab. Hinweis: 14. Oktober 2026. Ersatz: gpt-6-luna.",
+        "pt": "A OpenAI encerrará em 14 de janeiro de 2027 o GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20), GPT-4o mini, GPT-4.1 e GPT-4.1 mini. Aviso: 14 de outubro de 2026. Substituto recomendado: gpt-6-luna.",
+        "ru": "14 января 2027 года OpenAI отключит GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20), GPT-4o mini, GPT-4.1 и GPT-4.1 mini. Дата уведомления — 14 октября 2026 года. Рекомендуемая замена — gpt-6-luna."
+      }
+    },
+    {
+      "id": "anthropic-opus-4-5-retirement",
+      "type": "deprecation",
+      "status": "upcoming",
+      "lab": "anthropic",
+      "date": "2027-01-22",
+      "name": "Claude Opus 4.5 API retirement",
+      "source": {
+        "title": "Anthropic model deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "On 23 November 2026 Anthropic notified developers that Claude Opus 4.5 (claude-opus-4-5-20251101 and claude-opus-4-5) will retire from the Claude API on 22 January 2027. The recommended replacement is claude-opus-5-5.",
+        "zh-Hans": "Anthropic 于 2026 年 11 月 23 日通知开发者：Claude Opus 4.5（claude-opus-4-5-20251101 与 claude-opus-4-5）将于 2027 年 1 月 22 日从 Claude API 退役。建议迁移至 claude-opus-5-5。",
+        "zh-Hant": "Anthropic 於 2026 年 11 月 23 日通知開發者：Claude Opus 4.5（claude-opus-4-5-20251101 與 claude-opus-4-5）將於 2027 年 1 月 22 日從 Claude API 退役。建議遷移至 claude-opus-5-5。",
+        "ja": "Anthropic は 2026 年 11 月 23 日、Claude Opus 4.5（claude-opus-4-5-20251101 および claude-opus-4-5）が 2027 年 1 月 22 日に Claude API から退役すると開発者に通知しました。推奨代替は claude-opus-5-5 です。",
+        "ko": "Anthropic는 2026년 11월 23일 개발자에게 Claude Opus 4.5(claude-opus-4-5-20251101 및 claude-opus-4-5)가 2027년 1월 22일 Claude API에서 종료된다고 통지했습니다. 권장 대체 모델은 claude-opus-5-5입니다.",
+        "es": "El 23 de noviembre de 2026 Anthropic avisó de que Claude Opus 4.5 (claude-opus-4-5-20251101 y claude-opus-4-5) se retira de la API de Claude el 22 de enero de 2027. El recambio recomendado es claude-opus-5-5.",
+        "fr": "Le 23 novembre 2026, Anthropic a informé les développeurs que Claude Opus 4.5 (claude-opus-4-5-20251101 et claude-opus-4-5) sera retiré de l’API Claude le 22 janvier 2027. Remplacement recommandé : claude-opus-5-5.",
+        "de": "Am 23. November 2026 teilte Anthropic mit, dass Claude Opus 4.5 (claude-opus-4-5-20251101 und claude-opus-4-5) am 22. Januar 2027 aus der Claude-API genommen wird. Empfohlener Ersatz: claude-opus-5-5.",
+        "pt": "Em 23 de novembro de 2026 a Anthropic avisou que o Claude Opus 4.5 (claude-opus-4-5-20251101 e claude-opus-4-5) sai da API Claude em 22 de janeiro de 2027. A substituição recomendada é claude-opus-5-5.",
+        "ru": "23 ноября 2026 года Anthropic уведомила разработчиков, что Claude Opus 4.5 (claude-opus-4-5-20251101 и claude-opus-4-5) будет выведен из Claude API 22 января 2027 года. Рекомендуемая замена — claude-opus-5-5."
+      }
+    },
+    {
+      "id": "reinvent-2026-developer-keynote",
+      "type": "keynote",
+      "status": "upcoming",
+      "lab": "aws",
+      "date": "2026-11-30",
+      "name": "re:Invent Developer Keynote",
+      "source": {
+        "title": "AWS re:Invent 2026 Keynotes",
+        "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "AWS lists the re:Invent 2026 Developer Keynote for Monday, 30 November, 7:30 PM to 8:45 PM in Las Vegas, with Eric Johnson, Marc Brooker, Martin Beeby, and Neha Rungta, on going from idea to a live app and building agents.",
+        "zh-Hans": "AWS 官方日程写明，re:Invent 2026 开发者主题演讲于 11 月 30 日（周一）晚上 7:30–8:45 在拉斯维加斯举行，演讲人包括 Eric Johnson、Marc Brooker、Martin Beeby 和 Neha Rungta，内容涉及从想法到上线应用以及构建智能体。",
+        "zh-Hant": "AWS 官方行程寫明，re:Invent 2026 開發者主題演講於 11 月 30 日（週一）晚上 7:30–8:45 在拉斯維加斯舉行，講者包括 Eric Johnson、Marc Brooker、Martin Beeby 和 Neha Rungta，內容涉及從想法到上線應用以及建構智能體。",
+        "ja": "AWS 公式スケジュールによると、re:Invent 2026 デベロッパー基調講演は 11 月 30 日（月）午後 7:30–8:45（ラスベガス）で、Eric Johnson、Marc Brooker、Martin Beeby、Neha Rungta がアイデアから公開アプリ、エージェント構築について話します。",
+        "ko": "AWS 공식 일정에 따르면 re:Invent 2026 개발자 기조연설은 11월 30일(월) 저녁 7:30–8:45 라스베이거스에서 열리며, Eric Johnson, Marc Brooker, Martin Beeby, Neha Rungta가 아이디어에서 라이브 앱까지, 에이전트 구축을 다룹니다.",
+        "es": "AWS programa la Keynote para desarrolladores de re:Invent 2026 el lunes 30 de noviembre, 19:30–20:45, en Las Vegas, con Eric Johnson, Marc Brooker, Martin Beeby y Neha Rungta, sobre pasar de una idea a una app en vivo y construir agentes.",
+        "fr": "AWS programme la keynote développeurs de re:Invent 2026 le lundi 30 novembre, de 19 h 30 à 20 h 45, à Las Vegas, avec Eric Johnson, Marc Brooker, Martin Beeby et Neha Rungta, sur le passage de l’idée à une appli en ligne et la création d’agents.",
+        "de": "AWS setzt die re:Invent-2026-Developer-Keynote auf Montag, 30. November, 19:30–20:45 Uhr in Las Vegas, mit Eric Johnson, Marc Brooker, Martin Beeby und Neha Rungta, zum Weg von der Idee zur laufenden App und zum Bau von Agenten.",
+        "pt": "A AWS agenda a keynote de desenvolvedores do re:Invent 2026 para segunda-feira, 30 de novembro, 19:30–20:45, em Las Vegas, com Eric Johnson, Marc Brooker, Martin Beeby e Neha Rungta, sobre ir da ideia a um app no ar e criar agentes.",
+        "ru": "По официальному расписанию AWS, developer keynote re:Invent 2026 пройдёт в понедельник, 30 ноября, с 19:30 до 20:45 в Лас-Вегасе; выступят Eric Johnson, Marc Brooker, Martin Beeby и Neha Rungta — о пути от идеи к работающему приложению и создании агентов."
+      }
+    },
+    {
+      "id": "reinvent-2026-ceo-keynote",
+      "type": "keynote",
+      "status": "upcoming",
+      "lab": "aws",
+      "date": "2026-12-01",
+      "name": "re:Invent CEO Keynote",
+      "source": {
+        "title": "AWS re:Invent 2026 Keynotes",
+        "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "AWS lists the re:Invent 2026 CEO Keynote for Tuesday, 1 December, 8:30–10:45 AM in Las Vegas. Speakers include AWS CEO Matt Garman, Peter DeSantis, Barbara Karuth-Zelle, Tony Xu, and Sam Altman, on new launches and the agentic era.",
+        "zh-Hans": "AWS 官方日程写明，re:Invent 2026 CEO 主题演讲于 12 月 1 日（周二）上午 8:30–10:45 在拉斯维加斯举行。演讲人包括 AWS CEO Matt Garman、Peter DeSantis、Barbara Karuth-Zelle、Tony Xu 和 Sam Altman，介绍新发布与智能体时代。",
+        "zh-Hant": "AWS 官方行程寫明，re:Invent 2026 CEO 主題演講於 12 月 1 日（週二）上午 8:30–10:45 在拉斯維加斯舉行。講者包括 AWS CEO Matt Garman、Peter DeSantis、Barbara Karuth-Zelle、Tony Xu 和 Sam Altman，介紹新發布與智能體時代。",
+        "ja": "AWS 公式スケジュールによると、re:Invent 2026 CEO 基調講演は 12 月 1 日（火）午前 8:30–10:45（ラスベガス）。登壇は AWS CEO の Matt Garman、Peter DeSantis、Barbara Karuth-Zelle、Tony Xu、Sam Altman で、新発表とエージェント時代について語ります。",
+        "ko": "AWS 공식 일정에 따르면 re:Invent 2026 CEO 기조연설은 12월 1일(화) 오전 8:30–10:45 라스베이거스에서 열립니다. 연사는 AWS CEO Matt Garman, Peter DeSantis, Barbara Karuth-Zelle, Tony Xu, Sam Altman이며, 새 출시와 에이전트 시대를 다룹니다.",
+        "es": "AWS programa la CEO Keynote de re:Invent 2026 el martes 1 de diciembre, 8:30–10:45, en Las Vegas. Intervienen el CEO de AWS Matt Garman, Peter DeSantis, Barbara Karuth-Zelle, Tony Xu y Sam Altman, sobre lanzamientos y la era agéntica.",
+        "fr": "AWS programme la keynote du PDG de re:Invent 2026 le mardi 1er décembre, de 8 h 30 à 10 h 45, à Las Vegas. Interviennent Matt Garman (PDG d’AWS), Peter DeSantis, Barbara Karuth-Zelle, Tony Xu et Sam Altman, sur les nouveautés et l’ère agentique.",
+        "de": "AWS setzt die re:Invent-2026-CEO-Keynote auf Dienstag, 1. Dezember, 8:30–10:45 Uhr in Las Vegas. Es sprechen AWS-CEO Matt Garman, Peter DeSantis, Barbara Karuth-Zelle, Tony Xu und Sam Altman zu neuen launches und der agentischen Ära.",
+        "pt": "A AWS agenda a CEO Keynote do re:Invent 2026 para terça-feira, 1 de dezembro, 8:30–10:45, em Las Vegas. Falam o CEO da AWS Matt Garman, Peter DeSantis, Barbara Karuth-Zelle, Tony Xu e Sam Altman, sobre lançamentos e a era agêntica.",
+        "ru": "По расписанию AWS, CEO-keynote re:Invent 2026 пройдёт во вторник, 1 декабря, с 8:30 до 10:45 в Лас-Вегасе. Выступят CEO AWS Matt Garman, Peter DeSantis, Barbara Karuth-Zelle, Tony Xu и Sam Altman — о новых анонсах и агентной эпохе."
+      }
+    },
+    {
+      "id": "reinvent-2026-data-ai-keynote",
+      "type": "keynote",
+      "status": "upcoming",
+      "lab": "aws",
+      "date": "2026-12-02",
+      "name": "re:Invent Data & AI Keynote",
+      "source": {
+        "title": "AWS re:Invent 2026 Keynotes",
+        "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "AWS lists the re:Invent 2026 Data & AI Keynote for Wednesday, 2 December, 8:30–10:00 AM in Las Vegas, led by Dr. Swami Sivasubramanian, on getting agents into production, databases and analytics, and a building block called context.",
+        "zh-Hans": "AWS 官方日程写明，re:Invent 2026 数据与 AI 主题演讲于 12 月 2 日（周三）上午 8:30–10:00 在拉斯维加斯举行，由 Dr. Swami Sivasubramanian 主讲，内容关于将智能体投入生产、数据库与分析，以及名为 context 的新构件。",
+        "zh-Hant": "AWS 官方行程寫明，re:Invent 2026 資料與 AI 主題演講於 12 月 2 日（週三）上午 8:30–10:00 在拉斯維加斯舉行，由 Dr. Swami Sivasubramanian 主講，內容關於將智能體投入生產、資料庫與分析，以及名為 context 的新構件。",
+        "ja": "AWS 公式では、re:Invent 2026 Data & AI 基調講演は 12 月 2 日（水）午前 8:30–10:00（ラスベガス）、Dr. Swami Sivasubramanian がエージェントの本番投入、データベースと分析、context と呼ばれる構成要素について話します。",
+        "ko": "AWS 공식 일정에서 re:Invent 2026 Data & AI 기조연설은 12월 2일(수) 오전 8:30–10:00 라스베이거스이며, Dr. Swami Sivasubramanian이 에이전트의 프로덕션 투입, 데이터베이스와 분석, context라는 구성 요소를 다룹니다.",
+        "es": "AWS programa la Data & AI Keynote de re:Invent 2026 el miércoles 2 de diciembre, 8:30–10:00, en Las Vegas, con Dr. Swami Sivasubramanian, sobre llevar agentes a producción, bases de datos y analítica, y un bloque llamado context.",
+        "fr": "AWS programme la keynote Data & AI de re:Invent 2026 le mercredi 2 décembre, de 8 h 30 à 10 h 00, à Las Vegas, menée par le Dr Swami Sivasubramanian, sur la mise en production des agents, les bases et l’analytique, et un bloc appelé context.",
+        "de": "AWS setzt die re:Invent-2026-Data-&-AI-Keynote auf Mittwoch, 2. Dezember, 8:30–10:00 Uhr in Las Vegas, mit Dr. Swami Sivasubramanian, zu Agenten in Produktion, Datenbanken und Analytik sowie einem Baustein namens context.",
+        "pt": "A AWS agenda a Data & AI Keynote do re:Invent 2026 para quarta-feira, 2 de dezembro, 8:30–10:00, em Las Vegas, com o Dr. Swami Sivasubramanian, sobre colocar agentes em produção, bancos e analytics, e um bloco chamado context.",
+        "ru": "По расписанию AWS, Data & AI keynote re:Invent 2026 пройдёт в среду, 2 декабря, с 8:30 до 10:00 в Лас-Вегасе; ведёт Dr. Swami Sivasubramanian — о выводе агентов в прод, базах и аналитике, и о блоке под названием context."
+      }
+    },
+    {
+      "id": "reinvent-2026-partner-keynote",
+      "type": "keynote",
+      "status": "upcoming",
+      "lab": "aws",
+      "date": "2026-12-02",
+      "name": "re:Invent Partner Keynote",
+      "source": {
+        "title": "AWS re:Invent 2026 Keynotes",
+        "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "AWS lists the re:Invent 2026 Partner Keynote for Wednesday, 2 December, 3:00–4:00 PM in Las Vegas, with Dr. Ruba Borno, Matt Garman, and partners, on where partners should invest in the agentic era.",
+        "zh-Hans": "AWS 官方日程写明，re:Invent 2026 合作伙伴主题演讲于 12 月 2 日（周三）下午 3:00–4:00 在拉斯维加斯举行，演讲人包括 Dr. Ruba Borno、Matt Garman 及合作伙伴，讨论智能体时代的投入方向。",
+        "zh-Hant": "AWS 官方行程寫明，re:Invent 2026 合作夥伴主題演講於 12 月 2 日（週三）下午 3:00–4:00 在拉斯維加斯舉行，講者包括 Dr. Ruba Borno、Matt Garman 及合作夥伴，討論智能體時代的投入方向。",
+        "ja": "AWS 公式では、re:Invent 2026 パートナー基調講演は 12 月 2 日（水）午後 3:00–4:00（ラスベガス）。Dr. Ruba Borno、Matt Garman、パートナー企業が、エージェント時代にパートナーがどこへ投資すべきかを話します。",
+        "ko": "AWS 공식 일정에서 re:Invent 2026 파트너 기조연설은 12월 2일(수) 오후 3:00–4:00 라스베이거스이며, Dr. Ruba Borno, Matt Garman과 파트너가 에이전트 시대의 투자 방향을 다룹니다.",
+        "es": "AWS programa la Partner Keynote de re:Invent 2026 el miércoles 2 de diciembre, 15:00–16:00, en Las Vegas, con Dr. Ruba Borno, Matt Garman y socios, sobre dónde invertir en la era agéntica.",
+        "fr": "AWS programme la keynote partenaires de re:Invent 2026 le mercredi 2 décembre, de 15 h à 16 h, à Las Vegas, avec le Dr Ruba Borno, Matt Garman et des partenaires, sur les investissements à faire à l’ère agentique.",
+        "de": "AWS setzt die re:Invent-2026-Partner-Keynote auf Mittwoch, 2. Dezember, 15:00–16:00 Uhr in Las Vegas, mit Dr. Ruba Borno, Matt Garman und Partnern, dazu, wo Partner in der agentischen Ära investieren sollten.",
+        "pt": "A AWS agenda a Partner Keynote do re:Invent 2026 para quarta-feira, 2 de dezembro, 15:00–16:00, em Las Vegas, com a Dra. Ruba Borno, Matt Garman e parceiros, sobre onde investir na era agêntica.",
+        "ru": "По расписанию AWS, partner keynote re:Invent 2026 пройдёт в среду, 2 декабря, с 15:00 до 16:00 в Лас-Вегасе; выступят Dr. Ruba Borno, Matt Garman и партнёры — куда вкладываться в агентную эпоху."
+      }
+    },
+    {
+      "id": "reinvent-2026-technical-keynote",
+      "type": "keynote",
+      "status": "upcoming",
+      "lab": "aws",
+      "date": "2026-12-03",
+      "name": "re:Invent Technical Innovations Keynote",
+      "source": {
+        "title": "AWS re:Invent 2026 Keynotes",
+        "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "AWS lists the re:Invent 2026 Technical Innovations Keynote for Thursday, 3 December, 8:30–10:00 AM in Las Vegas, with Dr. Matt Wood and AWS infrastructure leaders, on silicon-to-storage infrastructure for agentic workloads.",
+        "zh-Hans": "AWS 官方日程写明，re:Invent 2026 技术创新主题演讲于 12 月 3 日（周四）上午 8:30–10:00 在拉斯维加斯举行，由 Dr. Matt Wood 与 AWS 基础设施负责人主讲，介绍面向智能体负载、从芯片到存储的基础设施。",
+        "zh-Hant": "AWS 官方行程寫明，re:Invent 2026 技術創新主題演講於 12 月 3 日（週四）上午 8:30–10:00 在拉斯維加斯舉行，由 Dr. Matt Wood 與 AWS 基礎設施負責人主講，介紹面向智能體負載、從晶片到儲存的基礎設施。",
+        "ja": "AWS 公式では、re:Invent 2026 Technical Innovations 基調講演は 12 月 3 日（木）午前 8:30–10:00（ラスベガス）。Dr. Matt Wood と AWS インフラ幹部が、エージェント負荷向けのシリコンからストレージまでの基盤を解説します。",
+        "ko": "AWS 공식 일정에서 re:Invent 2026 Technical Innovations 기조연설은 12월 3일(목) 오전 8:30–10:00 라스베이거스이며, Dr. Matt Wood와 AWS 인프라 리더가 에이전트 워크로드를 위한 실리콘부터 스토리지까지 인프라를 다룹니다.",
+        "es": "AWS programa la Technical Innovations Keynote de re:Invent 2026 el jueves 3 de diciembre, 8:30–10:00, en Las Vegas, con Dr. Matt Wood y responsables de infraestructura de AWS, sobre la pila de silicio a almacenamiento para cargas agénticas.",
+        "fr": "AWS programme la keynote Technical Innovations de re:Invent 2026 le jeudi 3 décembre, de 8 h 30 à 10 h 00, à Las Vegas, avec le Dr Matt Wood et des responsables d’infrastructure AWS, sur la pile du silicium au stockage pour les charges agentiques.",
+        "de": "AWS setzt die re:Invent-2026-Technical-Innovations-Keynote auf Donnerstag, 3. Dezember, 8:30–10:00 Uhr in Las Vegas, mit Dr. Matt Wood und AWS-Infrastrukturverantwortlichen, zur Infrastruktur von Silizium bis Speicher für agentische Lasten.",
+        "pt": "A AWS agenda a Technical Innovations Keynote do re:Invent 2026 para quinta-feira, 3 de dezembro, 8:30–10:00, em Las Vegas, com o Dr. Matt Wood e líderes de infraestrutura da AWS, sobre a pilha do silício ao armazenamento para cargas agênticas.",
+        "ru": "По расписанию AWS, Technical Innovations keynote re:Invent 2026 пройдёт в четверг, 3 декабря, с 8:30 до 10:00 в Лас-Вегасе; выступят Dr. Matt Wood и руководители инфраструктуры AWS — о стеке от кремния до хранилища для агентных нагрузок."
+      }
+    },
+    {
+      "id": "anthropic-claude-black-hole-physics",
+      "type": "paper",
+      "status": "released",
+      "lab": "anthropic",
+      "date": "2026-11-17",
+      "name": "Claude solves two open problems in black hole physics",
+      "source": {
+        "title": "Claude solves two open problems in the physics of black holes",
+        "url": "https://www.anthropic.com/research/claude-black-hole-physics"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "On 17 November 2026 Anthropic published a research post describing how Claude solved two open problems in the physics of black holes, in the search for a theory of quantum gravity.",
+        "zh-Hans": "2026 年 11 月 17 日，Anthropic 发布研究文章，介绍 Claude 解决了黑洞物理中的两个未解问题，并涉及量子引力理论的探索。",
+        "zh-Hant": "2026 年 11 月 17 日，Anthropic 發布研究文章，介紹 Claude 解決了黑洞物理中的兩個未解問題，並涉及量子重力理論的探索。",
+        "ja": "Anthropic は 2026 年 11 月 17 日、Claude がブラックホール物理学の未解決問題を 2 つ解いたとする研究記事を公開しました。量子重力理論の探求に関わる内容です。",
+        "ko": "Anthropic는 2026년 11월 17일 Claude가 블랙홀 물리학의 미해결 문제 두 가지를 풀었다는 연구 글을 공개했습니다. 양자 중력 이론 탐색과 관련된 내용입니다.",
+        "es": "El 17 de noviembre de 2026 Anthropic publicó un artículo de investigación sobre cómo Claude resolvió dos problemas abiertos de la física de agujeros negros, en la búsqueda de una teoría de la gravedad cuántica.",
+        "fr": "Le 17 novembre 2026, Anthropic a publié un article de recherche décrivant comment Claude a résolu deux problèmes ouverts de la physique des trous noirs, dans la quête d’une théorie de la gravité quantique.",
+        "de": "Am 17. November 2026 veröffentlichte Anthropic einen Forschungsbeitrag dazu, wie Claude zwei offene Probleme der Physik schwarzer Löcher gelöst hat, im Zusammenhang mit der Suche nach einer Theorie der Quantengravitation.",
+        "pt": "Em 17 de novembro de 2026 a Anthropic publicou um texto de pesquisa descrevendo como o Claude resolveu dois problemas em aberto da física de buracos negros, na busca de uma teoria da gravidade quântica.",
+        "ru": "17 ноября 2026 года Anthropic опубликовала исследовательский материал о том, как Claude решила две открытые задачи физики чёрных дыр в поисках теории квантовой гравитации."
+      }
+    },
+    {
+      "id": "anthropic-vault-particles",
+      "type": "paper",
+      "status": "released",
+      "lab": "anthropic",
+      "date": "2026-11-04",
+      "name": "Investigating vault particles with Claude",
+      "source": {
+        "title": "Investigating vault particles with Claude",
+        "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "On 4 November 2026 Anthropic published a research post on investigating vault particles with Claude, describing how Claude helped at each step of the work.",
+        "zh-Hans": "2026 年 11 月 4 日，Anthropic 发布研究文章，介绍与 Claude 一起研究 vault 颗粒，并说明 Claude 在各步骤中的协助。",
+        "zh-Hant": "2026 年 11 月 4 日，Anthropic 發布研究文章，介紹與 Claude 一起研究 vault 顆粒，並說明 Claude 在各步驟中的協助。",
+        "ja": "Anthropic は 2026 年 11 月 4 日、Claude と共に vault 粒子を調べた研究記事を公開し、各段階で Claude がどう助けたかを述べています。",
+        "ko": "Anthropic는 2026년 11월 4일 Claude와 함께 vault 입자를 조사한 연구 글을 공개하며, 각 단계에서 Claude가 어떻게 도왔는지 설명합니다.",
+        "es": "El 4 de noviembre de 2026 Anthropic publicó un artículo sobre la investigación de partículas vault con Claude, y cómo Claude ayudó en cada paso.",
+        "fr": "Le 4 novembre 2026, Anthropic a publié un article de recherche sur l’étude des particules vault avec Claude, et sur l’aide apportée par Claude à chaque étape.",
+        "de": "Am 4. November 2026 veröffentlichte Anthropic einen Forschungsbeitrag zur Untersuchung von Vault-Partikeln mit Claude und dazu, wie Claude in jedem Schritt geholfen hat.",
+        "pt": "Em 4 de novembro de 2026 a Anthropic publicou um texto de pesquisa sobre a investigação de partículas vault com o Claude, e como ele ajudou em cada etapa.",
+        "ru": "4 ноября 2026 года Anthropic опубликовала исследование о работе с vault-частицами вместе с Claude и о том, как модель помогала на каждом шаге."
+      }
+    },
+    {
+      "id": "hf-kimi-k3-1-pro",
+      "type": "weights",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-11-02",
+      "name": "Kimi-K3.1-Pro (open weights)",
+      "source": {
+        "title": "Kimi-K3.1-Pro (open weights)",
+        "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Moonshot listed Kimi-K3.1-Pro on Hugging Face on 2 November 2026 as an official open-weights image-text model under the moonshotai organization.",
+        "zh-Hans": "Moonshot 于 2026 年 11 月 2 日在 Hugging Face（moonshotai 组织）发布官方开源权重模型 Kimi-K3.1-Pro，面向图文输入。",
+        "zh-Hant": "Moonshot 於 2026 年 11 月 2 日在 Hugging Face（moonshotai 組織）發布官方開源權重模型 Kimi-K3.1-Pro，面向圖文輸入。",
+        "ja": "Moonshot は 2026 年 11 月 2 日、Hugging Face の moonshotai 組織で公式オープンウェイトの画像・テキストモデル Kimi-K3.1-Pro を公開しました。",
+        "ko": "Moonshot은 2026년 11월 2일 Hugging Face moonshotai 조직에 공식 오픈 웨이트 이미지-텍스트 모델 Kimi-K3.1-Pro를 올렸습니다.",
+        "es": "Moonshot publicó Kimi-K3.1-Pro en Hugging Face el 2 de noviembre de 2026, como modelo oficial de pesos abiertos imagen-texto en la organización moonshotai.",
+        "fr": "Moonshot a publié Kimi-K3.1-Pro sur Hugging Face le 2 novembre 2026, modèle officiel à poids ouverts image-texte sous l’organisation moonshotai.",
+        "de": "Moonshot stellte Kimi-K3.1-Pro am 2. November 2026 auf Hugging Face unter moonshotai als offizielles Open-Weights-Modell für Bild und Text bereit.",
+        "pt": "A Moonshot publicou o Kimi-K3.1-Pro no Hugging Face em 2 de novembro de 2026, como modelo oficial de pesos abertos imagem-texto na organização moonshotai.",
+        "ru": "2 ноября 2026 года Moonshot разместила Kimi-K3.1-Pro на Hugging Face в организации moonshotai — официальные открытые веса модели для изображения и текста."
+      }
+    },
+    {
+      "id": "hf-minimax-h3-image",
+      "type": "weights",
+      "status": "released",
+      "lab": "minimax",
+      "date": "2026-11-03",
+      "name": "MiniMax-H3-Image (open weights)",
+      "source": {
+        "title": "MiniMax-H3-Image (open weights)",
+        "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "MiniMax listed MiniMax-H3-Image on Hugging Face on 3 November 2026 as an official open-weights text-to-image model under the MiniMaxAI organization.",
+        "zh-Hans": "MiniMax 于 2026 年 11 月 3 日在 Hugging Face（MiniMaxAI 组织）发布官方开源权重文生图模型 MiniMax-H3-Image。",
+        "zh-Hant": "MiniMax 於 2026 年 11 月 3 日在 Hugging Face（MiniMaxAI 組織）發布官方開源權重文生圖模型 MiniMax-H3-Image。",
+        "ja": "MiniMax は 2026 年 11 月 3 日、Hugging Face の MiniMaxAI 組織で公式オープンウェイトの text-to-image モデル MiniMax-H3-Image を公開しました。",
+        "ko": "MiniMax는 2026년 11월 3일 Hugging Face MiniMaxAI 조직에 공식 오픈 웨이트 텍스트-이미지 모델 MiniMax-H3-Image를 올렸습니다.",
+        "es": "MiniMax publicó MiniMax-H3-Image en Hugging Face el 3 de noviembre de 2026, como modelo oficial de pesos abiertos de texto a imagen en MiniMaxAI.",
+        "fr": "MiniMax a publié MiniMax-H3-Image sur Hugging Face le 3 novembre 2026, modèle officiel à poids ouverts texte-vers-image sous MiniMaxAI.",
+        "de": "MiniMax stellte MiniMax-H3-Image am 3. November 2026 auf Hugging Face unter MiniMaxAI als offizielles Open-Weights-Text-zu-Bild-Modell bereit.",
+        "pt": "A MiniMax publicou o MiniMax-H3-Image no Hugging Face em 3 de novembro de 2026, como modelo oficial de pesos abertos texto-para-imagem na organização MiniMaxAI.",
+        "ru": "3 ноября 2026 года MiniMax разместила MiniMax-H3-Image на Hugging Face в организации MiniMaxAI — официальные открытые веса модели текст-изображение."
+      }
+    },
+    {
+      "id": "hf-minimax-m3-1-flash",
+      "type": "weights",
+      "status": "released",
+      "lab": "minimax",
+      "date": "2026-10-17",
+      "name": "MiniMax-M3.1-Flash (open weights)",
+      "source": {
+        "title": "MiniMax-M3.1-Flash (open weights)",
+        "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "MiniMax listed MiniMax-M3.1-Flash on Hugging Face on 17 October 2026 as an official open-weights image-text model under MiniMaxAI.",
+        "zh-Hans": "MiniMax 于 2026 年 10 月 17 日在 Hugging Face（MiniMaxAI）发布官方开源权重图文模型 MiniMax-M3.1-Flash。",
+        "zh-Hant": "MiniMax 於 2026 年 10 月 17 日在 Hugging Face（MiniMaxAI）發布官方開源權重圖文模型 MiniMax-M3.1-Flash。",
+        "ja": "MiniMax は 2026 年 10 月 17 日、Hugging Face の MiniMaxAI で公式オープンウェイトの画像・テキストモデル MiniMax-M3.1-Flash を公開しました。",
+        "ko": "MiniMax는 2026년 10월 17일 Hugging Face MiniMaxAI에 공식 오픈 웨이트 이미지-텍스트 모델 MiniMax-M3.1-Flash를 올렸습니다.",
+        "es": "MiniMax publicó MiniMax-M3.1-Flash en Hugging Face el 17 de octubre de 2026, como modelo oficial de pesos abiertos imagen-texto en MiniMaxAI.",
+        "fr": "MiniMax a publié MiniMax-M3.1-Flash sur Hugging Face le 17 octobre 2026, modèle officiel à poids ouverts image-texte sous MiniMaxAI.",
+        "de": "MiniMax stellte MiniMax-M3.1-Flash am 17. Oktober 2026 auf Hugging Face unter MiniMaxAI als offizielles Open-Weights-Modell für Bild und Text bereit.",
+        "pt": "A MiniMax publicou o MiniMax-M3.1-Flash no Hugging Face em 17 de outubro de 2026, como modelo oficial de pesos abertos imagem-texto na MiniMaxAI.",
+        "ru": "17 октября 2026 года MiniMax разместила MiniMax-M3.1-Flash на Hugging Face в MiniMaxAI — официальные открытые веса модели для изображения и текста."
+      }
+    },
+    {
+      "id": "hf-deepseek-v4-1-flash-1017",
+      "type": "weights",
+      "status": "released",
+      "lab": "deepseek",
+      "date": "2026-10-17",
+      "name": "DeepSeek-V4.1-Flash-1017 (open weights)",
+      "source": {
+        "title": "DeepSeek-V4.1-Flash-1017 (open weights)",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "DeepSeek listed DeepSeek-V4.1-Flash-1017 on Hugging Face on 17 October 2026 as an official open-weights image-text checkpoint under deepseek-ai.",
+        "zh-Hans": "DeepSeek 于 2026 年 10 月 17 日在 Hugging Face（deepseek-ai）发布官方开源权重图文模型检查点 DeepSeek-V4.1-Flash-1017。",
+        "zh-Hant": "DeepSeek 於 2026 年 10 月 17 日在 Hugging Face（deepseek-ai）發布官方開源權重圖文模型檢查點 DeepSeek-V4.1-Flash-1017。",
+        "ja": "DeepSeek は 2026 年 10 月 17 日、Hugging Face の deepseek-ai で公式オープンウェイトの画像・テキストチェックポイント DeepSeek-V4.1-Flash-1017 を公開しました。",
+        "ko": "DeepSeek는 2026년 10월 17일 Hugging Face deepseek-ai에 공식 오픈 웨이트 이미지-텍스트 체크포인트 DeepSeek-V4.1-Flash-1017을 올렸습니다.",
+        "es": "DeepSeek publicó DeepSeek-V4.1-Flash-1017 en Hugging Face el 17 de octubre de 2026, como checkpoint oficial de pesos abiertos imagen-texto en deepseek-ai.",
+        "fr": "DeepSeek a publié DeepSeek-V4.1-Flash-1017 sur Hugging Face le 17 octobre 2026, point de contrôle officiel à poids ouverts image-texte sous deepseek-ai.",
+        "de": "DeepSeek stellte DeepSeek-V4.1-Flash-1017 am 17. Oktober 2026 auf Hugging Face unter deepseek-ai als offiziellen Open-Weights-Checkpoint für Bild und Text bereit.",
+        "pt": "A DeepSeek publicou o DeepSeek-V4.1-Flash-1017 no Hugging Face em 17 de outubro de 2026, como checkpoint oficial de pesos abertos imagem-texto em deepseek-ai.",
+        "ru": "17 октября 2026 года DeepSeek разместила DeepSeek-V4.1-Flash-1017 на Hugging Face в deepseek-ai — официальный открытый чекпоинт модели для изображения и текста."
+      }
+    },
+    {
+      "id": "hf-qwen-image-2-1",
+      "type": "weights",
+      "status": "released",
+      "lab": "qwen",
+      "date": "2026-09-14",
+      "name": "Qwen-Image-2.1 (open weights)",
+      "source": {
+        "title": "Qwen-Image-2.1 (open weights)",
+        "url": "https://huggingface.co/Qwen/Qwen-Image-2.1"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Alibaba’s Qwen org listed Qwen-Image-2.1 on Hugging Face on 14 September 2026 as an official open-weights text-to-image model.",
+        "zh-Hans": "阿里云 Qwen 组织于 2026 年 9 月 14 日在 Hugging Face 发布官方开源权重文生图模型 Qwen-Image-2.1。",
+        "zh-Hant": "阿里雲 Qwen 組織於 2026 年 9 月 14 日在 Hugging Face 發布官方開源權重文生圖模型 Qwen-Image-2.1。",
+        "ja": "Alibaba の Qwen 組織は 2026 年 9 月 14 日、Hugging Face で公式オープンウェイトの text-to-image モデル Qwen-Image-2.1 を公開しました。",
+        "ko": "알리바바 Qwen 조직은 2026년 9월 14일 Hugging Face에 공식 오픈 웨이트 텍스트-이미지 모델 Qwen-Image-2.1을 올렸습니다.",
+        "es": "La organización Qwen de Alibaba publicó Qwen-Image-2.1 en Hugging Face el 14 de septiembre de 2026, como modelo oficial de pesos abiertos de texto a imagen.",
+        "fr": "L’organisation Qwen d’Alibaba a publié Qwen-Image-2.1 sur Hugging Face le 14 septembre 2026, modèle officiel à poids ouverts texte-vers-image.",
+        "de": "Alibabas Qwen-Organisation stellte Qwen-Image-2.1 am 14. September 2026 auf Hugging Face als offizielles Open-Weights-Text-zu-Bild-Modell bereit.",
+        "pt": "A organização Qwen da Alibaba publicou o Qwen-Image-2.1 no Hugging Face em 14 de setembro de 2026, como modelo oficial de pesos abertos texto-para-imagem.",
+        "ru": "14 сентября 2026 года организация Qwen (Alibaba) разместила Qwen-Image-2.1 на Hugging Face — официальные открытые веса модели текст-изображение."
+      }
+    },
+    {
+      "id": "hf-qwen-image-2-1-turbo",
+      "type": "weights",
+      "status": "released",
+      "lab": "qwen",
+      "date": "2026-10-09",
+      "name": "Qwen-Image-2.1-Turbo (open weights)",
+      "source": {
+        "title": "Qwen-Image-2.1-Turbo (open weights)",
+        "url": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Alibaba’s Qwen org listed Qwen-Image-2.1-Turbo on Hugging Face on 9 October 2026 as an official open-weights text-to-image model.",
+        "zh-Hans": "阿里云 Qwen 组织于 2026 年 10 月 9 日在 Hugging Face 发布官方开源权重文生图模型 Qwen-Image-2.1-Turbo。",
+        "zh-Hant": "阿里雲 Qwen 組織於 2026 年 10 月 9 日在 Hugging Face 發布官方開源權重文生圖模型 Qwen-Image-2.1-Turbo。",
+        "ja": "Alibaba の Qwen 組織は 2026 年 10 月 9 日、Hugging Face で公式オープンウェイトの text-to-image モデル Qwen-Image-2.1-Turbo を公開しました。",
+        "ko": "알리바바 Qwen 조직은 2026년 10월 9일 Hugging Face에 공식 오픈 웨이트 텍스트-이미지 모델 Qwen-Image-2.1-Turbo를 올렸습니다.",
+        "es": "La organización Qwen de Alibaba publicó Qwen-Image-2.1-Turbo en Hugging Face el 9 de octubre de 2026, como modelo oficial de pesos abiertos de texto a imagen.",
+        "fr": "L’organisation Qwen d’Alibaba a publié Qwen-Image-2.1-Turbo sur Hugging Face le 9 octobre 2026, modèle officiel à poids ouverts texte-vers-image.",
+        "de": "Alibabas Qwen-Organisation stellte Qwen-Image-2.1-Turbo am 9. Oktober 2026 auf Hugging Face als offizielles Open-Weights-Text-zu-Bild-Modell bereit.",
+        "pt": "A organização Qwen da Alibaba publicou o Qwen-Image-2.1-Turbo no Hugging Face em 9 de outubro de 2026, como modelo oficial de pesos abertos texto-para-imagem.",
+        "ru": "9 октября 2026 года организация Qwen (Alibaba) разместила Qwen-Image-2.1-Turbo на Hugging Face — официальные открытые веса модели текст-изображение."
+      }
+    },
+    {
+      "id": "hf-embeddinggemma-2",
+      "type": "weights",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-09-14",
+      "name": "EmbeddingGemma 2 (open weights)",
+      "source": {
+        "title": "EmbeddingGemma 2 (open weights)",
+        "url": "https://huggingface.co/google/embeddinggemma-2"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Google listed embeddinggemma-2 on Hugging Face on 14 September 2026 as an official open-weights embedding model under the google organization.",
+        "zh-Hans": "Google 于 2026 年 9 月 14 日在 Hugging Face（google 组织）发布官方开源权重嵌入模型 embeddinggemma-2。",
+        "zh-Hant": "Google 於 2026 年 9 月 14 日在 Hugging Face（google 組織）發布官方開源權重嵌入模型 embeddinggemma-2。",
+        "ja": "Google は 2026 年 9 月 14 日、Hugging Face の google 組織で公式オープンウェイトの埋め込みモデル embeddinggemma-2 を公開しました。",
+        "ko": "Google은 2026년 9월 14일 Hugging Face google 조직에 공식 오픈 웨이트 임베딩 모델 embeddinggemma-2를 올렸습니다.",
+        "es": "Google publicó embeddinggemma-2 en Hugging Face el 14 de septiembre de 2026, como modelo oficial de pesos abiertos de embeddings en la organización google.",
+        "fr": "Google a publié embeddinggemma-2 sur Hugging Face le 14 septembre 2026, modèle officiel d’embeddings à poids ouverts sous l’organisation google.",
+        "de": "Google stellte embeddinggemma-2 am 14. September 2026 auf Hugging Face unter der Organisation google als offizielles Open-Weights-Einbettungsmodell bereit.",
+        "pt": "A Google publicou o embeddinggemma-2 no Hugging Face em 14 de setembro de 2026, como modelo oficial de pesos abertos de embeddings na organização google.",
+        "ru": "14 сентября 2026 года Google разместила embeddinggemma-2 на Hugging Face в организации google — официальные открытые веса модели эмбеддингов."
+      }
+    },
+    {
+      "id": "hf-microsoft-aion-1-0",
+      "type": "weights",
+      "status": "released",
+      "lab": "microsoft",
+      "date": "2026-11-18",
+      "name": "Aion-1.0-Instruct-2.3B (open weights)",
+      "source": {
+        "title": "Aion-1.0-Instruct-2.3B (open weights)",
+        "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Microsoft listed Aion-1.0-Instruct-2.3B on Hugging Face on 18 November 2026 as an official open-weights text-generation model.",
+        "zh-Hans": "Microsoft 于 2026 年 11 月 18 日在 Hugging Face 发布官方开源权重文本生成模型 Aion-1.0-Instruct-2.3B。",
+        "zh-Hant": "Microsoft 於 2026 年 11 月 18 日在 Hugging Face 發布官方開源權重文本生成模型 Aion-1.0-Instruct-2.3B。",
+        "ja": "Microsoft は 2026 年 11 月 18 日、Hugging Face で公式オープンウェイトのテキスト生成モデル Aion-1.0-Instruct-2.3B を公開しました。",
+        "ko": "Microsoft는 2026년 11월 18일 Hugging Face에 공식 오픈 웨이트 텍스트 생성 모델 Aion-1.0-Instruct-2.3B를 올렸습니다.",
+        "es": "Microsoft publicó Aion-1.0-Instruct-2.3B en Hugging Face el 18 de noviembre de 2026, como modelo oficial de pesos abiertos de generación de texto.",
+        "fr": "Microsoft a publié Aion-1.0-Instruct-2.3B sur Hugging Face le 18 novembre 2026, modèle officiel à poids ouverts pour la génération de texte.",
+        "de": "Microsoft stellte Aion-1.0-Instruct-2.3B am 18. November 2026 auf Hugging Face als offizielles Open-Weights-Textgenerierungsmodell bereit.",
+        "pt": "A Microsoft publicou o Aion-1.0-Instruct-2.3B no Hugging Face em 18 de novembro de 2026, como modelo oficial de pesos abertos para geração de texto.",
+        "ru": "18 ноября 2026 года Microsoft разместила Aion-1.0-Instruct-2.3B на Hugging Face — официальные открытые веса модели генерации текста."
       }
     }
   ]

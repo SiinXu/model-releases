@@ -27,6 +27,19 @@
     if (vars) for (const [k, v] of Object.entries(vars)) s = s.replaceAll("{" + k + "}", String(v));
     return s;
   }
+  const TYPE_KEYS = {
+    model: "typeModel",
+    event: "typeEvent",
+    benchmark: "typeBenchmark",
+    price: "typePrice",
+    weights: "typeWeights",
+    deprecation: "typeDeprecation",
+    keynote: "typeKeynote",
+    paper: "typePaper",
+  };
+  function typeLabelOf(typ) {
+    return t(TYPE_KEYS[typ] || "typeModel");
+  }
   function labName(id) {
     return (S.labs && S.labs[id]) || id;
   }
@@ -493,13 +506,13 @@
     const d = formatCardDate(e.date);
     const badge = "badge badge-" + e.status;
     const statusLabel = e.status === "released" ? t("statusReleased") : e.status === "upcoming" ? t("statusUpcoming") : t("statusRumor");
-    const typeLabel = e.type === "event" ? t("typeEvent") : t("typeModel");
+    const typeLabel = typeLabelOf(e.type);
     const summary = size === "sm" ? "" : "<p>" + escapeHtml(summaryOf(e)) + "</p>";
     const when = e.undated
       ? '<div class="when is-undated"><span class="mon">' + escapeHtml(t("noOfficialDate")) + '</span><span class="mon">' + escapeHtml(t("announcedOn", { date: d.mon })) + "</span></div>"
       : '<div class="when"><span class="num">' + escapeHtml(d.num) + '</span><span class="mon">' + escapeHtml(d.mon) + "</span></div>";
     return (
-      '<article class="tile tile-' + size + toneClass(e, size) + ' card" data-id="' + escapeAttr(e.id) + '">' +
+      '<article class="tile tile-' + size + toneClass(e, size) + ' card" data-id="' + escapeAttr(e.id) + '" data-type="' + escapeAttr(e.type || '') + '">' +
       '<a class="card-link" href="' + entryHref(e.id) + '" data-id="' + escapeAttr(e.id) + '"><span class="visually-hidden">' + escapeHtml(e.name) + "</span></a>" +
       '<div class="tile-art">' + markSvg(e.id, e.status) + "</div>" +
       '<div class="tile-body">' + when +
@@ -580,7 +593,7 @@
         html += '<div class="day-tile' + (isToday ? " is-today" : "") + '"><div class="day-num">' + day + "</div>";
         for (const item of items) {
           const spanCls = item.isSpan ? " day-item is-span" + (item.isStart ? " is-span-start" : "") : " day-item";
-          html += '<button type="button" class="' + spanCls.trim() + '" data-id="' + escapeAttr(item.e.id) + '">' + escapeHtml(item.e.name) + "</button>";
+          html += '<button type="button" class="' + spanCls.trim() + '" data-id="' + escapeAttr(item.e.id) + '" data-type="' + escapeAttr(item.e.type || '') + '">' + escapeHtml(item.e.name) + "</button>";
         }
         html += "</div>";
       } else if (inMonth) {
@@ -641,7 +654,7 @@
     const d = formatCardDate(e.date);
     const end = e.endDate ? " – " + e.endDate : "";
     const statusLabel = e.status === "released" ? t("statusReleased") : e.status === "upcoming" ? t("statusUpcoming") : t("statusRumor");
-    const typeLabel = e.type === "event" ? t("typeEvent") : t("typeModel");
+    const typeLabel = typeLabelOf(e.type);
     const loc = locationOf(e);
     let reviews = "";
     if (e.type === "model") {
