@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T23:51:31.772Z",
+  "updatedAt": "2026-12-03T23:44:58.423Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -2295,6 +2295,213 @@
         "de": "Offizielle Quelle: microsoft/UserLM-2.0",
         "pt": "Fonte oficial: microsoft/UserLM-2.0",
         "ru": "Официальный источник: microsoft/UserLM-2.0"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-google-medgemma-2-26b-a4b-it",
+      "type": "weights",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-01",
+      "name": "medgemma-2-26B-A4B-it (open weights)",
+      "source": {
+        "title": "google/medgemma-2-26B-A4B-it",
+        "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: google/medgemma-2-26B-A4B-it",
+        "zh-Hans": "官方来源：google/medgemma-2-26B-A4B-it",
+        "zh-Hant": "官方來源：google/medgemma-2-26B-A4B-it",
+        "ja": "公式情報： google/medgemma-2-26B-A4B-it",
+        "ko": "공식 출처: google/medgemma-2-26B-A4B-it",
+        "es": "Fuente oficial: google/medgemma-2-26B-A4B-it",
+        "fr": "Source officielle : google/medgemma-2-26B-A4B-it",
+        "de": "Offizielle Quelle: google/medgemma-2-26B-A4B-it",
+        "pt": "Fonte oficial: google/medgemma-2-26B-A4B-it",
+        "ru": "Официальный источник: google/medgemma-2-26B-A4B-it"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-google-medgemma-2-e4b-it",
+      "type": "weights",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-01",
+      "name": "medgemma-2-E4B-it (open weights)",
+      "source": {
+        "title": "google/medgemma-2-E4B-it",
+        "url": "https://huggingface.co/google/medgemma-2-E4B-it"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: google/medgemma-2-E4B-it",
+        "zh-Hans": "官方来源：google/medgemma-2-E4B-it",
+        "zh-Hant": "官方來源：google/medgemma-2-E4B-it",
+        "ja": "公式情報： google/medgemma-2-E4B-it",
+        "ko": "공식 출처: google/medgemma-2-E4B-it",
+        "es": "Fuente oficial: google/medgemma-2-E4B-it",
+        "fr": "Source officielle : google/medgemma-2-E4B-it",
+        "de": "Offizielle Quelle: google/medgemma-2-E4B-it",
+        "pt": "Fonte oficial: google/medgemma-2-E4B-it",
+        "ru": "Официальный источник: google/medgemma-2-E4B-it"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-03t10-17-14-869z-moonshot-kimi-k3-1-pro-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-03",
+      "name": "Price change: Kimi K3.1 Pro",
+      "source": {
+        "title": "Price change: Kimi K3.1 Pro",
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K3.1 Pro (-36.8%)",
+        "zh-Hans": "官方来源：Price change: Kimi K3.1 Pro (-36.8%)",
+        "zh-Hant": "官方來源：Price change: Kimi K3.1 Pro (-36.8%)",
+        "ja": "公式情報： Price change: Kimi K3.1 Pro (-36.8%)",
+        "ko": "공식 출처: Price change: Kimi K3.1 Pro (-36.8%)",
+        "es": "Fuente oficial: Price change: Kimi K3.1 Pro (-36.8%)",
+        "fr": "Source officielle : Price change: Kimi K3.1 Pro (-36.8%)",
+        "de": "Offizielle Quelle: Price change: Kimi K3.1 Pro (-36.8%)",
+        "pt": "Fonte oficial: Price change: Kimi K3.1 Pro (-36.8%)",
+        "ru": "Официальный источник: Price change: Kimi K3.1 Pro (-36.8%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-03t10-17-14-869z-moonshot-kimi-k3-1-pro-price-decrease-cached-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-03",
+      "name": "Price change: Kimi K3.1 Pro",
+      "source": {
+        "title": "Price change: Kimi K3.1 Pro",
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K3.1 Pro (-10%)",
+        "zh-Hans": "官方来源：Price change: Kimi K3.1 Pro (-10%)",
+        "zh-Hant": "官方來源：Price change: Kimi K3.1 Pro (-10%)",
+        "ja": "公式情報： Price change: Kimi K3.1 Pro (-10%)",
+        "ko": "공식 출처: Price change: Kimi K3.1 Pro (-10%)",
+        "es": "Fuente oficial: Price change: Kimi K3.1 Pro (-10%)",
+        "fr": "Source officielle : Price change: Kimi K3.1 Pro (-10%)",
+        "de": "Offizielle Quelle: Price change: Kimi K3.1 Pro (-10%)",
+        "pt": "Fonte oficial: Price change: Kimi K3.1 Pro (-10%)",
+        "ru": "Официальный источник: Price change: Kimi K3.1 Pro (-10%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-03t09-17-14-960z-moonshot-kimi-k3-1-pro-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-03",
+      "name": "Price change: Kimi K3.1 Pro",
+      "source": {
+        "title": "Price change: Kimi K3.1 Pro",
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K3.1 Pro (-13.3%)",
+        "zh-Hans": "官方来源：Price change: Kimi K3.1 Pro (-13.3%)",
+        "zh-Hant": "官方來源：Price change: Kimi K3.1 Pro (-13.3%)",
+        "ja": "公式情報： Price change: Kimi K3.1 Pro (-13.3%)",
+        "ko": "공식 출처: Price change: Kimi K3.1 Pro (-13.3%)",
+        "es": "Fuente oficial: Price change: Kimi K3.1 Pro (-13.3%)",
+        "fr": "Source officielle : Price change: Kimi K3.1 Pro (-13.3%)",
+        "de": "Offizielle Quelle: Price change: Kimi K3.1 Pro (-13.3%)",
+        "pt": "Fonte oficial: Price change: Kimi K3.1 Pro (-13.3%)",
+        "ru": "Официальный источник: Price change: Kimi K3.1 Pro (-13.3%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-03t00-17-14-916z-moonshot-kimi-k2-5-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-03",
+      "name": "Price change: Kimi K2.5",
+      "source": {
+        "title": "Price change: Kimi K2.5",
+        "url": "https://openrouter.ai/moonshotai/kimi-k2.5"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K2.5 (-16.7%)",
+        "zh-Hans": "官方来源：Price change: Kimi K2.5 (-16.7%)",
+        "zh-Hant": "官方來源：Price change: Kimi K2.5 (-16.7%)",
+        "ja": "公式情報： Price change: Kimi K2.5 (-16.7%)",
+        "ko": "공식 출처: Price change: Kimi K2.5 (-16.7%)",
+        "es": "Fuente oficial: Price change: Kimi K2.5 (-16.7%)",
+        "fr": "Source officielle : Price change: Kimi K2.5 (-16.7%)",
+        "de": "Offizielle Quelle: Price change: Kimi K2.5 (-16.7%)",
+        "pt": "Fonte oficial: Price change: Kimi K2.5 (-16.7%)",
+        "ru": "Официальный источник: Price change: Kimi K2.5 (-16.7%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-03t00-17-14-916z-moonshot-kimi-k2-5-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-03",
+      "name": "Price change: Kimi K2.5",
+      "source": {
+        "title": "Price change: Kimi K2.5",
+        "url": "https://openrouter.ai/moonshotai/kimi-k2.5"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K2.5 (-16.7%)",
+        "zh-Hans": "官方来源：Price change: Kimi K2.5 (-16.7%)",
+        "zh-Hant": "官方來源：Price change: Kimi K2.5 (-16.7%)",
+        "ja": "公式情報： Price change: Kimi K2.5 (-16.7%)",
+        "ko": "공식 출처: Price change: Kimi K2.5 (-16.7%)",
+        "es": "Fuente oficial: Price change: Kimi K2.5 (-16.7%)",
+        "fr": "Source officielle : Price change: Kimi K2.5 (-16.7%)",
+        "de": "Offizielle Quelle: Price change: Kimi K2.5 (-16.7%)",
+        "pt": "Fonte oficial: Price change: Kimi K2.5 (-16.7%)",
+        "ru": "Официальный источник: Price change: Kimi K2.5 (-16.7%)"
       },
       "auto": true
     }
