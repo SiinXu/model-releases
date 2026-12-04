@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:44:58.423Z",
+  "updatedAt": "2026-12-04T12:55:46.954Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -2502,6 +2502,94 @@
         "de": "Offizielle Quelle: Price change: Kimi K2.5 (-16.7%)",
         "pt": "Fonte oficial: Price change: Kimi K2.5 (-16.7%)",
         "ru": "Официальный источник: Price change: Kimi K2.5 (-16.7%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-qwen-qwen4-35b-a3b",
+      "type": "weights",
+      "status": "released",
+      "lab": "qwen",
+      "date": "2026-12-03",
+      "name": "Qwen4-35B-A3B (open weights)",
+      "source": {
+        "title": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: Qwen/Qwen4-35B-A3B",
+        "zh-Hans": "官方来源：Qwen/Qwen4-35B-A3B",
+        "zh-Hant": "官方來源：Qwen/Qwen4-35B-A3B",
+        "ja": "公式情報： Qwen/Qwen4-35B-A3B",
+        "ko": "공식 출처: Qwen/Qwen4-35B-A3B",
+        "es": "Fuente oficial: Qwen/Qwen4-35B-A3B",
+        "fr": "Source officielle : Qwen/Qwen4-35B-A3B",
+        "de": "Offizielle Quelle: Qwen/Qwen4-35B-A3B",
+        "pt": "Fonte oficial: Qwen/Qwen4-35B-A3B",
+        "ru": "Официальный источник: Qwen/Qwen4-35B-A3B"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-04t05-17-14-957z-qwen-qwen4-35b-a3b-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "qwen",
+      "date": "2026-12-04",
+      "name": "Price change: qwen4-35b-a3b",
+      "source": {
+        "title": "Price change: qwen4-35b-a3b",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: qwen4-35b-a3b (-25%)",
+        "zh-Hans": "官方来源：Price change: qwen4-35b-a3b (-25%)",
+        "zh-Hant": "官方來源：Price change: qwen4-35b-a3b (-25%)",
+        "ja": "公式情報： Price change: qwen4-35b-a3b (-25%)",
+        "ko": "공식 출처: Price change: qwen4-35b-a3b (-25%)",
+        "es": "Fuente oficial: Price change: qwen4-35b-a3b (-25%)",
+        "fr": "Source officielle : Price change: qwen4-35b-a3b (-25%)",
+        "de": "Offizielle Quelle: Price change: qwen4-35b-a3b (-25%)",
+        "pt": "Fonte oficial: Price change: qwen4-35b-a3b (-25%)",
+        "ru": "Официальный источник: Price change: qwen4-35b-a3b (-25%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-04t05-17-14-957z-qwen-qwen4-35b-a3b-new-free-quota-na",
+      "type": "price",
+      "status": "released",
+      "lab": "qwen",
+      "date": "2026-12-04",
+      "name": "Quota change: qwen4-35b-a3b",
+      "source": {
+        "title": "Quota change: qwen4-35b-a3b",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Quota change: qwen4-35b-a3b",
+        "zh-Hans": "官方来源：Quota change: qwen4-35b-a3b",
+        "zh-Hant": "官方來源：Quota change: qwen4-35b-a3b",
+        "ja": "公式情報： Quota change: qwen4-35b-a3b",
+        "ko": "공식 출처: Quota change: qwen4-35b-a3b",
+        "es": "Fuente oficial: Quota change: qwen4-35b-a3b",
+        "fr": "Source officielle : Quota change: qwen4-35b-a3b",
+        "de": "Offizielle Quelle: Quota change: qwen4-35b-a3b",
+        "pt": "Fonte oficial: Quota change: qwen4-35b-a3b",
+        "ru": "Официальный источник: Quota change: qwen4-35b-a3b"
       },
       "auto": true
     }
