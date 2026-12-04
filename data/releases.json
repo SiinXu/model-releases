@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:55:46.954Z",
+  "updatedAt": "2026-12-04T21:23:09.719Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -2590,6 +2590,99 @@
         "de": "Offizielle Quelle: Quota change: qwen4-35b-a3b",
         "pt": "Fonte oficial: Quota change: qwen4-35b-a3b",
         "ru": "Официальный источник: Quota change: qwen4-35b-a3b"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-04t20-17-14-904z-moonshot-kimi-k2-5-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-04",
+      "name": "Price change: Kimi K2.5",
+      "source": {
+        "title": "Price change: Kimi K2.5",
+        "url": "https://openrouter.ai/moonshotai/kimi-k2.5"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K2.5 (-16.7%)",
+        "zh-Hans": "官方来源：Price change: Kimi K2.5 (-16.7%)",
+        "zh-Hant": "官方來源：Price change: Kimi K2.5 (-16.7%)",
+        "ja": "公式情報： Price change: Kimi K2.5 (-16.7%)",
+        "ko": "공식 출처: Price change: Kimi K2.5 (-16.7%)",
+        "es": "Fuente oficial: Price change: Kimi K2.5 (-16.7%)",
+        "fr": "Source officielle : Price change: Kimi K2.5 (-16.7%)",
+        "de": "Offizielle Quelle: Price change: Kimi K2.5 (-16.7%)",
+        "pt": "Fonte oficial: Price change: Kimi K2.5 (-16.7%)",
+        "ru": "Официальный источник: Price change: Kimi K2.5 (-16.7%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-04t20-17-14-904z-moonshot-kimi-k2-5-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-04",
+      "name": "Price change: Kimi K2.5",
+      "source": {
+        "title": "Price change: Kimi K2.5",
+        "url": "https://openrouter.ai/moonshotai/kimi-k2.5"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K2.5 (-16.7%)",
+        "zh-Hans": "官方来源：Price change: Kimi K2.5 (-16.7%)",
+        "zh-Hant": "官方來源：Price change: Kimi K2.5 (-16.7%)",
+        "ja": "公式情報： Price change: Kimi K2.5 (-16.7%)",
+        "ko": "공식 출처: Price change: Kimi K2.5 (-16.7%)",
+        "es": "Fuente oficial: Price change: Kimi K2.5 (-16.7%)",
+        "fr": "Source officielle : Price change: Kimi K2.5 (-16.7%)",
+        "de": "Offizielle Quelle: Price change: Kimi K2.5 (-16.7%)",
+        "pt": "Fonte oficial: Price change: Kimi K2.5 (-16.7%)",
+        "ru": "Официальный источник: Price change: Kimi K2.5 (-16.7%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-04t19-17-14-883z-moonshot-kimi-k3-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-04",
+      "name": "Price change: Kimi K3",
+      "source": {
+        "title": "Price change: Kimi K3",
+        "url": "https://openrouter.ai/moonshotai/kimi-k3"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K3 (-0.6%)",
+        "zh-Hans": "官方来源：Price change: Kimi K3 (-0.6%)",
+        "zh-Hant": "官方來源：Price change: Kimi K3 (-0.6%)",
+        "ja": "公式情報： Price change: Kimi K3 (-0.6%)",
+        "ko": "공식 출처: Price change: Kimi K3 (-0.6%)",
+        "es": "Fuente oficial: Price change: Kimi K3 (-0.6%)",
+        "fr": "Source officielle : Price change: Kimi K3 (-0.6%)",
+        "de": "Offizielle Quelle: Price change: Kimi K3 (-0.6%)",
+        "pt": "Fonte oficial: Price change: Kimi K3 (-0.6%)",
+        "ru": "Официальный источник: Price change: Kimi K3 (-0.6%)"
       },
       "auto": true
     }
