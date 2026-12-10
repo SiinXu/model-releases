@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:37:12.566Z",
+  "updatedAt": "2026-12-10T00:35:40.022Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -2745,6 +2745,99 @@
         "de": "Offizielle Quelle: Price change: qwen3.7-text-embedding (-1.4%)",
         "pt": "Fonte oficial: Price change: qwen3.7-text-embedding (-1.4%)",
         "ru": "Официальный источник: Price change: qwen3.7-text-embedding (-1.4%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-09t21-17-14-814z-together-glm-5-3-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "other",
+      "date": "2026-12-09",
+      "name": "Price change: GLM-5.3",
+      "source": {
+        "title": "Price change: GLM-5.3",
+        "url": "https://www.together.ai/pricing"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: GLM-5.3 (-10%)",
+        "zh-Hans": "官方来源：Price change: GLM-5.3 (-10%)",
+        "zh-Hant": "官方來源：Price change: GLM-5.3 (-10%)",
+        "ja": "公式情報： Price change: GLM-5.3 (-10%)",
+        "ko": "공식 출처: Price change: GLM-5.3 (-10%)",
+        "es": "Fuente oficial: Price change: GLM-5.3 (-10%)",
+        "fr": "Source officielle : Price change: GLM-5.3 (-10%)",
+        "de": "Offizielle Quelle: Price change: GLM-5.3 (-10%)",
+        "pt": "Fonte oficial: Price change: GLM-5.3 (-10%)",
+        "ru": "Официальный источник: Price change: GLM-5.3 (-10%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-09t21-17-14-814z-together-glm-5-3-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "other",
+      "date": "2026-12-09",
+      "name": "Price change: GLM-5.3",
+      "source": {
+        "title": "Price change: GLM-5.3",
+        "url": "https://www.together.ai/pricing"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: GLM-5.3 (-10%)",
+        "zh-Hans": "官方来源：Price change: GLM-5.3 (-10%)",
+        "zh-Hant": "官方來源：Price change: GLM-5.3 (-10%)",
+        "ja": "公式情報： Price change: GLM-5.3 (-10%)",
+        "ko": "공식 출처: Price change: GLM-5.3 (-10%)",
+        "es": "Fuente oficial: Price change: GLM-5.3 (-10%)",
+        "fr": "Source officielle : Price change: GLM-5.3 (-10%)",
+        "de": "Offizielle Quelle: Price change: GLM-5.3 (-10%)",
+        "pt": "Fonte oficial: Price change: GLM-5.3 (-10%)",
+        "ru": "Официальный источник: Price change: GLM-5.3 (-10%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-09t21-17-14-814z-together-glm-5-3-price-decrease-cached-input",
+      "type": "price",
+      "status": "released",
+      "lab": "other",
+      "date": "2026-12-09",
+      "name": "Price change: GLM-5.3",
+      "source": {
+        "title": "Price change: GLM-5.3",
+        "url": "https://www.together.ai/pricing"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: GLM-5.3 (-10%)",
+        "zh-Hans": "官方来源：Price change: GLM-5.3 (-10%)",
+        "zh-Hant": "官方來源：Price change: GLM-5.3 (-10%)",
+        "ja": "公式情報： Price change: GLM-5.3 (-10%)",
+        "ko": "공식 출처: Price change: GLM-5.3 (-10%)",
+        "es": "Fuente oficial: Price change: GLM-5.3 (-10%)",
+        "fr": "Source officielle : Price change: GLM-5.3 (-10%)",
+        "de": "Offizielle Quelle: Price change: GLM-5.3 (-10%)",
+        "pt": "Fonte oficial: Price change: GLM-5.3 (-10%)",
+        "ru": "Официальный источник: Price change: GLM-5.3 (-10%)"
       },
       "auto": true
     }
