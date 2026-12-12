@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:55:09.346Z",
+  "updatedAt": "2026-12-12T01:09:38.259Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -2838,6 +2838,125 @@
         "de": "Offizielle Quelle: Price change: GLM-5.3 (-10%)",
         "pt": "Fonte oficial: Price change: GLM-5.3 (-10%)",
         "ru": "Официальный источник: Price change: GLM-5.3 (-10%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-introducing-gpt-6-3-astra",
+      "type": "model",
+      "status": "released",
+      "lab": "openai",
+      "date": "2026-12-11",
+      "name": "Introducing GPT‑6.3 Astra",
+      "source": {
+        "title": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official announcement: Introducing GPT‑6.3 Astra",
+        "zh-Hans": "官方公告：Introducing GPT‑6.3 Astra",
+        "zh-Hant": "官方公告：Introducing GPT‑6.3 Astra",
+        "ja": "公式発表： Introducing GPT‑6.3 Astra",
+        "ko": "공식 발표: Introducing GPT‑6.3 Astra",
+        "es": "Anuncio oficial: Introducing GPT‑6.3 Astra",
+        "fr": "Annonce officielle : Introducing GPT‑6.3 Astra",
+        "de": "Offizielle Ankündigung: Introducing GPT‑6.3 Astra",
+        "pt": "Anúncio oficial: Introducing GPT‑6.3 Astra",
+        "ru": "Официальное объявление: Introducing GPT‑6.3 Astra"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-11t18-17-14-928z-moonshot-kimi-k2-6-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-11",
+      "name": "Price change: Kimi K2.6",
+      "source": {
+        "title": "Price change: Kimi K2.6",
+        "url": "https://openrouter.ai/moonshotai/kimi-k2.6"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K2.6 (-31.6%)",
+        "zh-Hans": "官方来源：Price change: Kimi K2.6 (-31.6%)",
+        "zh-Hant": "官方來源：Price change: Kimi K2.6 (-31.6%)",
+        "ja": "公式情報： Price change: Kimi K2.6 (-31.6%)",
+        "ko": "공식 출처: Price change: Kimi K2.6 (-31.6%)",
+        "es": "Fuente oficial: Price change: Kimi K2.6 (-31.6%)",
+        "fr": "Source officielle : Price change: Kimi K2.6 (-31.6%)",
+        "de": "Offizielle Quelle: Price change: Kimi K2.6 (-31.6%)",
+        "pt": "Fonte oficial: Price change: Kimi K2.6 (-31.6%)",
+        "ru": "Официальный источник: Price change: Kimi K2.6 (-31.6%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-11t18-17-14-928z-moonshot-kimi-k2-6-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-11",
+      "name": "Price change: Kimi K2.6",
+      "source": {
+        "title": "Price change: Kimi K2.6",
+        "url": "https://openrouter.ai/moonshotai/kimi-k2.6"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K2.6 (-14.7%)",
+        "zh-Hans": "官方来源：Price change: Kimi K2.6 (-14.7%)",
+        "zh-Hant": "官方來源：Price change: Kimi K2.6 (-14.7%)",
+        "ja": "公式情報： Price change: Kimi K2.6 (-14.7%)",
+        "ko": "공식 출처: Price change: Kimi K2.6 (-14.7%)",
+        "es": "Fuente oficial: Price change: Kimi K2.6 (-14.7%)",
+        "fr": "Source officielle : Price change: Kimi K2.6 (-14.7%)",
+        "de": "Offizielle Quelle: Price change: Kimi K2.6 (-14.7%)",
+        "pt": "Fonte oficial: Price change: Kimi K2.6 (-14.7%)",
+        "ru": "Официальный источник: Price change: Kimi K2.6 (-14.7%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-11t18-17-14-928z-moonshot-kimi-k2-6-price-decrease-cached-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-11",
+      "name": "Price change: Kimi K2.6",
+      "source": {
+        "title": "Price change: Kimi K2.6",
+        "url": "https://openrouter.ai/moonshotai/kimi-k2.6"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K2.6 (-6.3%)",
+        "zh-Hans": "官方来源：Price change: Kimi K2.6 (-6.3%)",
+        "zh-Hant": "官方來源：Price change: Kimi K2.6 (-6.3%)",
+        "ja": "公式情報： Price change: Kimi K2.6 (-6.3%)",
+        "ko": "공식 출처: Price change: Kimi K2.6 (-6.3%)",
+        "es": "Fuente oficial: Price change: Kimi K2.6 (-6.3%)",
+        "fr": "Source officielle : Price change: Kimi K2.6 (-6.3%)",
+        "de": "Offizielle Quelle: Price change: Kimi K2.6 (-6.3%)",
+        "pt": "Fonte oficial: Price change: Kimi K2.6 (-6.3%)",
+        "ru": "Официальный источник: Price change: Kimi K2.6 (-6.3%)"
       },
       "auto": true
     }
