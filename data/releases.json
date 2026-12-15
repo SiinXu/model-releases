@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:28:53.534Z",
+  "updatedAt": "2026-12-15T08:17:15.217Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -3081,6 +3081,161 @@
         "de": "Offizielle Quelle: Price change: Kimi K3.1 Pro (-9.1%)",
         "pt": "Fonte oficial: Price change: Kimi K3.1 Pro (-9.1%)",
         "ru": "Официальный источник: Price change: Kimi K3.1 Pro (-9.1%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-15t04-17-14-749z-moonshot-kimi-k3-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-15",
+      "name": "Price change: Kimi K3",
+      "source": {
+        "title": "Price change: Kimi K3",
+        "url": "https://openrouter.ai/moonshotai/kimi-k3"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K3 (-87.2%)",
+        "zh-Hans": "官方来源：Price change: Kimi K3 (-87.2%)",
+        "zh-Hant": "官方來源：Price change: Kimi K3 (-87.2%)",
+        "ja": "公式情報： Price change: Kimi K3 (-87.2%)",
+        "ko": "공식 출처: Price change: Kimi K3 (-87.2%)",
+        "es": "Fuente oficial: Price change: Kimi K3 (-87.2%)",
+        "fr": "Source officielle : Price change: Kimi K3 (-87.2%)",
+        "de": "Offizielle Quelle: Price change: Kimi K3 (-87.2%)",
+        "pt": "Fonte oficial: Price change: Kimi K3 (-87.2%)",
+        "ru": "Официальный источник: Price change: Kimi K3 (-87.2%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-15t00-17-14-838z-moonshot-kimi-k3-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-15",
+      "name": "Price change: Kimi K3",
+      "source": {
+        "title": "Price change: Kimi K3",
+        "url": "https://openrouter.ai/moonshotai/kimi-k3"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K3 (-52.8%)",
+        "zh-Hans": "官方来源：Price change: Kimi K3 (-52.8%)",
+        "zh-Hant": "官方來源：Price change: Kimi K3 (-52.8%)",
+        "ja": "公式情報： Price change: Kimi K3 (-52.8%)",
+        "ko": "공식 출처: Price change: Kimi K3 (-52.8%)",
+        "es": "Fuente oficial: Price change: Kimi K3 (-52.8%)",
+        "fr": "Source officielle : Price change: Kimi K3 (-52.8%)",
+        "de": "Offizielle Quelle: Price change: Kimi K3 (-52.8%)",
+        "pt": "Fonte oficial: Price change: Kimi K3 (-52.8%)",
+        "ru": "Официальный источник: Price change: Kimi K3 (-52.8%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-15t00-17-14-838z-moonshot-kimi-k3-price-decrease-cached-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-15",
+      "name": "Price change: Kimi K3",
+      "source": {
+        "title": "Price change: Kimi K3",
+        "url": "https://openrouter.ai/moonshotai/kimi-k3"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K3 (-17.6%)",
+        "zh-Hans": "官方来源：Price change: Kimi K3 (-17.6%)",
+        "zh-Hant": "官方來源：Price change: Kimi K3 (-17.6%)",
+        "ja": "公式情報： Price change: Kimi K3 (-17.6%)",
+        "ko": "공식 출처: Price change: Kimi K3 (-17.6%)",
+        "es": "Fuente oficial: Price change: Kimi K3 (-17.6%)",
+        "fr": "Source officielle : Price change: Kimi K3 (-17.6%)",
+        "de": "Offizielle Quelle: Price change: Kimi K3 (-17.6%)",
+        "pt": "Fonte oficial: Price change: Kimi K3 (-17.6%)",
+        "ru": "Официальный источник: Price change: Kimi K3 (-17.6%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-14t17-17-14-895z-moonshot-kimi-k3-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-14",
+      "name": "Price change: Kimi K3",
+      "source": {
+        "title": "Price change: Kimi K3",
+        "url": "https://openrouter.ai/moonshotai/kimi-k3"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K3 (-87.2%)",
+        "zh-Hans": "官方来源：Price change: Kimi K3 (-87.2%)",
+        "zh-Hant": "官方來源：Price change: Kimi K3 (-87.2%)",
+        "ja": "公式情報： Price change: Kimi K3 (-87.2%)",
+        "ko": "공식 출처: Price change: Kimi K3 (-87.2%)",
+        "es": "Fuente oficial: Price change: Kimi K3 (-87.2%)",
+        "fr": "Source officielle : Price change: Kimi K3 (-87.2%)",
+        "de": "Offizielle Quelle: Price change: Kimi K3 (-87.2%)",
+        "pt": "Fonte oficial: Price change: Kimi K3 (-87.2%)",
+        "ru": "Официальный источник: Price change: Kimi K3 (-87.2%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-14t17-17-14-895z-moonshot-kimi-k3-1-pro-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-14",
+      "name": "Price change: Kimi K3.1 Pro",
+      "source": {
+        "title": "Price change: Kimi K3.1 Pro",
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K3.1 Pro (-5.2%)",
+        "zh-Hans": "官方来源：Price change: Kimi K3.1 Pro (-5.2%)",
+        "zh-Hant": "官方來源：Price change: Kimi K3.1 Pro (-5.2%)",
+        "ja": "公式情報： Price change: Kimi K3.1 Pro (-5.2%)",
+        "ko": "공식 출처: Price change: Kimi K3.1 Pro (-5.2%)",
+        "es": "Fuente oficial: Price change: Kimi K3.1 Pro (-5.2%)",
+        "fr": "Source officielle : Price change: Kimi K3.1 Pro (-5.2%)",
+        "de": "Offizielle Quelle: Price change: Kimi K3.1 Pro (-5.2%)",
+        "pt": "Fonte oficial: Price change: Kimi K3.1 Pro (-5.2%)",
+        "ru": "Официальный источник: Price change: Kimi K3.1 Pro (-5.2%)"
       },
       "auto": true
     }
