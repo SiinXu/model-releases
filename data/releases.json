@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:06:28.627Z",
+  "updatedAt": "2026-12-16T15:48:04.473Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -3331,41 +3331,72 @@
         "ru": "Официальный источник: Price change: Gemma 4 26B A4B (-15%)"
       },
       "auto": true
+    },
+    {
+      "id": "auto-lmarena-overall-1-2026-12-15",
+      "type": "benchmark",
+      "status": "released",
+      "lab": "openai",
+      "date": "2026-12-15",
+      "name": "GPT-6.3 Astra (Max) reaches #1 on LMArena",
+      "source": {
+        "title": "LMArena leaderboard dataset",
+        "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+      },
+      "reviews": [
+        {
+          "title": "LMArena",
+          "url": "https://lmarena.ai/"
+        }
+      ],
+      "summary": {
+        "en": "GPT-6.3 Astra (Max) took #1 on the 2026-12-15 LMArena text overall snapshot, ahead of Gemini 4 Carbon (High).",
+        "zh-Hans": "官方来源：GPT-6.3 Astra (Max) took #1 on the 2026-12-15 LMArena text overall snapshot, ahead of Gemini 4 Carbon (High).",
+        "zh-Hant": "官方來源：GPT-6.3 Astra (Max) took #1 on the 2026-12-15 LMArena text overall snapshot, ahead of Gemini 4 Carbon (High).",
+        "ja": "公式情報： GPT-6.3 Astra (Max) took #1 on the 2026-12-15 LMArena text overall snapshot, ahead of Gemini 4 Carbon (High).",
+        "ko": "공식 출처: GPT-6.3 Astra (Max) took #1 on the 2026-12-15 LMArena text overall snapshot, ahead of Gemini 4 Carbon (High).",
+        "es": "Fuente oficial: GPT-6.3 Astra (Max) took #1 on the 2026-12-15 LMArena text overall snapshot, ahead of Gemini 4 Carbon (High).",
+        "fr": "Source officielle : GPT-6.3 Astra (Max) took #1 on the 2026-12-15 LMArena text overall snapshot, ahead of Gemini 4 Carbon (High).",
+        "de": "Offizielle Quelle: GPT-6.3 Astra (Max) took #1 on the 2026-12-15 LMArena text overall snapshot, ahead of Gemini 4 Carbon (High).",
+        "pt": "Fonte oficial: GPT-6.3 Astra (Max) took #1 on the 2026-12-15 LMArena text overall snapshot, ahead of Gemini 4 Carbon (High).",
+        "ru": "Официальный источник: GPT-6.3 Astra (Max) took #1 on the 2026-12-15 LMArena text overall snapshot, ahead of Gemini 4 Carbon (High)."
+      },
+      "auto": true
     }
   ],
   "meta": {
     "lmarenaOverall": {
-      "date": "2026-11-22",
+      "date": "2026-12-15",
       "top": [
         {
           "rank": 1,
-          "name": "Gemini 4 Carbon (High)",
-          "org": "google",
-          "rating": 1538.8733656178997
+          "name": "GPT-6.3 Astra (Max)",
+          "org": "openai",
+          "rating": 1545.989999654918
         },
         {
           "rank": 2,
-          "name": "Gemini 4 Argon (High)",
+          "name": "Gemini 4 Carbon (High)",
           "org": "google",
-          "rating": 1527.6707454486746
+          "rating": 1538.3912719852137
         },
         {
           "rank": 3,
-          "name": "Gemini 4 Neon (High)",
+          "name": "Gemini 4 Argon (High)",
           "org": "google",
-          "rating": 1522.8896905416118
+          "rating": 1530.9224015076377
         },
         {
           "rank": 4,
-          "name": "Claude Opus 5.5 (High)",
-          "org": "anthropic",
-          "rating": 1514.1182801107798
+          "name": "Gemini 4 Neon (xHigh)",
+          "org": "google",
+          "rating": 1521.3396228347772
         },
         {
           "rank": 5,
-          "name": "Claude Fable 5.1 (Max)",
+          "name": "Claude Opus 5.5 (High)",
           "org": "anthropic",
-          "rating": 1511.7703155455783
+          "rating": 1511.2366702565862
         }
       ]
     }
