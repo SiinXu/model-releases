@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:36:06.098Z",
+  "updatedAt": "2026-12-17T16:16:38.523Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -3515,6 +3515,37 @@
         "de": "Offizielle Quelle: Price change: Kimi K3.1 Pro (-1.1%)",
         "pt": "Fonte oficial: Price change: Kimi K3.1 Pro (-1.1%)",
         "ru": "Официальный источник: Price change: Kimi K3.1 Pro (-1.1%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-17t12-17-14-862z-moonshot-kimi-k3-1-pro-price-decrease-cached-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-17",
+      "name": "Price change: Kimi K3.1 Pro",
+      "source": {
+        "title": "Price change: Kimi K3.1 Pro",
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K3.1 Pro (-12.9%)",
+        "zh-Hans": "官方来源：Price change: Kimi K3.1 Pro (-12.9%)",
+        "zh-Hant": "官方來源：Price change: Kimi K3.1 Pro (-12.9%)",
+        "ja": "公式情報： Price change: Kimi K3.1 Pro (-12.9%)",
+        "ko": "공식 출처: Price change: Kimi K3.1 Pro (-12.9%)",
+        "es": "Fuente oficial: Price change: Kimi K3.1 Pro (-12.9%)",
+        "fr": "Source officielle : Price change: Kimi K3.1 Pro (-12.9%)",
+        "de": "Offizielle Quelle: Price change: Kimi K3.1 Pro (-12.9%)",
+        "pt": "Fonte oficial: Price change: Kimi K3.1 Pro (-12.9%)",
+        "ru": "Официальный источник: Price change: Kimi K3.1 Pro (-12.9%)"
       },
       "auto": true
     }
