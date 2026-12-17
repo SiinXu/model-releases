@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:16:38.523Z",
+  "updatedAt": "2026-12-17T20:56:44.372Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -3546,6 +3546,151 @@
         "de": "Offizielle Quelle: Price change: Kimi K3.1 Pro (-12.9%)",
         "pt": "Fonte oficial: Price change: Kimi K3.1 Pro (-12.9%)",
         "ru": "Официальный источник: Price change: Kimi K3.1 Pro (-12.9%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-mistralai-nemochonk-nano-95b-a7b-preview",
+      "type": "weights",
+      "status": "released",
+      "lab": "mistral",
+      "date": "2026-12-16",
+      "name": "NemoChonk-Nano-95B-A7B-Preview (open weights)",
+      "source": {
+        "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "zh-Hans": "官方来源：mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "zh-Hant": "官方來源：mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "ja": "公式情報： mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "ko": "공식 출처: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "es": "Fuente oficial: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "fr": "Source officielle : mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "de": "Offizielle Quelle: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "pt": "Fonte oficial: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "ru": "Официальный источник: mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-mistralai-nemochonk-flash-422b-a24b-preview",
+      "type": "weights",
+      "status": "released",
+      "lab": "mistral",
+      "date": "2026-12-16",
+      "name": "NemoChonk-Flash-422B-A24B-Preview (open weights)",
+      "source": {
+        "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "zh-Hans": "官方来源：mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "zh-Hant": "官方來源：mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "ja": "公式情報： mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "ko": "공식 출처: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "es": "Fuente oficial: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "fr": "Source officielle : mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "de": "Offizielle Quelle: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "pt": "Fonte oficial: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "ru": "Официальный источник: mistralai/NemoChonk-Flash-422B-A24B-Preview"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-17t19-17-14-833z-google-gemma-4-26b-a4b-it-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-17",
+      "name": "Price change: Gemma 4 26B A4B",
+      "source": {
+        "title": "Price change: Gemma 4 26B A4B",
+        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 26B A4B (-15%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 26B A4B (-15%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 26B A4B (-15%)",
+        "ja": "公式情報： Price change: Gemma 4 26B A4B (-15%)",
+        "ko": "공식 출처: Price change: Gemma 4 26B A4B (-15%)",
+        "es": "Fuente oficial: Price change: Gemma 4 26B A4B (-15%)",
+        "fr": "Source officielle : Price change: Gemma 4 26B A4B (-15%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 26B A4B (-15%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 26B A4B (-15%)",
+        "ru": "Официальный источник: Price change: Gemma 4 26B A4B (-15%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-17t19-17-14-833z-google-gemma-4-26b-a4b-it-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-17",
+      "name": "Price change: Gemma 4 26B A4B",
+      "source": {
+        "title": "Price change: Gemma 4 26B A4B",
+        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 26B A4B (-15%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 26B A4B (-15%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 26B A4B (-15%)",
+        "ja": "公式情報： Price change: Gemma 4 26B A4B (-15%)",
+        "ko": "공식 출처: Price change: Gemma 4 26B A4B (-15%)",
+        "es": "Fuente oficial: Price change: Gemma 4 26B A4B (-15%)",
+        "fr": "Source officielle : Price change: Gemma 4 26B A4B (-15%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 26B A4B (-15%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 26B A4B (-15%)",
+        "ru": "Официальный источник: Price change: Gemma 4 26B A4B (-15%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-17t19-17-14-833z-google-gemma-4-26b-a4b-it-price-decrease-cached-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-17",
+      "name": "Price change: Gemma 4 26B A4B",
+      "source": {
+        "title": "Price change: Gemma 4 26B A4B",
+        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 26B A4B (-15%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 26B A4B (-15%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 26B A4B (-15%)",
+        "ja": "公式情報： Price change: Gemma 4 26B A4B (-15%)",
+        "ko": "공식 출처: Price change: Gemma 4 26B A4B (-15%)",
+        "es": "Fuente oficial: Price change: Gemma 4 26B A4B (-15%)",
+        "fr": "Source officielle : Price change: Gemma 4 26B A4B (-15%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 26B A4B (-15%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 26B A4B (-15%)",
+        "ru": "Официальный источник: Price change: Gemma 4 26B A4B (-15%)"
       },
       "auto": true
     }
