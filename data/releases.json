@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:53:55.956Z",
+  "updatedAt": "2026-12-19T07:27:36.423Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -3972,41 +3972,103 @@
         "ru": "Официальный источник: Price change: Kimi K3.1 Pro (-12.9%)"
       },
       "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-19t06-17-14-858z-google-gemma-3-27b-it-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-19",
+      "name": "Price change: Gemma 3 27B",
+      "source": {
+        "title": "Price change: Gemma 3 27B",
+        "url": "https://openrouter.ai/google/gemma-3-27b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 3 27B (-64.4%)",
+        "zh-Hans": "官方来源：Price change: Gemma 3 27B (-64.4%)",
+        "zh-Hant": "官方來源：Price change: Gemma 3 27B (-64.4%)",
+        "ja": "公式情報： Price change: Gemma 3 27B (-64.4%)",
+        "ko": "공식 출처: Price change: Gemma 3 27B (-64.4%)",
+        "es": "Fuente oficial: Price change: Gemma 3 27B (-64.4%)",
+        "fr": "Source officielle : Price change: Gemma 3 27B (-64.4%)",
+        "de": "Offizielle Quelle: Price change: Gemma 3 27B (-64.4%)",
+        "pt": "Fonte oficial: Price change: Gemma 3 27B (-64.4%)",
+        "ru": "Официальный источник: Price change: Gemma 3 27B (-64.4%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-19t02-17-14-851z-moonshot-kimi-k3-1-pro-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-19",
+      "name": "Price change: Kimi K3.1 Pro",
+      "source": {
+        "title": "Price change: Kimi K3.1 Pro",
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K3.1 Pro (-84.7%)",
+        "zh-Hans": "官方来源：Price change: Kimi K3.1 Pro (-84.7%)",
+        "zh-Hant": "官方來源：Price change: Kimi K3.1 Pro (-84.7%)",
+        "ja": "公式情報： Price change: Kimi K3.1 Pro (-84.7%)",
+        "ko": "공식 출처: Price change: Kimi K3.1 Pro (-84.7%)",
+        "es": "Fuente oficial: Price change: Kimi K3.1 Pro (-84.7%)",
+        "fr": "Source officielle : Price change: Kimi K3.1 Pro (-84.7%)",
+        "de": "Offizielle Quelle: Price change: Kimi K3.1 Pro (-84.7%)",
+        "pt": "Fonte oficial: Price change: Kimi K3.1 Pro (-84.7%)",
+        "ru": "Официальный источник: Price change: Kimi K3.1 Pro (-84.7%)"
+      },
+      "auto": true
     }
   ],
   "meta": {
     "lmarenaOverall": {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "top": [
         {
           "rank": 1,
           "name": "GPT-6.3 Astra (Max)",
           "org": "openai",
-          "rating": 1545.989999654918
+          "rating": 1545.2478133731245
         },
         {
           "rank": 2,
           "name": "Gemini 4 Carbon (High)",
           "org": "google",
-          "rating": 1538.3912719852137
+          "rating": 1537.3505517145636
         },
         {
           "rank": 3,
           "name": "Gemini 4 Argon (High)",
           "org": "google",
-          "rating": 1530.9224015076377
+          "rating": 1530.9041021840017
         },
         {
           "rank": 4,
           "name": "Gemini 4 Neon (xHigh)",
           "org": "google",
-          "rating": 1521.3396228347772
+          "rating": 1523.5120610088952
         },
         {
           "rank": 5,
           "name": "Claude Opus 5.5 (High)",
           "org": "anthropic",
-          "rating": 1511.2366702565862
+          "rating": 1510.7505394334635
         }
       ]
     }
