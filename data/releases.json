@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:37:55.316Z",
+  "updatedAt": "2026-12-20T16:48:59.588Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -4094,6 +4094,68 @@
         "de": "Offizielle Quelle: Price change: Kimi K2.5 (-16.7%)",
         "pt": "Fonte oficial: Price change: Kimi K2.5 (-16.7%)",
         "ru": "Официальный источник: Price change: Kimi K2.5 (-16.7%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-20t15-17-14-881z-google-gemma-3-4b-it-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-20",
+      "name": "Price change: Gemma 3 4B",
+      "source": {
+        "title": "Price change: Gemma 3 4B",
+        "url": "https://openrouter.ai/google/gemma-3-4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 3 4B (-50%)",
+        "zh-Hans": "官方来源：Price change: Gemma 3 4B (-50%)",
+        "zh-Hant": "官方來源：Price change: Gemma 3 4B (-50%)",
+        "ja": "公式情報： Price change: Gemma 3 4B (-50%)",
+        "ko": "공식 출처: Price change: Gemma 3 4B (-50%)",
+        "es": "Fuente oficial: Price change: Gemma 3 4B (-50%)",
+        "fr": "Source officielle : Price change: Gemma 3 4B (-50%)",
+        "de": "Offizielle Quelle: Price change: Gemma 3 4B (-50%)",
+        "pt": "Fonte oficial: Price change: Gemma 3 4B (-50%)",
+        "ru": "Официальный источник: Price change: Gemma 3 4B (-50%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-20t15-17-14-881z-google-gemma-3-4b-it-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-20",
+      "name": "Price change: Gemma 3 4B",
+      "source": {
+        "title": "Price change: Gemma 3 4B",
+        "url": "https://openrouter.ai/google/gemma-3-4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 3 4B (-20%)",
+        "zh-Hans": "官方来源：Price change: Gemma 3 4B (-20%)",
+        "zh-Hant": "官方來源：Price change: Gemma 3 4B (-20%)",
+        "ja": "公式情報： Price change: Gemma 3 4B (-20%)",
+        "ko": "공식 출처: Price change: Gemma 3 4B (-20%)",
+        "es": "Fuente oficial: Price change: Gemma 3 4B (-20%)",
+        "fr": "Source officielle : Price change: Gemma 3 4B (-20%)",
+        "de": "Offizielle Quelle: Price change: Gemma 3 4B (-20%)",
+        "pt": "Fonte oficial: Price change: Gemma 3 4B (-20%)",
+        "ru": "Официальный источник: Price change: Gemma 3 4B (-20%)"
       },
       "auto": true
     }
