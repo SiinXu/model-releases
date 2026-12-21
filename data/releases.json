@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:37:50.519Z",
+  "updatedAt": "2026-12-21T23:27:08.506Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -4218,6 +4218,218 @@
         "de": "Offizielle Quelle: Price change: Kimi K2.5 (-33.3%)",
         "pt": "Fonte oficial: Price change: Kimi K2.5 (-33.3%)",
         "ru": "Официальный источник: Price change: Kimi K2.5 (-33.3%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybreak",
+      "type": "model",
+      "status": "released",
+      "lab": "openai",
+      "date": "2026-12-21",
+      "name": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": {
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official announcement: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "zh-Hans": "官方公告：Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "zh-Hant": "官方公告：Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "ja": "公式発表： Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "ko": "공식 발표: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "es": "Anuncio oficial: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "fr": "Annonce officielle : Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "de": "Offizielle Ankündigung: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "pt": "Anúncio oficial: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "ru": "Официальное объявление: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-21t19-17-14-921z-google-gemma-4-26b-a4b-it-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-21",
+      "name": "Price change: Gemma 4 26B A4B",
+      "source": {
+        "title": "Price change: Gemma 4 26B A4B",
+        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 26B A4B (-15%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 26B A4B (-15%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 26B A4B (-15%)",
+        "ja": "公式情報： Price change: Gemma 4 26B A4B (-15%)",
+        "ko": "공식 출처: Price change: Gemma 4 26B A4B (-15%)",
+        "es": "Fuente oficial: Price change: Gemma 4 26B A4B (-15%)",
+        "fr": "Source officielle : Price change: Gemma 4 26B A4B (-15%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 26B A4B (-15%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 26B A4B (-15%)",
+        "ru": "Официальный источник: Price change: Gemma 4 26B A4B (-15%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-21t19-17-14-921z-google-gemma-4-26b-a4b-it-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-21",
+      "name": "Price change: Gemma 4 26B A4B",
+      "source": {
+        "title": "Price change: Gemma 4 26B A4B",
+        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 26B A4B (-15%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 26B A4B (-15%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 26B A4B (-15%)",
+        "ja": "公式情報： Price change: Gemma 4 26B A4B (-15%)",
+        "ko": "공식 출처: Price change: Gemma 4 26B A4B (-15%)",
+        "es": "Fuente oficial: Price change: Gemma 4 26B A4B (-15%)",
+        "fr": "Source officielle : Price change: Gemma 4 26B A4B (-15%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 26B A4B (-15%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 26B A4B (-15%)",
+        "ru": "Официальный источник: Price change: Gemma 4 26B A4B (-15%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-21t19-17-14-921z-google-gemma-4-26b-a4b-it-price-decrease-cached-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-21",
+      "name": "Price change: Gemma 4 26B A4B",
+      "source": {
+        "title": "Price change: Gemma 4 26B A4B",
+        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 26B A4B (-15%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 26B A4B (-15%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 26B A4B (-15%)",
+        "ja": "公式情報： Price change: Gemma 4 26B A4B (-15%)",
+        "ko": "공식 출처: Price change: Gemma 4 26B A4B (-15%)",
+        "es": "Fuente oficial: Price change: Gemma 4 26B A4B (-15%)",
+        "fr": "Source officielle : Price change: Gemma 4 26B A4B (-15%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 26B A4B (-15%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 26B A4B (-15%)",
+        "ru": "Официальный источник: Price change: Gemma 4 26B A4B (-15%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-21t17-17-15-374z-moonshot-kimi-k2-7-code-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-21",
+      "name": "Price change: Kimi K2.7 Code",
+      "source": {
+        "title": "Price change: Kimi K2.7 Code",
+        "url": "https://openrouter.ai/moonshotai/kimi-k2.7-code"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K2.7 Code (-29.1%)",
+        "zh-Hans": "官方来源：Price change: Kimi K2.7 Code (-29.1%)",
+        "zh-Hant": "官方來源：Price change: Kimi K2.7 Code (-29.1%)",
+        "ja": "公式情報： Price change: Kimi K2.7 Code (-29.1%)",
+        "ko": "공식 출처: Price change: Kimi K2.7 Code (-29.1%)",
+        "es": "Fuente oficial: Price change: Kimi K2.7 Code (-29.1%)",
+        "fr": "Source officielle : Price change: Kimi K2.7 Code (-29.1%)",
+        "de": "Offizielle Quelle: Price change: Kimi K2.7 Code (-29.1%)",
+        "pt": "Fonte oficial: Price change: Kimi K2.7 Code (-29.1%)",
+        "ru": "Официальный источник: Price change: Kimi K2.7 Code (-29.1%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-21t17-17-15-374z-moonshot-kimi-k2-7-code-price-decrease-cached-input",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-21",
+      "name": "Price change: Kimi K2.7 Code",
+      "source": {
+        "title": "Price change: Kimi K2.7 Code",
+        "url": "https://openrouter.ai/moonshotai/kimi-k2.7-code"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K2.7 Code (-28.5%)",
+        "zh-Hans": "官方来源：Price change: Kimi K2.7 Code (-28.5%)",
+        "zh-Hant": "官方來源：Price change: Kimi K2.7 Code (-28.5%)",
+        "ja": "公式情報： Price change: Kimi K2.7 Code (-28.5%)",
+        "ko": "공식 출처: Price change: Kimi K2.7 Code (-28.5%)",
+        "es": "Fuente oficial: Price change: Kimi K2.7 Code (-28.5%)",
+        "fr": "Source officielle : Price change: Kimi K2.7 Code (-28.5%)",
+        "de": "Offizielle Quelle: Price change: Kimi K2.7 Code (-28.5%)",
+        "pt": "Fonte oficial: Price change: Kimi K2.7 Code (-28.5%)",
+        "ru": "Официальный источник: Price change: Kimi K2.7 Code (-28.5%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-21t17-17-15-374z-moonshot-kimi-k2-7-code-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "moonshot",
+      "date": "2026-12-21",
+      "name": "Price change: Kimi K2.7 Code",
+      "source": {
+        "title": "Price change: Kimi K2.7 Code",
+        "url": "https://openrouter.ai/moonshotai/kimi-k2.7-code"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Kimi K2.7 Code (-18.6%)",
+        "zh-Hans": "官方来源：Price change: Kimi K2.7 Code (-18.6%)",
+        "zh-Hant": "官方來源：Price change: Kimi K2.7 Code (-18.6%)",
+        "ja": "公式情報： Price change: Kimi K2.7 Code (-18.6%)",
+        "ko": "공식 출처: Price change: Kimi K2.7 Code (-18.6%)",
+        "es": "Fuente oficial: Price change: Kimi K2.7 Code (-18.6%)",
+        "fr": "Source officielle : Price change: Kimi K2.7 Code (-18.6%)",
+        "de": "Offizielle Quelle: Price change: Kimi K2.7 Code (-18.6%)",
+        "pt": "Fonte oficial: Price change: Kimi K2.7 Code (-18.6%)",
+        "ru": "Официальный источник: Price change: Kimi K2.7 Code (-18.6%)"
       },
       "auto": true
     }
