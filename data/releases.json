@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:31:22.371Z",
+  "updatedAt": "2026-12-22T13:28:50.212Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -4498,37 +4498,37 @@
   ],
   "meta": {
     "lmarenaOverall": {
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "top": [
         {
           "rank": 1,
           "name": "GPT-6.3 Astra (Max)",
           "org": "openai",
-          "rating": 1545.2478133731245
+          "rating": 1547.456451595716
         },
         {
           "rank": 2,
           "name": "Gemini 4 Carbon (High)",
           "org": "google",
-          "rating": 1537.3505517145636
+          "rating": 1538.6930577853627
         },
         {
           "rank": 3,
           "name": "Gemini 4 Argon (High)",
           "org": "google",
-          "rating": 1530.9041021840017
+          "rating": 1531.2355509568765
         },
         {
           "rank": 4,
           "name": "Gemini 4 Neon (xHigh)",
           "org": "google",
-          "rating": 1523.5120610088952
+          "rating": 1524.1264588842605
         },
         {
           "rank": 5,
-          "name": "Claude Opus 5.5 (High)",
+          "name": "Claude Fable 5.1 (Max)",
           "org": "anthropic",
-          "rating": 1510.7505394334635
+          "rating": 1511.0999295747567
         }
       ]
     }
