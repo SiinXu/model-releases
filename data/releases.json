@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:19:12.751Z",
+  "updatedAt": "2026-12-23T16:17:10.998Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -4740,6 +4740,94 @@
         "de": "Offizielle Quelle: Price change: Kimi K3.1 Pro (-18%)",
         "pt": "Fonte oficial: Price change: Kimi K3.1 Pro (-18%)",
         "ru": "Официальный источник: Price change: Kimi K3.1 Pro (-18%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-hf-zai-org-glm-5-4",
+      "type": "weights",
+      "status": "released",
+      "lab": "zhipu",
+      "date": "2026-12-01",
+      "name": "GLM-5.4 (open weights)",
+      "source": {
+        "title": "zai-org/GLM-5.4",
+        "url": "https://huggingface.co/zai-org/GLM-5.4"
+      },
+      "reviews": [],
+      "summary": {
+        "en": "Official open-weights listing on Hugging Face: zai-org/GLM-5.4",
+        "zh-Hans": "官方来源：zai-org/GLM-5.4",
+        "zh-Hant": "官方來源：zai-org/GLM-5.4",
+        "ja": "公式情報： zai-org/GLM-5.4",
+        "ko": "공식 출처: zai-org/GLM-5.4",
+        "es": "Fuente oficial: zai-org/GLM-5.4",
+        "fr": "Source officielle : zai-org/GLM-5.4",
+        "de": "Offizielle Quelle: zai-org/GLM-5.4",
+        "pt": "Fonte oficial: zai-org/GLM-5.4",
+        "ru": "Официальный источник: zai-org/GLM-5.4"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-23t10-17-14-897z-google-gemma-3-4b-it-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-23",
+      "name": "Price change: Gemma 3 4B",
+      "source": {
+        "title": "Price change: Gemma 3 4B",
+        "url": "https://openrouter.ai/google/gemma-3-4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 3 4B (-50%)",
+        "zh-Hans": "官方来源：Price change: Gemma 3 4B (-50%)",
+        "zh-Hant": "官方來源：Price change: Gemma 3 4B (-50%)",
+        "ja": "公式情報： Price change: Gemma 3 4B (-50%)",
+        "ko": "공식 출처: Price change: Gemma 3 4B (-50%)",
+        "es": "Fuente oficial: Price change: Gemma 3 4B (-50%)",
+        "fr": "Source officielle : Price change: Gemma 3 4B (-50%)",
+        "de": "Offizielle Quelle: Price change: Gemma 3 4B (-50%)",
+        "pt": "Fonte oficial: Price change: Gemma 3 4B (-50%)",
+        "ru": "Официальный источник: Price change: Gemma 3 4B (-50%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-23t10-17-14-897z-google-gemma-3-4b-it-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-23",
+      "name": "Price change: Gemma 3 4B",
+      "source": {
+        "title": "Price change: Gemma 3 4B",
+        "url": "https://openrouter.ai/google/gemma-3-4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 3 4B (-20%)",
+        "zh-Hans": "官方来源：Price change: Gemma 3 4B (-20%)",
+        "zh-Hant": "官方來源：Price change: Gemma 3 4B (-20%)",
+        "ja": "公式情報： Price change: Gemma 3 4B (-20%)",
+        "ko": "공식 출처: Price change: Gemma 3 4B (-20%)",
+        "es": "Fuente oficial: Price change: Gemma 3 4B (-20%)",
+        "fr": "Source officielle : Price change: Gemma 3 4B (-20%)",
+        "de": "Offizielle Quelle: Price change: Gemma 3 4B (-20%)",
+        "pt": "Fonte oficial: Price change: Gemma 3 4B (-20%)",
+        "ru": "Официальный источник: Price change: Gemma 3 4B (-20%)"
       },
       "auto": true
     }
