@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:39:12.466Z",
+  "updatedAt": "2026-12-29T05:54:14.247Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -6225,41 +6225,103 @@
         "ru": "Официальный источник: Price change: Gemma 4 31B (-28.6%)"
       },
       "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-29t00-17-14-912z-google-gemma-4-31b-it-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-29",
+      "name": "Price change: Gemma 4 31B",
+      "source": {
+        "title": "Price change: Gemma 4 31B",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 31B (-66.7%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 31B (-66.7%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 31B (-66.7%)",
+        "ja": "公式情報： Price change: Gemma 4 31B (-66.7%)",
+        "ko": "공식 출처: Price change: Gemma 4 31B (-66.7%)",
+        "es": "Fuente oficial: Price change: Gemma 4 31B (-66.7%)",
+        "fr": "Source officielle : Price change: Gemma 4 31B (-66.7%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 31B (-66.7%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 31B (-66.7%)",
+        "ru": "Официальный источник: Price change: Gemma 4 31B (-66.7%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-29t00-17-14-912z-google-gemma-4-31b-it-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-29",
+      "name": "Price change: Gemma 4 31B",
+      "source": {
+        "title": "Price change: Gemma 4 31B",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 31B (-60%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 31B (-60%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 31B (-60%)",
+        "ja": "公式情報： Price change: Gemma 4 31B (-60%)",
+        "ko": "공식 출처: Price change: Gemma 4 31B (-60%)",
+        "es": "Fuente oficial: Price change: Gemma 4 31B (-60%)",
+        "fr": "Source officielle : Price change: Gemma 4 31B (-60%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 31B (-60%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 31B (-60%)",
+        "ru": "Официальный источник: Price change: Gemma 4 31B (-60%)"
+      },
+      "auto": true
     }
   ],
   "meta": {
     "lmarenaOverall": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "top": [
         {
           "rank": 1,
           "name": "GPT-6.3 Astra (Max)",
           "org": "openai",
-          "rating": 1547.5122886028757
+          "rating": 1546.8237007064977
         },
         {
           "rank": 2,
           "name": "Gemini 4 Carbon (High)",
           "org": "google",
-          "rating": 1539.1482075370739
+          "rating": 1541.4908405481317
         },
         {
           "rank": 3,
           "name": "Gemini 4 Argon (High)",
           "org": "google",
-          "rating": 1531.4599345125707
+          "rating": 1531.5830145271095
         },
         {
           "rank": 4,
           "name": "Gemini 4 Neon (xHigh)",
           "org": "google",
-          "rating": 1527.9104023351438
+          "rating": 1528.4726309336163
         },
         {
           "rank": 5,
           "name": "Claude Fable 5.1 (Max)",
           "org": "anthropic",
-          "rating": 1511.0889248686365
+          "rating": 1510.1129231543805
         }
       ]
     }
