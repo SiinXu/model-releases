@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:17:27.506Z",
+  "updatedAt": "2026-12-30T18:15:40.492Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -6936,6 +6936,99 @@
         "de": "Offizielle Quelle: Price change: Gemma 4 31B (-28.9%)",
         "pt": "Fonte oficial: Price change: Gemma 4 31B (-28.9%)",
         "ru": "Официальный источник: Price change: Gemma 4 31B (-28.9%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-30t11-17-14-843z-google-gemma-4-26b-a4b-it-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-30",
+      "name": "Price change: Gemma 4 26B A4B",
+      "source": {
+        "title": "Price change: Gemma 4 26B A4B",
+        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 26B A4B (-39.3%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 26B A4B (-39.3%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 26B A4B (-39.3%)",
+        "ja": "公式情報： Price change: Gemma 4 26B A4B (-39.3%)",
+        "ko": "공식 출처: Price change: Gemma 4 26B A4B (-39.3%)",
+        "es": "Fuente oficial: Price change: Gemma 4 26B A4B (-39.3%)",
+        "fr": "Source officielle : Price change: Gemma 4 26B A4B (-39.3%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 26B A4B (-39.3%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 26B A4B (-39.3%)",
+        "ru": "Официальный источник: Price change: Gemma 4 26B A4B (-39.3%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-30t11-17-14-843z-google-gemma-4-26b-a4b-it-price-decrease-cached-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-30",
+      "name": "Price change: Gemma 4 26B A4B",
+      "source": {
+        "title": "Price change: Gemma 4 26B A4B",
+        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 26B A4B (-39.3%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 26B A4B (-39.3%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 26B A4B (-39.3%)",
+        "ja": "公式情報： Price change: Gemma 4 26B A4B (-39.3%)",
+        "ko": "공식 출처: Price change: Gemma 4 26B A4B (-39.3%)",
+        "es": "Fuente oficial: Price change: Gemma 4 26B A4B (-39.3%)",
+        "fr": "Source officielle : Price change: Gemma 4 26B A4B (-39.3%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 26B A4B (-39.3%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 26B A4B (-39.3%)",
+        "ru": "Официальный источник: Price change: Gemma 4 26B A4B (-39.3%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-30t11-17-14-843z-google-gemma-4-26b-a4b-it-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-30",
+      "name": "Price change: Gemma 4 26B A4B",
+      "source": {
+        "title": "Price change: Gemma 4 26B A4B",
+        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 26B A4B (-1.8%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 26B A4B (-1.8%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 26B A4B (-1.8%)",
+        "ja": "公式情報： Price change: Gemma 4 26B A4B (-1.8%)",
+        "ko": "공식 출처: Price change: Gemma 4 26B A4B (-1.8%)",
+        "es": "Fuente oficial: Price change: Gemma 4 26B A4B (-1.8%)",
+        "fr": "Source officielle : Price change: Gemma 4 26B A4B (-1.8%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 26B A4B (-1.8%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 26B A4B (-1.8%)",
+        "ru": "Официальный источник: Price change: Gemma 4 26B A4B (-1.8%)"
       },
       "auto": true
     }
