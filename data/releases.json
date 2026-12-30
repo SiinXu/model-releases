@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:25:50.006Z",
+  "updatedAt": "2026-12-30T10:17:27.506Z",
   "timezone": "America/New_York",
   "curated": true,
   "entries": [
@@ -6657,6 +6657,285 @@
         "de": "Offizielle Quelle: Price change: Gemma 4 31B (-19.2%)",
         "pt": "Fonte oficial: Price change: Gemma 4 31B (-19.2%)",
         "ru": "Официальный источник: Price change: Gemma 4 31B (-19.2%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-30t10-17-15-097z-google-gemma-4-31b-it-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-30",
+      "name": "Price change: Gemma 4 31B",
+      "source": {
+        "title": "Price change: Gemma 4 31B",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 31B (-33.3%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 31B (-33.3%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 31B (-33.3%)",
+        "ja": "公式情報： Price change: Gemma 4 31B (-33.3%)",
+        "ko": "공식 출처: Price change: Gemma 4 31B (-33.3%)",
+        "es": "Fuente oficial: Price change: Gemma 4 31B (-33.3%)",
+        "fr": "Source officielle : Price change: Gemma 4 31B (-33.3%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 31B (-33.3%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 31B (-33.3%)",
+        "ru": "Официальный источник: Price change: Gemma 4 31B (-33.3%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-30t10-17-15-097z-google-gemma-4-31b-it-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-30",
+      "name": "Price change: Gemma 4 31B",
+      "source": {
+        "title": "Price change: Gemma 4 31B",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 31B (-32.8%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 31B (-32.8%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 31B (-32.8%)",
+        "ja": "公式情報： Price change: Gemma 4 31B (-32.8%)",
+        "ko": "공식 출처: Price change: Gemma 4 31B (-32.8%)",
+        "es": "Fuente oficial: Price change: Gemma 4 31B (-32.8%)",
+        "fr": "Source officielle : Price change: Gemma 4 31B (-32.8%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 31B (-32.8%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 31B (-32.8%)",
+        "ru": "Официальный источник: Price change: Gemma 4 31B (-32.8%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-30t10-17-15-097z-google-gemma-4-31b-it-price-decrease-cached-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-30",
+      "name": "Price change: Gemma 4 31B",
+      "source": {
+        "title": "Price change: Gemma 4 31B",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 31B (-31.3%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 31B (-31.3%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 31B (-31.3%)",
+        "ja": "公式情報： Price change: Gemma 4 31B (-31.3%)",
+        "ko": "공식 출처: Price change: Gemma 4 31B (-31.3%)",
+        "es": "Fuente oficial: Price change: Gemma 4 31B (-31.3%)",
+        "fr": "Source officielle : Price change: Gemma 4 31B (-31.3%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 31B (-31.3%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 31B (-31.3%)",
+        "ru": "Официальный источник: Price change: Gemma 4 31B (-31.3%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-30t08-17-14-864z-google-gemma-4-31b-it-price-decrease-cached-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-30",
+      "name": "Price change: Gemma 4 31B",
+      "source": {
+        "title": "Price change: Gemma 4 31B",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 31B (-51.3%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 31B (-51.3%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 31B (-51.3%)",
+        "ja": "公式情報： Price change: Gemma 4 31B (-51.3%)",
+        "ko": "공식 출처: Price change: Gemma 4 31B (-51.3%)",
+        "es": "Fuente oficial: Price change: Gemma 4 31B (-51.3%)",
+        "fr": "Source officielle : Price change: Gemma 4 31B (-51.3%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 31B (-51.3%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 31B (-51.3%)",
+        "ru": "Официальный источник: Price change: Gemma 4 31B (-51.3%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-30t08-17-14-864z-google-gemma-4-31b-it-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-30",
+      "name": "Price change: Gemma 4 31B",
+      "source": {
+        "title": "Price change: Gemma 4 31B",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 31B (-50.8%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 31B (-50.8%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 31B (-50.8%)",
+        "ja": "公式情報： Price change: Gemma 4 31B (-50.8%)",
+        "ko": "공식 출처: Price change: Gemma 4 31B (-50.8%)",
+        "es": "Fuente oficial: Price change: Gemma 4 31B (-50.8%)",
+        "fr": "Source officielle : Price change: Gemma 4 31B (-50.8%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 31B (-50.8%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 31B (-50.8%)",
+        "ru": "Официальный источник: Price change: Gemma 4 31B (-50.8%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-30t08-17-14-864z-google-gemma-4-31b-it-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-30",
+      "name": "Price change: Gemma 4 31B",
+      "source": {
+        "title": "Price change: Gemma 4 31B",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 31B (-50.6%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 31B (-50.6%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 31B (-50.6%)",
+        "ja": "公式情報： Price change: Gemma 4 31B (-50.6%)",
+        "ko": "공식 출처: Price change: Gemma 4 31B (-50.6%)",
+        "es": "Fuente oficial: Price change: Gemma 4 31B (-50.6%)",
+        "fr": "Source officielle : Price change: Gemma 4 31B (-50.6%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 31B (-50.6%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 31B (-50.6%)",
+        "ru": "Официальный источник: Price change: Gemma 4 31B (-50.6%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-30t03-17-14-853z-google-gemma-4-31b-it-price-decrease-cached-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-30",
+      "name": "Price change: Gemma 4 31B",
+      "source": {
+        "title": "Price change: Gemma 4 31B",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 31B (-31%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 31B (-31%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 31B (-31%)",
+        "ja": "公式情報： Price change: Gemma 4 31B (-31%)",
+        "ko": "공식 출처: Price change: Gemma 4 31B (-31%)",
+        "es": "Fuente oficial: Price change: Gemma 4 31B (-31%)",
+        "fr": "Source officielle : Price change: Gemma 4 31B (-31%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 31B (-31%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 31B (-31%)",
+        "ru": "Официальный источник: Price change: Gemma 4 31B (-31%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-30t03-17-14-853z-google-gemma-4-31b-it-price-decrease-output",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-30",
+      "name": "Price change: Gemma 4 31B",
+      "source": {
+        "title": "Price change: Gemma 4 31B",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 31B (-29.5%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 31B (-29.5%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 31B (-29.5%)",
+        "ja": "公式情報： Price change: Gemma 4 31B (-29.5%)",
+        "ko": "공식 출처: Price change: Gemma 4 31B (-29.5%)",
+        "es": "Fuente oficial: Price change: Gemma 4 31B (-29.5%)",
+        "fr": "Source officielle : Price change: Gemma 4 31B (-29.5%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 31B (-29.5%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 31B (-29.5%)",
+        "ru": "Официальный источник: Price change: Gemma 4 31B (-29.5%)"
+      },
+      "auto": true
+    },
+    {
+      "id": "auto-price-2026-12-30t03-17-14-853z-google-gemma-4-31b-it-price-decrease-input",
+      "type": "price",
+      "status": "released",
+      "lab": "google",
+      "date": "2026-12-30",
+      "name": "Price change: Gemma 4 31B",
+      "source": {
+        "title": "Price change: Gemma 4 31B",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it"
+      },
+      "reviews": [
+        {
+          "title": "API price tracker",
+          "url": "https://apiprice.incidental.site/en/"
+        }
+      ],
+      "summary": {
+        "en": "Recorded by the API price tracker: Price change: Gemma 4 31B (-28.9%)",
+        "zh-Hans": "官方来源：Price change: Gemma 4 31B (-28.9%)",
+        "zh-Hant": "官方來源：Price change: Gemma 4 31B (-28.9%)",
+        "ja": "公式情報： Price change: Gemma 4 31B (-28.9%)",
+        "ko": "공식 출처: Price change: Gemma 4 31B (-28.9%)",
+        "es": "Fuente oficial: Price change: Gemma 4 31B (-28.9%)",
+        "fr": "Source officielle : Price change: Gemma 4 31B (-28.9%)",
+        "de": "Offizielle Quelle: Price change: Gemma 4 31B (-28.9%)",
+        "pt": "Fonte oficial: Price change: Gemma 4 31B (-28.9%)",
+        "ru": "Официальный источник: Price change: Gemma 4 31B (-28.9%)"
       },
       "auto": true
     }
